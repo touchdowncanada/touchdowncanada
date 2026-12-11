@@ -19,5 +19,10 @@
   "file": "deploy.py",
   "old": "    home_ld = {'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Touchdown Canada', 'url': SITE + PP['home'],\n               'inLanguage': 'en-CA' if LANG == 'en' else 'fr-CA', 'description': X['hld']}",
   "new": "    _org = {'@type': 'Organization', '@id': SITE + '/#organisation', 'name': 'Touchdown Canada', 'alternateName': ['TouchdownCanada', 'touchdowncanada.com'],\n            'url': SITE + '/', 'logo': {'@type': 'ImageObject', 'url': SITE + '/apple-touch-icon.png'}, 'image': SITE + '/assets/og-image.png',\n            'email': 'info@touchdowncanada.com', 'areaServed': 'CA', 'founder': {'@type': 'Person', 'name': 'Charles-Olivier Côté'},\n            'description': X['hld'], 'knowsAbout': ['Canadian football', 'Football canadien', 'U SPORTS football', 'RSEQ football', 'Football collégial québécois', 'Football universitaire canadien']}\n    home_ld = {'@context': 'https://schema.org', '@graph': [_org, {'@type': 'WebSite', '@id': SITE + PP['home'] + '#site', 'name': 'Touchdown Canada',\n               'alternateName': 'Touchdown Canada — Football universitaire et collégial', 'url': SITE + PP['home'],\n               'inLanguage': 'en-CA' if LANG == 'en' else 'fr-CA', 'description': X['hld'], 'publisher': {'@id': SITE + '/#organisation'}}]}"
+ },
+ {
+  "note": "Robots (Google, Bing…) : pas de bascule automatique en anglais hors /en/",
+  "old": " const nl=(navigator.languages&&navigator.languages[0])||navigator.language||'fr';\n",
+  "new": " if(/bot|crawl|spider|slurp|lighthouse|headless|google|bing|yandex|baidu|duckduck|facebookexternalhit|embedly|preview/i.test(navigator.userAgent||''))return 'fr';\n const nl=(navigator.languages&&navigator.languages[0])||navigator.language||'fr';\n"
  }
 ]
