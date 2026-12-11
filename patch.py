@@ -1,15 +1,20 @@
-# Applique patches.json à template.html avant la construction du site (Netlify).
-# Chaque correctif : {"note": "...", "old": "texte à remplacer", "new": "nouveau texte"}
+# Applique patches.json avant la construction du site (Netlify).
+# Chaque correctif : {"note": "...", "old": "texte à remplacer", "new": "nouveau texte", "file": "template.html" (par défaut) ou "deploy.py"}
 import json, os, sys
 here = os.path.dirname(os.path.abspath(__file__))
-pf, tf = os.path.join(here, 'patches.json'), os.path.join(here, 'template.html')
+pf = os.path.join(here, 'patches.json')
 if os.path.exists(pf):
-    t = open(tf, encoding='utf-8').read()
+    cache = {}
     for p in json.load(open(pf, encoding='utf-8')):
+        fn = os.path.join(here, p.get('file', 'template.html'))
+        if fn not in cache:
+            cache[fn] = open(fn, encoding='utf-8').read()
+        t = cache[fn]
         if p['old'] in t:
-            t = t.replace(p['old'], p['new'], 1); print('correctif appliqué :', p.get('note', ''))
+            cache[fn] = t.replace(p['old'], p['new'], 1); print('correctif appliqué :', p.get('note', ''))
         elif p['new'] in t:
             print('déjà intégré :', p.get('note', ''))
         else:
             sys.exit('correctif introuvable : ' + p.get('note', ''))
-    open(tf, 'w', encoding='utf-8').write(t)
+    for fn, t in cache.items():
+        open(fn, 'w', encoding='utf-8').write(t)
