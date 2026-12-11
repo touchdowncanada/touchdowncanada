@@ -1,0 +1,7 @@
+[build]
+  command = "python3 deploy.py site"
+  publish = "site"
+
+[build.environment]
+  TDC_LANGS = "fr,en"
+  PYTHON_VERSION = "3.12"

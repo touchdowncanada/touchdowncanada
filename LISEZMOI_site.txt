@@ -1,0 +1,47 @@
+TOUCHDOWN CANADA — dossier prêt à mettre en ligne
+
+Ce dossier EST le site. Il ne s'ouvre pas en double-cliquant sur index.html
+(le navigateur bloque le chargement des données depuis un fichier) : il doit
+être servi par un hébergeur web. Pour consulter le site hors ligne, utilisez
+plutôt le fichier unique touchdown_canada_stats_2026_vXX_....html.
+
+MISE EN LIGNE GRATUITE EN 2 MINUTES (Netlify)
+1. Aller sur https://app.netlify.com/drop (créer un compte gratuit au besoin).
+2. Glisser-déposer CE DOSSIER (touchdown_site) dans la page.
+3. Netlify donne une adresse du type https://nom-au-hasard.netlify.app :
+   le site est en ligne. Dans « Site configuration > Change site name »,
+   on peut la changer pour touchdowncanada.netlify.app (si libre).
+
+METTRE À JOUR LE SITE
+Dans Netlify : onglet « Deploys », glisser-déposer le nouveau dossier.
+L'adresse ne change pas.
+
+NOM DE DOMAINE (ex. touchdowncanada.ca)
+1. Acheter le domaine chez un registraire (.ca : environ 15 à 25 $/an).
+2. Dans Netlify : « Domain management > Add a domain », suivre les étapes
+   (changer les serveurs DNS ou ajouter les enregistrements indiqués).
+3. Le certificat HTTPS est fourni gratuitement et automatiquement.
+
+AUTRES HÉBERGEURS
+Vercel, Cloudflare Pages ou GitHub Pages acceptent ce même dossier tel quel :
+c'est un site statique (aucun serveur ni base de données requis).
+
+APPARAÎTRE DANS GOOGLE (Google Search Console, gratuit)
+Ce dossier contient une vraie page par joueur (/joueur/...) et par équipe
+(/equipe/...), plus un plan du site (sitemap.xml) qui les liste toutes.
+1. Aller sur https://search.google.com/search-console et se connecter avec
+   un compte Google.
+2. « Ajouter une propriété » > choisir « Préfixe de l'URL » et entrer
+   https://touchdowncanada.com
+3. Validation : choisir « Balise HTML » et me transmettre la balise
+   (<meta name="google-site-verification" ...>) : je l'ajoute au site et tu
+   redéposes le dossier. Ou choisir « Fournisseur de nom de domaine » si le
+   domaine a été acheté chez Netlify (ajouter l'enregistrement TXT indiqué
+   dans Netlify > Domain management > touchdowncanada.com > DNS settings).
+4. Une fois validé : menu « Sitemaps » > entrer  sitemap.xml  > Envoyer.
+5. Optionnel : « Inspection de l'URL » > entrer l'adresse d'une page
+   importante > « Demander l'indexation ».
+Google met de quelques jours à quelques semaines pour afficher les pages.
+
+Même chose pour Bing (et donc la recherche Windows et Edge) :
+https://www.bing.com/webmasters > « Importer depuis Google Search Console ».
