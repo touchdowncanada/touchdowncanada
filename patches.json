@@ -3,5 +3,15 @@
   "note": "Recherche : classement par pertinence et importance, tolérance aux fautes (11 déc. 2026)",
   "old": "function searchPlayers(q,n=12){q=norm(q).trim();if(q.length<2)return [];const parts=q.split(/\\s+/);\n return PLAYERS.filter(p=>{const h=norm(p.n+' '+TEAMS[p.t].short);return parts.every(x=>h.includes(x))}).sort((a,b)=>(b.s?1:0)-(a.s?1:0)||a.n.localeCompare(b.n,'fr')).slice(0,n)}\n",
   "new": "/* recherche : pertinence (nom exact > début du nom > début d'un mot > ailleurs), puis importance du joueur (statistiques) ; tolère les traits d'union, apostrophes et une faute de frappe */\nconst sNorm=s=>norm(s).replace(/[-'’.]/g,' ').replace(/\\s+/g,' ').trim();\nconst lev1=(a,b)=>{if(Math.abs(a.length-b.length)>1)return false;let i=0,j=0,e=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++e>1)return false;if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}return e+(a.length-i)+(b.length-j)<=1};\nconst pImp=p=>S(p,'pa_y')+S(p,'ru_y')+S(p,'re_y')+15*S(p,'d_tot')+30*(S(p,'k_fgm')+S(p,'pa_td')+S(p,'ru_td')+S(p,'re_td'))+(p.S?1:0);\nfunction searchPlayers(q,n=12){const qq=sNorm(q);if(qq.length<2)return [];const parts=qq.split(' ');\n const scored=[];\n for(const p of PLAYERS){const nm=sNorm(p.n),words=nm.split(' '),hay=nm+' '+sNorm(TEAMS[p.t].short+' '+TEAMS[p.t].name),cmp=hay.replace(/ /g,'');\n  if(!parts.every(x=>hay.includes(x)||cmp.includes(x)))continue;\n  const tier=nm===qq?0:nm.startsWith(qq)?1:parts.every(x=>words.some(w=>w.startsWith(x)))?2:3;\n  scored.push([tier,-pImp(p),p])}\n if(!scored.length){for(const p of PLAYERS){const words=sNorm(p.n).split(' ');if(parts.every(x=>words.some(w=>w.startsWith(x)||(x.length>=4&&lev1(x,w)))))scored.push([4,-pImp(p),p])}}\n scored.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2].n.localeCompare(b[2].n,'fr'));\n return scored.slice(0,n).map(x=>x[2])}\n"
+ },
+ {
+  "note": "Bouton EN : ne chevauche plus « Comparateur » (menu non compressible)",
+  "old": "nav{display:flex;gap:2px;flex-wrap:nowrap;margin-left:auto}",
+  "new": "nav{display:flex;gap:2px;flex-wrap:nowrap;margin-left:auto;flex-shrink:0}"
+ },
+ {
+  "note": "Barre de recherche : largeur minimale",
+  "old": ".search{position:relative;flex:0 1 240px}",
+  "new": ".search{position:relative;flex:0 1 240px;min-width:120px}"
  }
 ]
