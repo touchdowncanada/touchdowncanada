@@ -1,5 +1,5 @@
 [build]
-  command = "python3 deploy.py site"
+  command = "python3 patch.py && python3 deploy.py site"
   publish = "site"
 
 [build.environment]
