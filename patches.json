@@ -24,5 +24,25 @@
   "note": "Robots (Google, Bing…) : pas de bascule automatique en anglais hors /en/",
   "old": " const nl=(navigator.languages&&navigator.languages[0])||navigator.language||'fr';\n",
   "new": " if(/bot|crawl|spider|slurp|lighthouse|headless|google|bing|yandex|baidu|duckduck|facebookexternalhit|embedly|preview/i.test(navigator.userAgent||''))return 'fr';\n const nl=(navigator.languages&&navigator.languages[0])||navigator.language||'fr';\n"
+ },
+ {
+  "note": "En-tête : plus large, logo séparé de la recherche (1/4)",
+  "old": ".top{max-width:1180px;margin:auto;padding:10px 24px;display:flex;align-items:center;gap:22px}",
+  "new": ".top{max-width:1360px;margin:auto;padding:10px 24px;display:flex;align-items:center;gap:22px}"
+ },
+ {
+  "note": "En-tête : le nom du site ne se comprime plus (2/4)",
+  "old": ".brand{display:flex;align-items:center;gap:10px;",
+  "new": ".brand{flex-shrink:0;display:flex;align-items:center;gap:10px;"
+ },
+ {
+  "note": "En-tête : recherche plus large, texte complet visible (3/4)",
+  "old": ".search{position:relative;flex:0 1 240px;min-width:120px}",
+  "new": ".search{position:relative;flex:1 1 320px;max-width:380px;min-width:120px}"
+ },
+ {
+  "note": "En-tête : recherche sur sa propre ligne sous 1340 px (4/4)",
+  "old": "@media(max-width:1100px){.top{flex-wrap:wrap}.search{order:3;flex:1 1 100%}nav{margin-left:auto}}",
+  "new": "@media(max-width:1340px){.top{flex-wrap:wrap}.search{order:3;flex:1 1 100%;max-width:none}nav{margin-left:auto}}"
  }
 ]
