@@ -2,10 +2,11 @@
 # Chaque correctif : {"note": "...", "old": "texte à remplacer", "new": "nouveau texte", "file": "template.html" (par défaut) ou "deploy.py"}
 import json, os, sys
 here = os.path.dirname(os.path.abspath(__file__))
-pf = os.path.join(here, 'patches.json')
-if os.path.exists(pf):
+import glob
+pfs = sorted(glob.glob(os.path.join(here, 'patches*.json')), key=lambda f: (os.path.basename(f) != 'patches.json', f))
+if pfs:
     cache = {}
-    for p in json.load(open(pf, encoding='utf-8')):
+    for p in [q for f in pfs for q in json.load(open(f, encoding='utf-8'))]:
         fn = os.path.join(here, p.get('file', 'template.html'))
         if fn not in cache:
             cache[fn] = open(fn, encoding='utf-8').read()
