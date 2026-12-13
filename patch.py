@@ -18,3 +18,15 @@ if os.path.exists(pf):
             sys.exit('correctif introuvable : ' + p.get('note', ''))
     for fn, t in cache.items():
         open(fn, 'w', encoding='utf-8').write(t)
+
+# couleurs.json : couleurs d'équipes, fusionnées dans corrections.json (section « equipes »)
+cf = os.path.join(here, 'couleurs.json')
+if os.path.exists(cf):
+    cols = {k: v for k, v in json.load(open(cf, encoding='utf-8')).items() if not k.startswith('_')}
+    corr_f = os.path.join(here, 'corrections.json')
+    corr = json.load(open(corr_f, encoding='utf-8')) if os.path.exists(corr_f) else {}
+    eq = corr.setdefault('equipes', {})
+    for t, c in cols.items():
+        eq.setdefault(t, {})['c'] = c
+    json.dump(corr, open(corr_f, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('couleurs appliquées :', len(cols), 'équipes')

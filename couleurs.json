@@ -1,0 +1,13 @@
+{
+ "_note": "Couleurs d'équipes (principale, secondaire) appliquées par-dessus data.json au moment de la construction.",
+ "c-outaouais": ["#0046A0", "#E4343C"],
+ "c-saint-hyacinthe": ["#1D1C1A", "#B8975A"],
+ "c-drummondville": ["#0057B8", "#FFFFFF"],
+ "c-jonquiere": ["#003DA5", "#FFC72C"],
+ "c-garneau": ["#006944", "#111111"],
+ "c-edouard-montpetit": ["#E71939", "#111111"],
+ "c-lennoxville": ["#1D4F9C", "#FFFFFF"],
+ "c-vanier": ["#C8102E", "#FFFFFF"],
+ "c-saint-lambert": ["#0057B8", "#FFFFFF"],
+ "c-thetford": ["#111111", "#C5A572"]
+}
