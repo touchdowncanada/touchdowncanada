@@ -6,13 +6,23 @@
   "new": "for _f in ('favicon.svg', 'favicon.ico', 'apple-touch-icon.png'):\n    shutil.copy(os.path.join(HERE, _f), os.path.join(OUT, _f))\nif os.path.isdir(os.path.join(HERE, 'logos')):\n    shutil.copytree(os.path.join(HERE, 'logos'), os.path.join(OUT, 'logos'), dirs_exist_ok=True)\n"
  },
  {
-  "note": "Fonction logo d'équipe (logos/<id>.png), repli sur la pastille",
+  "note": "Logos d'équipes : badge() affiche le logo quand il existe (logos/<id>.png), sinon la pastille",
   "old": "const badge=(t,size='')=>{",
-  "new": "const LOGOS=new Set(['montreal','western','ubc','c-limoilou','c-saint-hyacinthe','c-outaouais']);\nconst tlogo=(t,px=34)=>LOGOS.has(t)?`<img src=\"/logos/${t}.png\" alt=\"\" width=\"${px}\" height=\"${px}\" style=\"width:${px}px;height:${px}px;object-fit:contain;flex:none\" loading=\"lazy\">`:'';\nconst badge=(t,size='')=>{"
+  "new": "const LOGOS=new Set(['acadia','alberta','bishops','c-beauce','c-drummondville','c-edouard-montpetit','c-john-abbott','c-levis','c-limoilou','c-lionel-groulx','c-montmorency','c-outaouais','c-saint-hyacinthe','c-shawinigan','c-sherbrooke','c-trois-rivieres','c-valleyfield','c-victoriaville','calgary','carleton','concordia','guelph','laurier','laval','manitoba','mcgill','mcmaster','montreal','mta','ottawa','queens','regina','saskatchewan','sherbrooke','smu','stfx','toronto','ubc','waterloo','western','windsor','york']);\nconst tlogo=(t,px=34)=>LOGOS.has(t)?`<img class=\"tlg\" src=\"/logos/${t}.png\" alt=\"\" width=\"${px}\" height=\"${px}\" style=\"width:${px}px;height:${px}px\" loading=\"lazy\">`:'';\nconst badge=(t,size='')=>{if(LOGOS.has(t))return tlogo(t,size==='lg'?72:size==='md'?36:28);"
  },
  {
-  "note": "Champions 2026 : logo de l'équipe au lieu de la pastille",
+  "note": "Champions 2026 : logo de l'équipe",
   "old": "<b style=\"display:flex;align-items:center;gap:7px\">${badge(c.w,'md')}",
   "new": "<b style=\"display:flex;align-items:center;gap:8px\">${tlogo(c.w,38)||badge(c.w,'md')}"
+ },
+ {
+  "note": "Liens d'équipe : petit logo devant le nom (variable --tl)",
+  "old": "const tcol=t=>(TEAMS[t].c||['#0f2340'])[0];",
+  "new": "const tcol=t=>(TEAMS[t].c||['#0f2340'])[0]+(typeof LOGOS!=='undefined'&&LOGOS.has(t)?`;--tl:url(/logos/${t}.png)`:'');"
+ },
+ {
+  "note": "CSS logos",
+  "old": ".tlink:hover{text-decoration:underline}",
+  "new": ".tlink:hover{text-decoration:underline}\n.tlink[style*=\"--tl\"]{border-left:0;padding-left:23px;background:var(--tl) left center/18px 18px no-repeat}\nimg.tlg{object-fit:contain;flex:none;display:inline-block;vertical-align:middle;background:#fff;border-radius:8px;padding:2px;box-sizing:border-box}"
  }
 ]
