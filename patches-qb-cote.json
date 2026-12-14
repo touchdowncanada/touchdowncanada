@@ -1,0 +1,38 @@
+[
+ {
+  "note": "Cote des passeurs (formule NFL/LCF, 0 à 158,3)",
+  "old": "const pct=(a,b)=>b?a/b*100:null, avg=(a,b)=>b?a/b:null;",
+  "new": "const pct=(a,b)=>b?a/b*100:null, avg=(a,b)=>b?a/b:null;\n/* cote d'efficacité des passeurs, formule NFL/LCF : 4 composantes plafonnées à 2,375, échelle de 0 à 158,3 */\nconst qbr=(c,a,y,td,i)=>{if(!a)return null;const cl=x=>Math.max(0,Math.min(2.375,x));return (cl((c/a-.3)*5)+cl((y/a-3)*.25)+cl(td/a*20)+cl(2.375-i/a*25))/6*100};\nconst RTG=p=>qbr(S(p,'pa_c'),S(p,'pa_a'),S(p,'pa_y'),S(p,'pa_td'),S(p,'pa_int'));"
+ },
+ {
+  "note": "Colonne Cote dans les stats de passe (seuil 100 tentatives quand on trie par la cote)",
+  "old": "pass:{label:'Passe',has:p=>S(p,'pa_a')>0,sort:'pa_y',min:p=>S(p,'pa_a')>=20,cols:[\n  ['gp','MJ'],['pa_c','C'],['pa_a','T'],['pct','%',p=>pct(S(p,'pa_c'),S(p,'pa_a')),1],['pa_y','Verges'],['ypa','V/T',p=>avg(S(p,'pa_y'),S(p,'pa_a')),1],['pa_td','TD'],['pa_int','INT'],['pa_lg','Long']]},",
+  "new": "pass:{label:'Passe',has:p=>S(p,'pa_a')>0,sort:'pa_y',min:p=>S(p,'pa_a')>=(ST.stats.sort==='rtg'&&ST.stats.cat==='pass'?100:20),cols:[\n  ['gp','MJ'],['pa_c','C'],['pa_a','T'],['pct','%',p=>pct(S(p,'pa_c'),S(p,'pa_a')),1],['pa_y','Verges'],['ypa','V/T',p=>avg(S(p,'pa_y'),S(p,'pa_a')),1],['pa_td','TD'],['pa_int','INT'],['pa_lg','Long'],['rtg','Cote',p=>RTG(p),1]]},"
+ },
+ {
+  "note": "Traductions EN de la cote",
+  "old": "'Passe':'Passing',",
+  "new": "'Cote':'Rating','Cote passeur':'Passer rating','Passe':'Passing',"
+ },
+ {
+  "note": "Note explicative FR",
+  "old": "Plaqués : solo + ½ aide (norme RSEQ et U SPORTS).",
+  "new": "Plaqués : solo + ½ aide (norme RSEQ et U SPORTS). Cote : cote d’efficacité des passeurs, formule de la NFL et de la LCF (de 0 à 158,3; minimum de 100 tentatives quand on classe par la cote)."
+ },
+ {
+  "note": "Note explicative EN",
+  "old": "Tackles: solo + ½ assisted (RSEQ and U SPORTS standard).",
+  "new": "Tackles: solo + ½ assisted (RSEQ and U SPORTS standard). Rating: passer rating, NFL/CFL formula (0 to 158.3; minimum 100 attempts when ranking by rating)."
+ },
+ {
+  "note": "Fiche joueur : case Cote passeur",
+  "old": "[s('pa_int'),tr('Interceptions lancées')]);",
+  "new": "[s('pa_int'),tr('Interceptions lancées')]);\n if(s('pa_a')>=20)b.splice(b.length-3,0,[fmt(RTG(p),1),tr('Cote passeur')]);"
+ },
+ {
+  "file": "deploy.py",
+  "note": "Page /meneurs/ : palmarès de la cote des passeurs (min. 100 tentatives)",
+  "old": "        lcards += f'<h2 style=\"margin:18px 0 10px\">{e(lname)}</h2>'\n",
+  "new": "        lcards += f'<h2 style=\"margin:18px 0 10px\">{e(lname)}</h2>'\n        def _rt(s):\n            a = s.get('pa_a', 0) or 0\n            if a < 100:\n                return None\n            g = lambda k: s.get(k, 0) or 0\n            cl = lambda x: max(0.0, min(2.375, x))\n            return (cl((g('pa_c') / a - .3) * 5) + cl((g('pa_y') / a - 3) * .25) + cl(g('pa_td') / a * 20) + cl(2.375 - g('pa_int') / a * 25)) / 6 * 100\n        rt = sorted([(p, _rt(phases(p).get('reg') or {})) for p in pool], key=lambda x: -(x[1] or -1))\n        rt = [x for x in rt if x[1] is not None][:10]\n        if rt:\n            fx = lambda v: (f'{v:.1f}'.replace('.', ',') if FR else f'{v:.1f}')\n            lcards += (f'<div class=\"card\"><h2>{\"Cote d’efficacité des passeurs\" if FR else \"Passer rating\"}</h2>'\n                       f'<p class=\"muted small\">{\"Formule de la NFL et de la LCF (0 à 158,3), minimum de 100 tentatives.\" if FR else \"NFL/CFL formula (0 to 158.3), minimum 100 attempts.\"}</p><div class=\"tablewrap\"><table><tbody>'\n                       + ''.join(f'<tr><td class=\"num\">{i + 1}</td><td><a class=\"plink\" href=\"{PP[\"player\"]}{p[\"id\"]}/\">{e(p[\"n\"])}</a></td><td>{tlink(p[\"t\"])}</td><td class=\"num\"><b>{fx(v)}</b></td></tr>' for i, (p, v) in enumerate(rt))\n                       + '</tbody></table></div></div>')\n"
+ }
+]
