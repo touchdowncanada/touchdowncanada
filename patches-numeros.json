@@ -1,0 +1,7 @@
+[
+ {
+  "note": "Onglet Équipe : la colonne # affiche le numéro de chandail (l'onglet Statistiques garde le rang)",
+  "old": "<td class=\"num rank\">${start+i+1}</td><td>${pLink(p)}</td>",
+  "new": "<td class=\"num rank\">${opts.noTeam?esc(p.no||'—'):start+i+1}</td><td>${pLink(p)}</td>"
+ }
+]
