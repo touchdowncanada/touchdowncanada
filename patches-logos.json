@@ -1,0 +1,18 @@
+[
+ {
+  "note": "Copier le dossier logos/ dans le site",
+  "file": "deploy.py",
+  "old": "for _f in ('favicon.svg', 'favicon.ico', 'apple-touch-icon.png'):\n    shutil.copy(os.path.join(HERE, _f), os.path.join(OUT, _f))\n",
+  "new": "for _f in ('favicon.svg', 'favicon.ico', 'apple-touch-icon.png'):\n    shutil.copy(os.path.join(HERE, _f), os.path.join(OUT, _f))\nif os.path.isdir(os.path.join(HERE, 'logos')):\n    shutil.copytree(os.path.join(HERE, 'logos'), os.path.join(OUT, 'logos'), dirs_exist_ok=True)\n"
+ },
+ {
+  "note": "Fonction logo d'équipe (logos/<id>.png), repli sur la pastille",
+  "old": "const badge=(t,size='')=>{",
+  "new": "const LOGOS=new Set(['montreal','western','ubc','c-limoilou','c-saint-hyacinthe','c-outaouais']);\nconst tlogo=(t,px=34)=>LOGOS.has(t)?`<img src=\"/logos/${t}.png\" alt=\"\" width=\"${px}\" height=\"${px}\" style=\"width:${px}px;height:${px}px;object-fit:contain;flex:none\" loading=\"lazy\">`:'';\nconst badge=(t,size='')=>{"
+ },
+ {
+  "note": "Champions 2026 : logo de l'équipe au lieu de la pastille",
+  "old": "<b style=\"display:flex;align-items:center;gap:7px\">${badge(c.w,'md')}",
+  "new": "<b style=\"display:flex;align-items:center;gap:8px\">${tlogo(c.w,38)||badge(c.w,'md')}"
+ }
+]
