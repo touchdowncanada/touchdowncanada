@@ -1,0 +1,8 @@
+[
+ {
+  "note": "Numéros de chandail invalides (-1, -999, xx, INJD, EE…) retirés ; « 20A » devient « 20 »",
+  "file": "deploy.py",
+  "old": "TEAMS, LEAGUES, PLAYERS, GAMES = data['teams'], data['leagues'], data['players'], data['games']\n",
+  "new": "TEAMS, LEAGUES, PLAYERS, GAMES = data['teams'], data['leagues'], data['players'], data['games']\n# numéros de chandail : seulement 0 à 99 (une lettre collée, ex. « 20A », est retirée) ; -1, -999, « xx », « INJD »… sont effacés\n_nbad = 0\nfor _p in PLAYERS:\n    if 'no' in _p:\n        _m = re.fullmatch(r'(\\d{1,2})[A-Za-z]?', str(_p.get('no') or '').strip())\n        if _m:\n            _p['no'] = _m.group(1)\n        else:\n            _nbad += 1 if str(_p.get('no') or '').strip() else 0\n            _p.pop('no')\nprint('numéros de chandail invalides retirés :', _nbad)\n"
+ }
+]
