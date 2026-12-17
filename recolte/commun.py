@@ -75,9 +75,9 @@ def ecrire_json(chemin, obj, compact=False):
 
 
 def points(s):
-    """Points marqués, même formule que le site : 6 par TD + transformations + 3 par placement + simples."""
+    """Points marqués : 6 par TD + transformations (1) + 3 par placement + simples + 2 par transformation de 2 points."""
     td = sum(s.get(k, 0) for k in ('ru_td', 're_td', 'pr_td', 'kr_td', 'd_td'))
-    return 6 * td + s.get('k_patm', 0) + 3 * s.get('k_fgm', 0) + s.get('k_s', 0)
+    return 6 * td + s.get('k_patm', 0) + 3 * s.get('k_fgm', 0) + s.get('k_s', 0) + 2 * s.get('pt2', 0)
 
 
 def additionner(dst, src):
