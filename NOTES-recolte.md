@@ -26,7 +26,7 @@ Branche : `recolte-2027` (partie de `a-publier`). Rien ici n'est en ligne avant 
 | **S1 RSEQ** `s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=…` | ✅ JSON | Matchs (pré/saison/séries), classement, **totaux officiels** (`LeagueFootballStats`) |
 | **S1 RSEQ** `s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=…` | ✅ JSON | Feuille : `{Visiting,Home}TeamFootballStats` (une ligne complète par joueur), présences. Numéro -1 = absent |
 | Sidearm (17 sites d'universités) | ✅ HTML (robots.txt autorise /sports/) | Calendrier, feuilles `/sports/football/stats/<saison>/<adv>/boxscore/<id>`, alignements (+ photos en JSON-LD) |
-| Compilation RSEQ universitaire (vercel.app → stockage Supabase « privé », clé anon publique) | ⚠️ | **Ne pas utiliser sans l'accord de Charles-Olivier** (stockage d'un tiers) |
+| **Compilation RSEQ universitaire** (vercel.app → `matchs-<saison>.json` + un XML StatCrew par match) | ✅ | Appartient au RSEQ ; **usage autorisé par Charles-Olivier** (17 déc.). Lue comme le fait la page (config publique de commun.js) |
 | usports.ca, oua.ca, sites PrestoSports (AUS, Carleton, Ottawa) | ❌ 403 | Ne pas contourner |
 | rseq-stats.ca | ❌ 403 | Inutile : S1 donne tout |
 
@@ -51,13 +51,20 @@ Les séries (y compris le Bol d'Or D3) sont dans `PostSeasonGames` de ces ligues
 - Saskatchewan : alignement non lu (adresse ou gabarit différent) → à vérifier.
 - Matchs RSEQ avec Bishop's/McGill : couverts par Sidearm (noms complets ; la compilation 2026 utilisait des initiales → doublons).
 
-**Non couverts en 2026** : 17 AUS + Carleton–Ottawa (PrestoSports) ; 16 matchs RSEQ universitaires entre Laval, Montréal,
-Sherbrooke et Concordia (+ 2 séries) → source à décider (Concordia sur Sidearm ? compilation avec accord ?).
+**RSEQ universitaire (compilation StatCrew)** — `recolte/rsequ.py`, `recolte/statcrew.py`, `recolte/test_rsequ_2026.py`
+- 27/27 matchs (saison + séries), pointages par quart identiques ; **1735/1745 lignes de joueurs identiques**.
+- Écarts : simples (rouges, `k_s`) à tirer du jeu par jeu (<scores>/<plays>), et une distance de placement
+  (la compilation recalcule la distance sur terrain canadien : voir `lirePlacements` dans commun.js).
+- Noms complets dans le XML → identifiants `<équipe>-<prénom-nom>` (en 2026 : initiales, ex. `montreal-a-carmosino`).
+  → prévoir une correspondance 2026 → 2027 (numéro + équipe + nom) et des redirections 301.
+- Transformations de 2 points : clé `pt2` (comptée dans les points).
+
+**Non couverts** : 17 matchs AUS + Carleton–Ottawa (PrestoSports bloqué) — reporté. Le lecteur StatCrew servira si l'accès est obtenu.
 
 ## À faire (dans l'ordre)
 1. S1 : retirer les zéros après addition ; anomalie si nos totaux ≠ totaux officiels.
 2. Sidearm : préférer le site local ; Saskatchewan ; identifiants des joueurs non résolus (créer `<équipe>-<slug(nom affiché)>`).
-3. Universitaire RSEQ (Laval, Montréal, Sherbrooke, Concordia) : source.
+3. RSEQ universitaire : simples (k_s) et distance des placements ; correspondance des identifiants 2026.
 4. `recolte/hebdo.py` + `ci/recolte.sh` : récolte incrémentale (matchs des 14 derniers jours), état dans `recolte/etat/`,
    complétude par niveau (universitaire / collégial), publication en deux temps (commit dans `main` sans [skip netlify]),
    anomalies → issue GitHub (gh issue create, GH_TOKEN fourni par le workflow).
