@@ -613,3 +613,5 @@ Feuilles lues : 92 matchs distincts (sur 152 liens) en 187 s
 - feuille nouvelle (absente du site) ×1
 
 Durée : 188 s
+fichiers XML listés : 27 ['2026-01.xml', '2026-02.xml', '2026-03.xml', '2026-04.xml', '2026-05.xml']
+ok

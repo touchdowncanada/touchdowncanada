@@ -1,0 +1,299 @@
+{
+  "saison": "2026-2027",
+  "ligue": "Ligue de Football",
+  "equipes": [
+    {
+      "id": "MTL",
+      "nom": "Carabins",
+      "ville": "Montréal",
+      "nom_en": "Carabins"
+    },
+    {
+      "id": "BIS",
+      "nom": "Gaiters",
+      "ville": "Bishop's",
+      "nom_en": "Gaiters"
+    },
+    {
+      "id": "MCG",
+      "nom": "Redbirds",
+      "ville": "McGill",
+      "nom_en": "Redbirds"
+    },
+    {
+      "id": "LAV",
+      "nom": "Rouge et Or",
+      "ville": "Laval",
+      "nom_en": "Rouge et Or"
+    },
+    {
+      "id": "CONC",
+      "nom": "Stingers",
+      "ville": "Concordia",
+      "nom_en": "Stingers"
+    },
+    {
+      "id": "SHE",
+      "nom": "Vert & Or",
+      "ville": "Sherbrooke",
+      "nom_en": "Vert & Or"
+    }
+  ],
+  "calendrier": [
+    {
+      "no": "01",
+      "date": "2026-09-04",
+      "visiteur": "Montréal",
+      "receveur": "Sherbrooke",
+      "endroit": "Stade de l'Université"
+    },
+    {
+      "no": "02",
+      "date": "2026-09-05",
+      "visiteur": "McGill",
+      "receveur": "Bishop's",
+      "endroit": "Coulter Field"
+    },
+    {
+      "no": "03",
+      "date": "2026-09-05",
+      "visiteur": "Concordia",
+      "receveur": "Laval",
+      "endroit": "Stade TELUS-UL (ext.)"
+    },
+    {
+      "no": "04",
+      "date": "2026-09-11",
+      "visiteur": "Laval",
+      "receveur": "McGill",
+      "endroit": "Stade Percival-Molson"
+    },
+    {
+      "no": "05",
+      "date": "2026-09-12",
+      "visiteur": "Sherbrooke",
+      "receveur": "Bishop's",
+      "endroit": "Coulter Field"
+    },
+    {
+      "no": "06",
+      "date": "2026-09-12",
+      "visiteur": "Montréal",
+      "receveur": "Concordia",
+      "endroit": "Concordia Stadium"
+    },
+    {
+      "no": "07",
+      "date": "2026-09-18",
+      "visiteur": "Bishop's",
+      "receveur": "Montréal",
+      "endroit": "CEPSUM"
+    },
+    {
+      "no": "08",
+      "date": "2026-09-19",
+      "visiteur": "McGill",
+      "receveur": "Concordia",
+      "endroit": "Concordia Stadium"
+    },
+    {
+      "no": "09",
+      "date": "2026-09-19",
+      "visiteur": "Sherbrooke",
+      "receveur": "Laval",
+      "endroit": "Stade TELUS-UL (ext.)"
+    },
+    {
+      "no": "10",
+      "date": "2026-09-26",
+      "visiteur": "Concordia",
+      "receveur": "Bishop's",
+      "endroit": "Coulter Field"
+    },
+    {
+      "no": "11",
+      "date": "2026-09-26",
+      "visiteur": "Montréal",
+      "receveur": "Laval",
+      "endroit": "Stade TELUS-UL (ext.)"
+    },
+    {
+      "no": "12",
+      "date": "2026-09-26",
+      "visiteur": "McGill",
+      "receveur": "Sherbrooke",
+      "endroit": "Stade de l'Université"
+    },
+    {
+      "no": "13",
+      "date": "2026-10-03",
+      "visiteur": "Laval",
+      "receveur": "Concordia",
+      "endroit": "Concordia Stadium"
+    },
+    {
+      "no": "14",
+      "date": "2026-10-03",
+      "visiteur": "Sherbrooke",
+      "receveur": "Montréal",
+      "endroit": "CEPSUM"
+    },
+    {
+      "no": "15",
+      "date": "2026-10-04",
+      "visiteur": "Bishop's",
+      "receveur": "McGill",
+      "endroit": "Stade Percival-Molson"
+    },
+    {
+      "no": "16",
+      "date": "2026-10-16",
+      "visiteur": "Concordia",
+      "receveur": "Montréal",
+      "endroit": "CEPSUM"
+    },
+    {
+      "no": "17",
+      "date": "2026-10-17",
+      "visiteur": "Bishop's",
+      "receveur": "Sherbrooke",
+      "endroit": "Stade de l'Université"
+    },
+    {
+      "no": "18",
+      "date": "2026-10-18",
+      "visiteur": "McGill",
+      "receveur": "Laval",
+      "endroit": "Stade TELUS-UL (ext.)"
+    },
+    {
+      "no": "19",
+      "date": "2026-10-24",
+      "visiteur": "Laval",
+      "receveur": "Bishop's",
+      "endroit": "Coulter Field"
+    },
+    {
+      "no": "20",
+      "date": "2026-10-24",
+      "visiteur": "Montréal",
+      "receveur": "McGill",
+      "endroit": "Stade Percival-Molson"
+    },
+    {
+      "no": "21",
+      "date": "2026-10-24",
+      "visiteur": "Concordia",
+      "receveur": "Sherbrooke",
+      "endroit": "Stade de l'Université"
+    },
+    {
+      "no": "22",
+      "date": "2026-10-30",
+      "visiteur": "Sherbrooke",
+      "receveur": "McGill",
+      "endroit": "Stade Percival-Molson"
+    },
+    {
+      "no": "23",
+      "date": "2026-10-31",
+      "visiteur": "Bishop's",
+      "receveur": "Concordia",
+      "endroit": "Concordia Stadium"
+    },
+    {
+      "no": "24",
+      "date": "2026-10-31",
+      "visiteur": "Laval",
+      "receveur": "Montréal",
+      "endroit": "CEPSUM"
+    }
+  ],
+  "matchs": [
+    "2026-01.xml",
+    "2026-02.xml",
+    "2026-03.xml",
+    "2026-04.xml",
+    "2026-05.xml",
+    "2026-06.xml",
+    "2026-07.xml",
+    "2026-08.xml",
+    "2026-09.xml",
+    "2026-10.xml",
+    "2026-11.xml",
+    "2026-12.xml",
+    "2026-13.xml",
+    "2026-14.xml",
+    "2026-15.xml",
+    "2026-16.xml",
+    "2026-17.xml",
+    "2026-18.xml",
+    "2026-19.xml",
+    "2026-20.xml",
+    "2026-21.xml",
+    "2026-22.xml",
+    "2026-23.xml",
+    "2026-24.xml"
+  ],
+  "calendrier_series": [
+    {
+      "no": "S01",
+      "ronde": "demi",
+      "date": "2026-11-07",
+      "visiteur": "McGill",
+      "receveur": "Montréal",
+      "endroit": "CEPSUM"
+    },
+    {
+      "no": "S02",
+      "ronde": "demi",
+      "date": "2026-11-07",
+      "visiteur": "Concordia",
+      "receveur": "Laval",
+      "endroit": "Stade TELUS-UL (ext.)"
+    },
+    {
+      "no": "S03",
+      "ronde": "finale",
+      "date": "2026-11-14",
+      "visiteur": "Montréal",
+      "receveur": "Laval",
+      "endroit": "Stade TELUS-UL (ext.)"
+    }
+  ],
+  "series": [
+    "2026-S01.xml",
+    "2026-S02.xml",
+    "2026-S03.xml"
+  ],
+  "corrections_noms": {
+    "J. Martel-Joseph": "J Martel-Joseph",
+    "J. Martel-Josep": "J Martel-Joseph",
+    "C. Dubois-Farrar": "C-E Dubois-Farrar",
+    "Carl-Emile Dubois-Farrar": "C-E Dubois-Farrar",
+    "C. Dubois-Farra": "C-E Dubois-Farrar",
+    "T. Lamarche-Le.": "T Lamarche-Leroux",
+    "Y. Andre nenon": "Y-A Nenon",
+    "Yves-André Nenon": "Y-A Nenon",
+    "C. Ledoux": "C-A Ledoux",
+    "Charles-Antoine Ledoux": "C-A Ledoux",
+    "Jean-Gabriel Mecteau": "J-G Mecteau",
+    "Gabriel Andre Mecteau": "J-G Mecteau",
+    "David-William Pigeon": "D-W Pigeon",
+    "D. Pigeon": "D-W Pigeon",
+    "Charles-Hugo Thomassin": "C-H Thomassin",
+    "C. Thomassin": "C-H Thomassin",
+    "Isaac Pepin": "I Pepin",
+    "Isaac Pépin": "I Pepin",
+    "Adrian KLINDZIC-DOVIAL": "A KLINDZIC-DOVIAL",
+    "Adrian Klindzic-Dovial": "A KLINDZIC-DOVIAL",
+    "Ryan Quackenbush": "R Quackenbush",
+    "Davide Quackenbush": "R Quackenbush",
+    "Jacob Belair": "J Belair",
+    "Jacob Bélair": "J Belair",
+    "Billy J pernier": "B-J pernier",
+    "Billy-Jonas Pernier": "B-J pernier"
+  },
+  "_NOTE_MATCHS": "Les 24 matchs de la saison reguliere sont pre-listes ci-dessous, dans l ordre du calendrier. Un fichier absent du bucket est simplement ignore par le site (aucune erreur). Il suffit donc de televerser le XML apres chaque match, sans modifier ce fichier.",
+  "_NOTE_SERIES": "Series eliminatoires : deux listes A PART de calendrier et matchs, jamais fusionnees. Quand les equipes sont connues, remplacer les positions (4e position...) par les villes exactes de la liste equipes et l endroit ; sans cela la carte reste non cliquable. Le XML se televerse sous le nom liste dans series (2026-S01.xml...)."
+}

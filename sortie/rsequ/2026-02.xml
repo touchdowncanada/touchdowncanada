@@ -1,0 +1,1159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fbgame source="PrestoSports" version="7.21.0" generated="9/5/2026" platformId="stats2.0"> 
+  <venue gameid="" visid="MCG" visname="McGill" homeid="BIS" homename="Bishop's" date="2026-09-05" location="Coulter Field" stadium="" start="01:00 PM EDT" end="" duration="" delay="" attend="1701" schednote="" leaguegame="Y" neutralgame="N" postseason="N"> 
+    <officials ref="Yvan Gatien" ump="Jacques Nudi" line="" lj="Marc-André Genest" bj="Scott Dewitt" fj="Alexandre Boily" sj="Richard Gagne" sc="John Edwards" cj=""/>  
+    <rules qtrs="4" mins="15" downs="3" yds="10" kospot="45" kotbspot="20" tbspot="20" patspot="5" safspot="35" td="6" fg="3" pat="1" patx="2" saf="2" defpat="0" rouge="1" field="110" toh="3" sackrush="Y" fgaplay="Y" netpunttb="Y"/> 
+  </venue>  
+  <status complete="Y" running="F"/>  
+  <team vh="V" code="CA018" id="MCG" name="McGill" record="`0-0" conf-record="0-0" abb="MCG"> 
+    <linescore prds="4" line="0,10,9,6" score="25"> 
+      <lineprd prd="1" score="0"/>  
+      <lineprd prd="2" score="10"/>  
+      <lineprd prd="3" score="9"/>  
+      <lineprd prd="4" score="6"/> 
+    </linescore>  
+    <totals totoff_plays="59" totoff_yards="428" totoff_avg="7.3"> 
+      <firstdowns no="23" rush="13" pass="8" penalty="2"/>  
+      <penalties no="10" yds="85"/>  
+      <conversions thirdconv="0" thirdatt="2" fourthconv="0" fourthatt="0"/>  
+      <fumbles no="1" lost="0"/>  
+      <misc top="50:44" ona="0" onm="0" yds="0"/>  
+      <redzone att="0" scores="0" points="0" tdrush="0" tdpass="0" fgmade="1" endfga="0" enddowns="0" endint="0" endfumb="0" endhalf="0" endgame="0"/>  
+      <rush att="30" td="2" long="31" loss="0" yds="182" gain="182"/>  
+      <pass att="29" td="1" long="52" yds="246" comp="14" sacks="1" sackyds="7" int="0"/>  
+      <rcv long="52" no="14" td="1" yds="246"/>  
+      <punt avg="41.8" blkd="0" fc="0" inside20="6" long="51" no="8" plus50="0" tb="0" yds="334"/>  
+      <ko no="4" ob="0" tb="0" yds="210"/>  
+      <fg att="1" blkd="0" long="16" made="1"/>  
+      <pat kickatt="2" kickmade="2" rushmade="0"/>  
+      <defense fr="1" fryds="0" int="1" intyds="0" sacks="3" sackyds="15" sacksa="0" sacksua="3" tacka="12" tackua="35" tot_tack="47" tflua="6"/>  
+      <kr long="22" no="2" td="0" yds="29"/>  
+      <pr long="12" no="6" td="0" yds="35"/>  
+      <ir long="0" no="1" td="0" yds="0"/>  
+      <scoring td="3" fg="1" patkick="2"/> 
+    </totals>  
+    <player uni="1" name="Jerry Momo" checkname="MOMO,JERRY" shortname="Jerry Momo" gp="1" code="1" playerId="7k91s9hr1xhuwn0v"> 
+      <rush att="22" td="1" long="31" loss="0" yds="157" gain="157"/>  
+      <rcv long="5" no="1" td="0" yds="5"/>  
+      <scoring td="1"/> 
+    </player>  
+    <player uni="2" name="Olivier Jean" checkname="JEAN,OLIVIER" shortname="Olivier Jean" gp="1" code="2" playerId="h2mnoqgghz8lyap0"/>  
+    <player uni="3" name="Abdala Traore" checkname="TRAORE,ABDALA" shortname="Abdala Traore" gp="1" code="3" playerId="a61sap1qcchpketr"> 
+      <rcv long="30" no="6" td="1" yds="98"/>  
+      <defense fr="1" fryds="0"/>  
+      <kr long="22" no="1" td="0" yds="22"/>  
+      <fumbles no="1" lost="0"/>  
+      <scoring td="1"/> 
+    </player>  
+    <player uni="4" name="Samuel Macieira" checkname="MACIEIRA,SAMUEL" shortname="Samuel Macieira" gp="1" code="4" playerId="1zfliq38u60drexh"> 
+      <rcv long="19" no="2" td="0" yds="27"/> 
+    </player>  
+    <player uni="8" name="Elyott Boissonneault" checkname="BOISSONNEAULT,ELYOTT" shortname="Elyott Boissonneault" gp="1" code="8" playerId="u9mio8bx5u5ii23j"> 
+      <defense tacka="0" tackua="1" tot_tack="1"/> 
+    </player>  
+    <player uni="9" name="Victor Paradis" checkname="PARADIS,VICTOR" shortname="Victor Paradis" gp="1" code="9" playerId="qgnvdn17e7wxks1o"> 
+      <defense tacka="0" tackua="2" tot_tack="2"/> 
+    </player>  
+    <player uni="12" name="Elliott Drapeau" checkname="DRAPEAU,ELLIOTT" shortname="Elliott Drapeau" gp="1" code="12" playerId="nz4dd92z5edqky4j"> 
+      <rush att="2" td="0" long="5" loss="0" yds="8" gain="8"/>  
+      <pass att="29" td="1" long="52" yds="246" comp="14" sacks="1" sackyds="7" int="0"/> 
+    </player>  
+    <player uni="13" name="Hubert Drouin" checkname="DROUIN,HUBERT" shortname="Hubert Drouin" gp="1" code="13" playerId="w8ystuudkoai3zep"> 
+      <rcv long="13" no="2" td="0" yds="25"/> 
+    </player>  
+    <player uni="16" name="Charles-Hugo Chatila" checkname="CHATILA,CHARLES-HUGO" shortname="Charles-Hugo Chatila" gp="1" code="16" playerId="kx28mqkitw7pyv2e"> 
+      <defense tacka="0" tackua="1" tot_tack="1"/> 
+    </player>  
+    <player uni="17" name="Stivan Sotirov" checkname="SOTIROV,STIVAN" shortname="Stivan Sotirov" gp="1" code="17" playerId="ng93e36inonjsyg5"> 
+      <pr long="12" no="2" td="0" yds="12"/> 
+    </player>  
+    <player uni="18" name="Antonio Gioffre" checkname="GIOFFRE,ANTONIO" shortname="Antonio Gioffre" gp="1" code="18" playerId="qzxjehza61qepnth"> 
+      <rcv long="52" no="2" td="0" yds="55"/> 
+    </player>  
+    <player uni="21" name="Hugo Chevalier" checkname="CHEVALIER,HUGO" shortname="Hugo Chevalier" gp="1" code="21" playerId="4a65bage17vl90q1"> 
+      <defense tacka="2" tackua="4" tot_tack="6"/> 
+    </player>  
+    <player uni="22" name="Justin Perron" checkname="PERRON,JUSTIN" shortname="Justin Perron" gp="1" code="22" playerId="jbep1yoqxof49ggq"> 
+      <defense tacka="1" tackua="0" tot_tack="1"/>  
+      <pr long="7" no="1" td="0" yds="7"/> 
+    </player>  
+    <player uni="23" name="Zachary Couture" checkname="COUTURE,ZACHARY" shortname="Zachary Couture" gp="1" code="23" playerId="5lz1i3qahw9nx7r0"> 
+      <rush att="2" td="0" long="7" loss="0" yds="14" gain="14"/> 
+    </player>  
+    <player uni="24" name="Brian Milien" checkname="MILIEN,BRIAN" shortname="Brian Milien" gp="1" code="24" playerId="fhdkgq39zplhctbu"> 
+      <defense int="1" intyds="0" sacka="0" sackua="1" sackyds="7" tacka="0" tackua="2" tot_tack="2" tfla="0" tflua="1" tflyds="0"/>  
+      <ir long="0" no="1" td="0" yds="0"/> 
+    </player>  
+    <player uni="25" name="Thomas Cote" checkname="COTE,THOMAS" shortname="Thomas Cote" gp="1" code="25" playerId="xw3ec5n1zox9oar1"> 
+      <defense tacka="0" tackua="3" tot_tack="3"/> 
+    </player>  
+    <player uni="26" name="Christophe Roy" checkname="ROY,CHRISTOPHE" shortname="Christophe Roy" gp="1" code="26" playerId="mouk6yd3szafj5qc"> 
+      <defense tacka="1" tackua="0" tot_tack="1"/> 
+    </player>  
+    <player uni="28" name="Isaac Marceau" checkname="MARCEAU,ISAAC" shortname="Isaac Marceau" gp="1" code="28" playerId="vkql2j6av97xp2oy"> 
+      <punt avg="41.8" blkd="0" fc="0" inside20="6" long="51" no="8" plus50="0" tb="0" yds="334"/> 
+    </player>  
+    <player uni="29" name="Mario Dellifraine" checkname="DELLIFRAINE,MARIO" shortname="Mario Dellifraine" gp="1" code="29" playerId="1g1gk351zuito42o"> 
+      <ko no="4" ob="0" tb="0" yds="210"/>  
+      <fg att="1" blkd="0" long="16" made="1"/>  
+      <pat kickatt="2" kickmade="2" passatt="0" passmade="0" rcvmade="0" retfatt="0" retfmade="0" retkatt="0" retkmade="0" rushatt="0" rushmade="0"/>  
+      <scoring fg="1" patkick="2"/> 
+    </player>  
+    <player uni="30" name="Edouard Therien" checkname="THERIEN,EDOUARD" shortname="Edouard Therien" gp="1" code="30" playerId="5e4s6biry357mzi4"> 
+      <rush att="3" td="1" long="2" loss="0" yds="4" gain="4"/>  
+      <scoring td="1"/> 
+    </player>  
+    <player uni="31" name="Julien Panet-Raymond" checkname="PANET-RAYMOND,JULIEN" shortname="Julien Panet-Raymond" gp="1" code="31" playerId="gt04opuxkxrxzg0l"> 
+      <defense tacka="0" tackua="3" tot_tack="3"/> 
+    </player>  
+    <player uni="32" name="Thomas Angelin" checkname="ANGELIN,THOMAS" shortname="Thomas Angelin" gp="1" code="32" playerId="opcnjxjyqqqpirza"> 
+      <defense tacka="0" tackua="1" tot_tack="1"/> 
+    </player>  
+    <player uni="33" name="Philippe Bouthot" checkname="BOUTHOT,PHILIPPE" shortname="Philippe Bouthot" gp="1" code="33" playerId="1m9vzv09xxu48cbh"> 
+      <defense tacka="2" tackua="3" tot_tack="5" tfla="0" tflua="1" tflyds="0"/> 
+    </player>  
+    <player uni="36" name="Paul Pellet" checkname="PELLET,PAUL" shortname="Paul Pellet" gp="1" code="36" playerId="rxz7tdchy1bbevxs"> 
+      <defense tacka="2" tackua="3" tot_tack="5" tfla="0" tflua="1" tflyds="0"/> 
+    </player>  
+    <player uni="41" name="Logan Toupin" checkname="TOUPIN,LOGAN" shortname="Logan Toupin" gp="1" code="41" playerId="ar3oc1q99qewe56j"> 
+      <defense tacka="0" tackua="2" tot_tack="2"/> 
+    </player>  
+    <player uni="44" name="Alexandre Milnes-Pominville" checkname="MILNES-POMINVILLE,ALEXANDRE" shortname="Alexandre Milnes-Pominville" gp="1" code="44" playerId="5i0eyqvr7s0i5kcr"> 
+      <defense tacka="1" tackua="4" tot_tack="5" tfla="0" tflua="1" tflyds="0"/> 
+    </player>  
+    <player uni="47" name="Mathieu Proulx" checkname="PROULX,MATHIEU" shortname="Mathieu Proulx" gp="1" code="47" playerId="e0zwtgi3syivtevh"> 
+      <defense tacka="0" tackua="1" tot_tack="1"/> 
+    </player>  
+    <player uni="84" name="Charles Barakett" checkname="BARAKETT,CHARLES" shortname="Charles Barakett" gp="1" code="84" playerId="a000h9mrdc5lm89a"> 
+      <rcv long="36" no="1" td="0" yds="36"/>  
+      <kr long="7" no="1" td="0" yds="7"/>  
+      <pr long="10" no="3" td="0" yds="16"/> 
+    </player>  
+    <player uni="91" name="Pierre-Olivier Gagnon" checkname="GAGNON,PIERRE-OLIVIER" shortname="Pierre-Olivier Gagnon" gp="1" code="91" playerId="xqjcp0x3d4xr0jo1"> 
+      <defense sacka="0" sackua="1" sackyds="5" tacka="1" tackua="1" tot_tack="2" tfla="0" tflua="1" tflyds="0"/> 
+    </player>  
+    <player uni="92" name="Frederic Beneteau" checkname="BENETEAU,FREDERIC" shortname="Frederic Beneteau" gp="1" code="92" playerId="wodr6fa8ylmh0soe"> 
+      <defense tacka="1" tackua="1" tot_tack="2"/> 
+    </player>  
+    <player uni="94" name="Raphael Beaudoin" checkname="BEAUDOIN,RAPHAEL" shortname="Raphael Beaudoin" gp="1" code="94" playerId="mxuek91jj7jep223"> 
+      <defense tacka="0" tackua="1" tot_tack="1"/> 
+    </player>  
+    <player uni="95" name="Charles-Hugo Thomassin" checkname="THOMASSIN,CHARLES-HUGO" shortname="Charles-Hugo Thomassin" gp="1" code="95" playerId="o3646y6rtvhko7h4"> 
+      <defense sacka="0" sackua="1" sackyds="3" tacka="1" tackua="2" tot_tack="3" tfla="0" tflua="1" tflyds="0"/> 
+    </player>  
+    <player uni="TM" name="Team" checkname="TEAM" shortname="Team" gp="1" code="198" playerId="TM-0003011d-fd48-4e9f-9c1e-1d1f0d0a1e65"> 
+      <rush att="1" td="0" long="0" loss="0" yds="-1" gain="-1"/> 
+    </player> 
+  </team>  
+  <team vh="H" code="CA003" id="BIS" name="Bishop's" record="0-0" conf-record="0-0" abb="BIS"> 
+    <linescore prds="4" line="3,7,3,0" score="13"> 
+      <lineprd prd="1" score="3"/>  
+      <lineprd prd="2" score="7"/>  
+      <lineprd prd="3" score="3"/>  
+      <lineprd prd="4" score="0"/> 
+    </linescore>  
+    <totals totoff_plays="50" totoff_yards="330" totoff_avg="6.6"> 
+      <firstdowns no="17" rush="8" pass="8" penalty="1"/>  
+      <penalties no="10" yds="89"/>  
+      <conversions thirdconv="0" thirdatt="3" fourthconv="0" fourthatt="0"/>  
+      <fumbles no="0" lost="0"/>  
+      <misc top="18:50" ona="0" onm="0" yds="0"/>  
+      <redzone att="0" scores="0" points="0" tdrush="0" tdpass="0" fgmade="1" endfga="0" enddowns="0" endint="0" endfumb="0" endhalf="0" endgame="0"/>  
+      <rush att="23" td="1" long="33" loss="0" yds="123" gain="123"/>  
+      <pass att="27" td="0" long="34" yds="207" comp="16" sacks="3" sackyds="15" int="1"/>  
+      <rcv long="34" no="16" td="0" yds="207"/>  
+      <punt avg="34.1" blkd="0" fc="0" inside20="1" long="49" no="7" plus50="0" tb="0" yds="239"/>  
+      <ko no="2" ob="0" tb="0" yds="111"/>  
+      <fg att="2" blkd="0" long="36" made="2"/>  
+      <pat kickatt="1" kickmade="1" rushmade="0"/>  
+      <defense ff="1" fr="0" fryds="0" sacks="1" sackyds="7" sacksa="0" sacksua="1" tacka="18" tackua="34" tot_tack="52" tflua="4"/>  
+      <kr long="20" no="4" td="0" yds="53"/>  
+      <pr long="15" no="6" td="0" yds="34"/>  
+      <scoring td="1" fg="2" patkick="1"/> 
+    </totals>  
+    <player uni="0" name="Jet Wilson" checkname="WILSON,JET" shortname="Jet Wilson" gp="1" code="0" playerId="dcccq0z3qo6wdp6l"> 
+      <defense ff="1" tacka="2" tackua="3" tot_tack="5"/> 
+    </player>  
+    <player uni="2" name="Alex MacDonald" checkname="MACDONALD,ALEX" shortname="Alex MacDonald" gp="1" code="2" playerId="xyvc7t36k8qrlss4"> 
+      <defense tacka="2" tackua="9" tot_tack="11" tfla="0" tflua="2" tflyds="0"/> 
+    </player>  
+    <player uni="3" name="Cedric Maurice" checkname="MAURICE,CEDRIC" shortname="Cedric Maurice" gp="1" code="3" playerId="ksftp9kqrl1radtn"> 
+      <rcv long="23" no="2" td="0" yds="26"/>  
+      <pr long="15" no="6" td="0" yds="34"/> 
+    </player>  
+    <player uni="4" name="Alex Lazic" checkname="LAZIC,ALEX" shortname="Alex Lazic" gp="1" code="4" playerId="vfmhkg5tjahxw8lr"> 
+      <defense sacka="0" sackua="1" sackyds="7" tacka="0" tackua="1" tot_tack="1" tfla="0" tflua="1" tflyds="0"/> 
+    </player>  
+    <player uni="5" name="Mouhamadou Dia" checkname="DIA,MOUHAMADOU" shortname="Mouhamadou Dia" gp="1" code="5" playerId="fix5pj9rgs515os0"> 
+      <rush att="5" td="0" long="18" loss="0" yds="34" gain="34"/>  
+      <rcv long="5" no="1" td="0" yds="5"/> 
+    </player>  
+    <player uni="7" name="Mathieu Bellavance" checkname="BELLAVANCE,MATHIEU" shortname="Mathieu Bellavance" gp="1" code="7" playerId="k9wni3trrg0v06ge"> 
+      <rush att="3" td="0" long="13" loss="0" yds="23" gain="23"/>  
+      <pass att="6" td="0" long="32" yds="55" comp="2" sacks="1" sackyds="7" int="0"/> 
+    </player>  
+    <player uni="8" name="Sean Deasy" checkname="DEASY,SEAN" shortname="Sean Deasy" gp="1" code="8" playerId="uixzdzhg5ody7prk"> 
+      <defense tacka="1" tackua="0" tot_tack="1"/> 
+    </player>  
+    <player uni="9" name="Justin Quirion" checkname="QUIRION,JUSTIN" shortname="Justin Quirion" gp="1" code="9" playerId="6ha2187hq08indx5"> 
+      <rush att="3" td="0" long="9" loss="0" yds="13" gain="13"/>  
+      <pass att="21" td="0" long="34" yds="152" comp="14" sacks="2" sackyds="8" int="1"/> 
+    </player>  
+    <player uni="11" name="Christophe Pellerin" checkname="PELLERIN,CHRISTOPHE" shortname="Christophe Pellerin" gp="1" code="11" playerId="3v3lk0jelcua6b8u"> 
+      <rcv long="34" no="3" td="0" yds="62"/> 
+    </player>  
+    <player uni="12" name="Theodore Tanguay" checkname="TANGUAY,THEODORE" shortname="Theodore Tanguay" gp="1" code="12" playerId="zmef7rkmnswkuguh"> 
+      <defense tacka="0" tackua="2" tot_tack="2"/> 
+    </player>  
+    <player uni="13" name="Joseph Manga" checkname="MANGA,JOSEPH" shortname="Joseph Manga" gp="1" code="13" playerId="822x810m8cnvhpe6"> 
+      <defense tacka="1" tackua="0" tot_tack="1"/> 
+    </player>  
+    <player uni="14" name="Simon Robitaille" checkname="ROBITAILLE,SIMON" shortname="Simon Robitaille" gp="1" code="14" playerId="5keov8uupib57ubw"/>  
+    <player uni="16" name="Mathieu Déry" checkname="DÉRY,MATHIEU" shortname="Mathieu Déry" gp="1" code="16" playerId="tot070l6g24dexs5"> 
+      <defense tacka="1" tackua="2" tot_tack="3"/> 
+    </player>  
+    <player uni="17" name="Joey Julien" checkname="JULIEN,JOEY" shortname="Joey Julien" gp="1" code="17" playerId="coh7tzvyqy61w9tp"> 
+      <rcv long="16" no="2" td="0" yds="20"/> 
+    </player>  
+    <player uni="18" name="Charles-Edouard Bizier" checkname="BIZIER,CHARLES-EDOUARD" shortname="Charles-Edouard Bizier" gp="1" code="18" playerId="i0zp2cxlvkwdzy4t"> 
+      <rcv long="32" no="3" td="0" yds="66"/>  
+      <kr long="17" no="1" td="0" yds="17"/> 
+    </player>  
+    <player uni="20" name="Russel Agbor" checkname="AGBOR,RUSSEL" shortname="Russel Agbor" gp="1" code="20" playerId="lbde8lhs716vq958"> 
+      <rush att="5" td="0" long="11" loss="0" yds="19" gain="19"/> 
+    </player>  
+    <player uni="21" name="Sasha Jouthe-Klang" checkname="JOUTHE-KLANG,SASHA" shortname="Sasha Jouthe-Klang" gp="1" code="21" playerId="exquxqfyj0b9g2ep"> 
+      <rush att="4" td="0" long="33" loss="0" yds="40" gain="40"/>  
+      <kr long="20" no="3" td="0" yds="36"/> 
+    </player>  
+    <player uni="22" name="Cayden Rae" checkname="RAE,CAYDEN" shortname="Cayden Rae" gp="1" code="22" playerId="nlw441htfie1wgzl"> 
+      <defense tacka="1" tackua="2" tot_tack="3"/> 
+    </player>  
+    <player uni="26" name="Nicholas Golasovsky" checkname="GOLASOVSKY,NICHOLAS" shortname="Nicholas Golasovsky" gp="1" code="26" playerId="gj1rwrxcgqat1a5j"> 
+      <rcv long="5" no="1" td="0" yds="5"/> 
+    </player>  
+    <player uni="27" name="Isak Parenteau" checkname="PARENTEAU,ISAK" shortname="Isak Parenteau" gp="1" code="27" playerId="igit8xq21ze35qn7"> 
+      <defense tacka="3" tackua="1" tot_tack="4"/> 
+    </player>  
+    <player uni="28" name="Raphael Louis" checkname="LOUIS,RAPHAEL" shortname="Raphael Louis" gp="1" code="28" playerId="qd8zy79ww5er5m3e"> 
+      <rush att="1" td="1" long="13" loss="0" yds="13" gain="13"/>  
+      <scoring td="1"/> 
+    </player>  
+    <player uni="31" name="Bilal El Kebbachi" checkname="KEBBACHI,BILAL EL" shortname="Bilal El Kebbachi" gp="1" code="31" playerId="j2v7vbprbql5gjvs"> 
+      <defense tacka="1" tackua="3" tot_tack="4"/> 
+    </player>  
+    <player uni="32" name="Fischer Genge" checkname="GENGE,FISCHER" shortname="Fischer Genge" gp="1" code="32" playerId="hv96xdfhkv81v6ki"> 
+      <ko no="2" ob="0" tb="0" yds="111"/> 
+    </player>  
+    <player uni="36" name="Guillaume Brousseau" checkname="BROUSSEAU,GUILLAUME" shortname="Guillaume Brousseau" gp="1" code="36" playerId="77sh9yc4zq07x1dd"> 
+      <punt avg="34.1" blkd="0" fc="0" inside20="1" long="49" no="7" plus50="0" tb="0" yds="239"/>  
+      <fg att="2" blkd="0" long="36" made="2"/>  
+      <pat kickatt="1" kickmade="1" passatt="0" passmade="0" rcvmade="0" retfatt="0" retfmade="0" retkatt="0" retkmade="0" rushatt="0" rushmade="0"/>  
+      <defense tacka="0" tackua="1" tot_tack="1"/>  
+      <scoring fg="2" patkick="1"/> 
+    </player>  
+    <player uni="38" name="Howard Jiao" checkname="JIAO,HOWARD" shortname="Howard Jiao" gp="1" code="38" playerId="zymwkufghayyrggr"> 
+      <defense tacka="1" tackua="3" tot_tack="4"/> 
+    </player>  
+    <player uni="43" name="Dylan Woodward" checkname="WOODWARD,DYLAN" shortname="Dylan Woodward" gp="1" code="43" playerId="cbwpb51xk13c3yis"> 
+      <defense tacka="0" tackua="1" tot_tack="1"/> 
+    </player>  
+    <player uni="44" name="Mathieu Payette" checkname="PAYETTE,MATHIEU" shortname="Mathieu Payette" gp="1" code="44" playerId="udfsq6h1ycow0d9w"> 
+      <defense tacka="1" tackua="2" tot_tack="3"/> 
+    </player>  
+    <player uni="45" name="Muhammed Ibraheem" checkname="IBRAHEEM,MUHAMMED" shortname="Muhammed Ibraheem" gp="1" code="45" playerId="896my7eisb4uz0x3"> 
+      <defense tacka="0" tackua="1" tot_tack="1"/> 
+    </player>  
+    <player uni="55" name="Charles-Arthur Mvele" checkname="MVELE,CHARLES-ARTHUR" shortname="Charles-Arthur Mvele" gp="1" code="55" playerId="4gfjj1pahm9qk1pt"> 
+      <defense tacka="1" tackua="0" tot_tack="1"/> 
+    </player>  
+    <player uni="80" name="Lionel Ostiguy" checkname="OSTIGUY,LIONEL" shortname="Lionel Ostiguy" gp="1" code="80" playerId="wnrd1ogyr8rebys1"> 
+      <rush att="1" td="0" long="0" loss="0" yds="-1" gain="-1"/>  
+      <rcv long="10" no="2" td="0" yds="18"/> 
+    </player>  
+    <player uni="88" name="Timoté Nehma-Lacasse" checkname="NEHMA-LACASSE,TIMOTÉ" shortname="Timoté Nehma-Lacasse" gp="1" code="88" playerId="ew016t4ifgo56e0c"> 
+      <rcv long="5" no="2" td="0" yds="5"/> 
+    </player>  
+    <player uni="90" name="Arnaud Burkel" checkname="BURKEL,ARNAUD" shortname="Arnaud Burkel" gp="1" code="90" playerId="0ddatacg6ti52irs"> 
+      <defense tacka="1" tackua="0" tot_tack="1"/> 
+    </player>  
+    <player uni="92" name="Francois Richer" checkname="RICHER,FRANCOIS" shortname="Francois Richer" gp="1" code="92" playerId="ikc1e08fj6giudtn"> 
+      <defense tacka="1" tackua="1" tot_tack="2"/> 
+    </player>  
+    <player uni="94" name="Louis-Simon Robert" checkname="ROBERT,LOUIS-SIMON" shortname="Louis-Simon Robert" gp="1" code="94" playerId="csk6jz2kfrm4fkpb"> 
+      <defense tacka="1" tackua="2" tot_tack="3" tfla="0" tflua="1" tflyds="0"/> 
+    </player>  
+    <player uni="TM" name="Team" checkname="TEAM" shortname="Team" gp="1" code="198" playerId="TM-1360d4ee-b1ee-42c5-b0d4-27785ce1c862"> 
+      <rush att="1" td="0" long="0" loss="0" yds="-18" gain="-18"/> 
+    </player> 
+  </team>  
+  <scores> 
+    <score how="field goal" qtr="1" team="BIS" scorer="Guillaume Brousseau" vh="H" type="FG" clock="12:20" driveindex="1" hscore="3" vscore="0" yds="36" top="2:40" plays="6" drive="48"/>  
+    <score how="field goal" qtr="1" team="MCG" scorer="Mario Dellifraine" vh="V" type="FG" clock="13:25" driveindex="7" hscore="3" vscore="3" yds="16" top="1:53" plays="5" drive="48"/>  
+    <score how="rush" patby="Guillaume Brousseau" qtr="2" team="BIS" scorer="Raphael Louis" vh="H" type="TD" clock="10:13" driveindex="9" hscore="9" vscore="3" yds="13" patres="GOOD" pattype="KICK" patpts="1"/>  
+    <score how="rush" patby="Mario Dellifraine" qtr="2" team="MCG" scorer="Edouard Therien" vh="V" type="TD" clock="00:29" driveindex="14" hscore="10" vscore="9" yds="1" top="0:29" plays="3" drive="11" patres="GOOD" pattype="KICK" patpts="1"/>  
+    <score how="pass" patby="Mario Dellifraine" qtr="3" team="MCG" scorer="Elliott Drapeau" vh="V" type="TD" clock="12:09" driveindex="16" hscore="10" vscore="16" yds="14" top="2:59" plays="6" drive="83" patres="GOOD" pattype="KICK" patpts="1"/>  
+    <score how="safety" qtr="3" team="MCG" scorer="Team" vh="V" type="SAF" clock="10:02" driveindex="19" hscore="10" vscore="19" yds="0" top="0:55" plays="3" drive="57"/>  
+    <score how="rush" patby="Elliott Drapeau" qtr="4" team="MCG" scorer="Jerry Momo" vh="V" type="TD" clock="05:25" driveindex="22" hscore="13" vscore="25" yds="1" top="5:36" plays="11" drive="105" patres="FAIL" pattype="PASS" patpts="2"/> 
+  </scores>  
+  <fgas/>  
+  <drives> 
+    <drive driveindex="1" vh="H" yards="48" top="02:40" end="FieldGoal,1,12:20,27" end_how="FieldGoal" end_qtr="1" end_time="12:20" end_spot="MCG27" start="FieldGoal,1,15:00,75" start_how="FieldGoal" start_qtr="1" start_time="15:00" start_spot="BIS35" plays="6" team="BIS"/>  
+    <drive driveindex="2" vh="V" yards="66" top="03:25" end="Turnover,1,08:55,101" end_how="Turnover" end_qtr="1" end_time="08:55" end_spot="BIS09" start="FieldGoal,1,12:20,35" start_how="FieldGoal" start_qtr="1" start_time="12:20" start_spot="MCG35" plays="7" team="MCG"/>  
+    <drive driveindex="3" vh="H" yards="57" top="03:07" end="Punt,1,05:48,44" end_how="Punt" end_qtr="1" end_time="05:48" end_spot="MCG44" start="Turnover,1,08:55,101" start_how="Turnover" start_qtr="1" start_time="08:55" start_spot="BIS09" plays="5" team="BIS"/>  
+    <drive driveindex="4" vh="H" yards="40" top="01:28" end="Turnover,1,04:20,48" end_how="Turnover" end_qtr="1" end_time="04:20" end_spot="MCG48" start="Punt,1,05:48,88" start_how="Punt" start_qtr="1" start_time="05:48" start_spot="BIS22" plays="2" team="BIS"/>  
+    <drive driveindex="5" vh="V" yards="55" top="01:46" end="Punt,1,02:34,103" end_how="Punt" end_qtr="1" end_time="02:34" end_spot="BIS07" start="Turnover,1,04:20,48" start_how="Turnover" start_qtr="1" start_time="04:20" start_spot="MCG48" plays="4" team="MCG"/>  
+    <drive driveindex="6" vh="H" yards="50" top="02:16" end="Punt,1,00:18,53" end_how="Punt" end_qtr="1" end_time="00:18" end_spot="MCG53" start="Punt,1,02:34,103" start_how="Punt" start_qtr="1" start_time="02:34" start_spot="BIS07" plays="5" team="BIS"/>  
+    <drive driveindex="7" vh="V" yards="48" top="01:53" end="FieldGoal,2,13:25,101" end_how="FieldGoal" end_qtr="2" end_time="13:25" end_spot="BIS09" start="Punt,1,00:18,53" start_how="Punt" start_qtr="1" start_time="00:18" start_spot="MCG53" plays="5" team="MCG"/>  
+    <drive driveindex="8" vh="H" yards="-26" top="00:00" end="FieldGoal,2,13:25,101" end_how="FieldGoal" end_qtr="2" end_time="13:25" end_spot="BIS09" start="FieldGoal,2,13:25,75" start_how="FieldGoal" start_qtr="2" start_time="13:25" start_spot="BIS35" plays="1" team="BIS"/>  
+    <drive driveindex="9" vh="H" yards="-26" top="03:19" end="FieldGoal,2,10:06,101" end_how="FieldGoal" end_qtr="2" end_time="10:06" end_spot="BIS09" start="FieldGoal,2,13:25,75" start_how="FieldGoal" start_qtr="2" start_time="13:25" start_spot="BIS35" plays="6" team="BIS"/>  
+    <drive driveindex="10" vh="V" yards="49" top="05:36" end="Turnover,2,04:30,75" end_how="Turnover" end_qtr="2" end_time="04:30" end_spot="BIS35" start="Punt,2,10:06,26" start_how="Punt" start_qtr="2" start_time="10:06" start_spot="MCG26" plays="9" team="MCG"/>  
+    <drive driveindex="11" vh="H" yards="47" top="02:04" end="Punt,2,02:26,28" end_how="Punt" end_qtr="2" end_time="02:26" end_spot="MCG28" start="Turnover,2,04:30,75" start_how="Turnover" start_qtr="2" start_time="04:30" start_spot="BIS35" plays="4" team="BIS"/>  
+    <drive driveindex="12" vh="V" yards="57" top="00:48" end="Punt,2,01:38,85" end_how="Punt" end_qtr="2" end_time="01:38" end_spot="BIS25" start="Punt,2,02:26,28" start_how="Punt" start_qtr="2" start_time="02:26" start_spot="MCG28" plays="4" team="MCG"/>  
+    <drive driveindex="13" vh="H" yards="-14" top="00:44" end="Punt,2,00:54,99" end_how="Punt" end_qtr="2" end_time="00:54" end_spot="BIS11" start="Punt,2,01:38,85" start_how="Punt" start_qtr="2" start_time="01:38" start_spot="BIS25" plays="4" team="BIS"/>  
+    <drive driveindex="14" vh="V" yards="11" top="00:29" end="Touchdown,2,00:25,110" end_how="Touchdown" end_qtr="2" end_time="00:25" end_spot="BIS00" start="Punt,2,00:54,99" start_how="Punt" start_qtr="2" start_time="00:54" start_spot="BIS11" plays="3" team="MCG"/>  
+    <drive driveindex="15" vh="H" yards="14" top="00:25" end="Halftime,3,15:00,65" end_how="Halftime" end_qtr="3" end_time="15:00" end_spot="BIS45" start="Touchdown,2,00:25,79" start_how="Touchdown" start_qtr="2" start_time="00:25" start_spot="BIS31" plays="2" team="BIS"/>  
+    <drive driveindex="16" vh="V" yards="83" top="02:59" end="Touchdown,3,12:01,110" end_how="Touchdown" end_qtr="3" end_time="12:01" end_spot="BIS00" start="Touchdown,3,15:00,27" start_how="Touchdown" start_qtr="3" start_time="15:00" start_spot="MCG27" plays="6" team="MCG"/>  
+    <drive driveindex="17" vh="H" yards="48" top="00:20" end="Turnover,3,11:41,56" end_how="Turnover" end_qtr="3" end_time="11:41" end_spot="BIS54" start="Punt,3,12:01,104" start_how="Punt" start_qtr="3" start_time="12:01" start_spot="BIS06" plays="1" team="BIS"/>  
+    <drive driveindex="18" vh="V" yards="36" top="00:44" end="Punt,3,10:57,92" end_how="Punt" end_qtr="3" end_time="10:57" end_spot="BIS18" start="Turnover,3,11:41,56" start_how="Turnover" start_qtr="3" start_time="11:41" start_spot="BIS54" plays="3" team="MCG"/>  
+    <drive driveindex="19" vh="H" yards="57" top="00:55" end="Safety,3,10:02,35" end_how="Safety" end_qtr="3" end_time="10:02" end_spot="MCG35" start="Punt,3,10:57,92" start_how="Punt" start_qtr="3" start_time="10:57" start_spot="BIS18" plays="3" team="BIS"/>  
+    <drive driveindex="20" vh="V" yards="43" top="06:23" end="Punt,3,03:39,78" end_how="Punt" end_qtr="3" end_time="03:39" end_spot="BIS32" start="Safety,3,10:02,35" start_how="Safety" start_qtr="3" start_time="10:02" start_spot="MCG35" plays="3" team="MCG"/>  
+    <drive driveindex="21" vh="V" yards="55" top="07:45" end="Punt,4,10:54,90" end_how="Punt" end_qtr="4" end_time="10:54" end_spot="BIS20" start="Punt,3,03:39,35" start_how="Punt" start_qtr="3" start_time="03:39" start_spot="MCG35" plays="6" team="MCG"/>  
+    <drive driveindex="22" vh="V" yards="105" top="05:36" end="Touchdown,4,05:18,110" end_how="Touchdown" end_qtr="4" end_time="05:18" end_spot="BIS00" start="Safety,4,10:54,5" start_how="Safety" start_qtr="4" start_time="10:54" start_spot="MCG05" plays="11" team="MCG"/>  
+    <drive driveindex="23" vh="H" yards="-13" top="01:07" end="Punt,4,04:11,92" end_how="Punt" end_qtr="4" end_time="04:11" end_spot="BIS18" start="Touchdown,4,05:18,79" start_how="Touchdown" start_qtr="4" start_time="05:18" start_spot="BIS31" plays="3" team="BIS"/>  
+    <drive driveindex="24" vh="V" yards="20" top="01:51" end="Punt,4,02:20,57" end_how="Punt" end_qtr="4" end_time="02:20" end_spot="BIS53" start="Punt,4,04:11,37" start_how="Punt" start_qtr="4" start_time="04:11" start_spot="MCG37" plays="4" team="MCG"/>  
+    <drive driveindex="25" vh="H" yards="-5" top="00:00" end="Turnover,4,02:20,62" end_how="Turnover" end_qtr="4" end_time="02:20" end_spot="BIS48" start="Punt,4,02:20,57" start_how="Punt" start_qtr="4" start_time="02:20" start_spot="BIS53" plays="4" team="BIS"/>  
+    <drive driveindex="26" vh="V" yards="30" top="01:15" end="Punt,4,01:05,92" end_how="Punt" end_qtr="4" end_time="01:05" end_spot="BIS18" start="Turnover,4,02:20,62" start_how="Turnover" start_qtr="4" start_time="02:20" start_spot="BIS48" plays="3" team="MCG"/>  
+    <drive driveindex="27" vh="H" yards="27" top="00:25" end="Turnover,4,00:40,65" end_how="Turnover" end_qtr="4" end_time="00:40" end_spot="BIS45" start="Punt,4,01:05,92" start_how="Punt" start_qtr="4" start_time="01:05" start_spot="BIS18" plays="5" team="BIS"/>  
+    <drive driveindex="28" vh="V" yards="25" top="10:14" end="Punt,4,10:54,90" end_how="Punt" end_qtr="4" end_time="10:54" end_spot="BIS20" start="Turnover,4,00:40,65" start_how="Turnover" start_qtr="4" start_time="00:40" start_spot="BIS45" plays="3" team="MCG"/> 
+  </drives>  
+  <plays format="summary"> 
+    <qtr number="1" text="1st"> 
+      <play context="V,1,10,V45" spot="MCG45" down="1" togo="10" hasball="MCG" text="MCG ball on MCG45, clock 15:00." newcontext="V,1,10,V45" clock="15:00" playid="0,1,0"/>  
+      <play context="V,1,10,V45" spot="MCG45" down="1" togo="10" hasball="MCG" text="Mario Dellifraine kickoff 50 yards to the BIS15, Sasha Jouthe-Klang return 20 yards to the BIS35 (Thomas Cote), clock 14:54." newcontext="H,1,10,H35" type="K" clock="14:54" playid="0,2,1"> 
+        <p_ko gain="50" vh="V" name="Mario Dellifraine"/>  
+        <p_kr gain="20" vh="H" name="Sasha Jouthe-Klang"/>  
+        <p_tk vh="V" name="Thomas Cote"/> 
+      </play>  
+      <drivestart driveindex="1,2" spot="H35" vh="H" clock="14:54" poss="H,H35,14:54"/>  
+      <play context="H,1,10,H35" spot="BIS35" down="1" togo="10" hasball="BIS" text="Justin Quirion pass complete to Christophe Pellerin for 5 yards to the BIS40 (Philippe Bouthot), clock 14:54." newcontext="H,2,5,H40" type="P" clock="14:54" playid="1,1,2"> 
+        <p_pa gain="5" rcv="11" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Philippe Bouthot"/> 
+      </play>  
+      <play context="H,2,5,H40" spot="BIS40" down="2" togo="5" hasball="BIS" text="Mouhamadou Dia rush for 7 yards to the BIS47 (Philippe Bouthot), clock 14:54." newcontext="H,1,10,H47" type="R" clock="14:54" playid="1,2,3"> 
+        <p_ru gain="7" vh="H" name="Mouhamadou Dia"/>  
+        <p_tk vh="V" name="Philippe Bouthot"/> 
+      </play>  
+      <play context="H,1,10,H47" spot="BIS47" down="1" togo="10" hasball="BIS" text="Sasha Jouthe-Klang rush for 33 yards to the MCG30, out-of-bounds, clock 14:54." newcontext="H,1,10,V30" type="R" clock="14:54" ob="y" playid="1,3,4"> 
+        <p_ru gain="33" vh="H" name="Sasha Jouthe-Klang"/> 
+      </play>  
+      <play context="H,1,10,V30" spot="MCG30" down="1" togo="10" hasball="BIS" text="Justin Quirion pass incomplete to Simon Robitaille, clock 14:54." newcontext="H,2,10,V30" type="P" clock="14:54" playid="1,4,5"> 
+        <p_pa rcv="14" vh="H" qb="Justin Quirion" result="INC"/> 
+      </play>  
+      <play context="H,2,10,V30" spot="MCG30" down="2" togo="10" hasball="BIS" text="Mouhamadou Dia rush for 3 yards to the MCG27 (Mathieu Proulx), clock 14:54." newcontext="H,3,7,V27" type="R" clock="14:54" playid="1,5,6"> 
+        <p_ru gain="3" vh="H" name="Mouhamadou Dia"/>  
+        <p_tk vh="V" name="Mathieu Proulx"/> 
+      </play>  
+      <play context="H,3,7,V27" spot="MCG27" down="3" togo="7" hasball="BIS" text="Guillaume Brousseau field goal attempt from 36 GOOD, MCG ball on MCG35, clock 12:20." newcontext="V,1,10,V35" type="F" clock="12:20" score="Y" playid="1,6,7"> 
+        <p_fg vh="H" name="Guillaume Brousseau" distance="36" result="GOOD" score="Y"/> 
+      </play>  
+      <score V="0" H="3"/>  
+      <drivesum driveindex="1" complete="Y" plays="6" yards="48" top="02:34"/>  
+      <play context="V,1,10,V35" spot="MCG35" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 8 yards to the MCG43 (Howard Jiao), clock 12:20." newcontext="V,2,2,V43" type="R" clock="12:20" playid="1,7,8"> 
+        <p_ru gain="8" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Howard Jiao"/> 
+      </play>  
+      <play context="V,2,2,V43" spot="MCG43" down="2" togo="2" hasball="MCG" text="Jerry Momo rush for 17 yards to the BIS50 (Cayden Rae), clock 12:20." newcontext="V,1,10,H50" type="R" clock="12:20" playid="1,8,9"> 
+        <p_ru gain="17" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Cayden Rae"/> 
+      </play>  
+      <play context="V,1,10,H50" spot="BIS50" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Olivier Jean, clock 12:20." newcontext="V,2,10,H50" type="P" clock="12:20" playid="1,9,10"> 
+        <p_pa rcv="2" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,2,10,H50" spot="BIS50" down="2" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Charles Barakett for 36 yards to the BIS14, out-of-bounds, clock 12:20." newcontext="V,1,10,H14" type="P" clock="12:20" ob="y" playid="1,10,11"> 
+        <p_pa gain="36" rcv="84" vh="V" qb="Elliott Drapeau" result="COMP"/> 
+      </play>  
+      <play context="V,1,10,H14" spot="BIS14" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 6 yards to the BIS08, out-of-bounds, clock 12:20." newcontext="V,2,4,H08" type="R" clock="12:20" ob="y" playid="1,11,12"> 
+        <p_ru gain="6" vh="V" name="Jerry Momo"/> 
+      </play>  
+      <play context="V,2,4,H08" spot="BIS08" down="2" togo="4" hasball="MCG" text="Jerry Momo rush for 2 yards to the BIS06 (Mathieu Payette; Isak Parenteau), clock 12:20." newcontext="V,3,2,H06" type="R" clock="12:20" playid="1,12,13"> 
+        <p_ru gain="2" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Mathieu Payette"/>  
+        <p_tk vh="H" name="Isak Parenteau" assist="Y"/> 
+      </play>  
+      <play context="V,3,2,H06" spot="BIS06" down="3" togo="2" hasball="MCG" text="Jerry Momo rush for loss of 3 yards to the BIS09 (Alex MacDonald), clock 08:55." newcontext="H,1,10,H09" type="R" clock="08:55" playid="1,13,14"> 
+        <p_ru gain="-3" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Alex MacDonald"/> 
+      </play>  
+      <play context="H,1,10,H09" spot="BIS09" down="1" togo="10" hasball="BIS" text="Justin Quirion pass incomplete to Simon Robitaille, PENALTY MCG pass interference 15 yards to the BIS24, NO PLAY, clock 08:55." newcontext="H,1,10,H24" type="P" clock="08:55" playid="1,14,15"> 
+        <p_pn code="PI" vh="V" result="ACCEPT" at="H09" yards="15" type="Pass Interference"/> 
+      </play>  
+      <drivestart driveindex="2,15" spot="H09" vh="H" clock="08:55" poss="H,H09,08:55"/>  
+      <play context="H,1,10,H24" spot="BIS24" down="1" togo="10" hasball="BIS" text="PENALTY BIS illegal procedure 5 yards to the BIS19, clock 08:55." newcontext="H,1,15,H19" type="E" clock="08:55" playid="2,1,16"> 
+        <p_pn code="IP" vh="H" result="ACCEPT" at="H24" yards="5" type="Illegal Procedure"/> 
+      </play>  
+      <play context="H,1,15,H19" spot="BIS19" down="1" togo="15" hasball="BIS" text="Russel Agbor rush for 11 yards to the BIS30 (Brian Milien), clock 08:55." newcontext="H,2,4,H30" type="R" clock="08:55" playid="2,2,17"> 
+        <p_ru gain="11" vh="H" name="Russel Agbor"/>  
+        <p_tk vh="V" name="Brian Milien"/> 
+      </play>  
+      <play context="H,2,4,H30" spot="BIS30" down="2" togo="4" hasball="BIS" text="Russel Agbor rush for loss of 2 yards to the BIS28 (Philippe Bouthot), clock 08:55." newcontext="H,3,6,H28" type="R" clock="08:55" playid="2,3,18"> 
+        <p_ru gain="-2" vh="H" name="Russel Agbor"/>  
+        <p_tk vh="V" name="Philippe Bouthot"/> 
+      </play>  
+      <play context="H,3,6,H28" spot="BIS28" down="3" togo="6" hasball="BIS" text="Guillaume Brousseau punt 38 yards to the MCG44, out-of-bounds, clock 07:19." newcontext="V,1,10,V44" type="U" clock="07:19" ob="y" playid="2,4,19"> 
+        <p_pu gain="38" vh="H" name="Guillaume Brousseau"/> 
+      </play>  
+      <drivesum driveindex="2" complete="Y" plays="2" yards="4" top="01:36"/>  
+      <drivestart driveindex="3,20" spot="V44" vh="V" clock="07:19" poss="V,V44,07:19"/>  
+      <play context="V,1,10,V44" spot="MCG44" down="1" togo="10" hasball="MCG" text="PENALTY MCG th 5 yards to the MCG39, clock 07:19." newcontext="V,1,15,V39" type="E" clock="07:19" playid="3,1,20"> 
+        <p_pn code="TH" vh="V" result="ACCEPT" at="V44" yards="5" type="TH"/> 
+      </play>  
+      <play context="V,1,15,V39" spot="MCG39" down="1" togo="15" hasball="MCG" text="Jerry Momo rush for 9 yards to the MCG48 (Dylan Woodward), clock 07:19." newcontext="V,2,6,V48" type="R" clock="07:19" playid="3,2,21"> 
+        <p_ru gain="9" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Dylan Woodward"/> 
+      </play>  
+      <play context="V,2,6,V48" spot="MCG48" down="2" togo="6" hasball="MCG" text="Jerry Momo rush for 5 yards to the MCG53 (Howard Jiao), PENALTY MCG illegal participation 10 yards to the MCG43, clock 07:19." newcontext="V,2,11,V43" type="R" clock="07:19" playid="3,3,22"> 
+        <p_ru gain="5" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Howard Jiao"/>  
+        <p_pn code="PA" vh="V" result="ACCEPT" at="V53" yards="10" type="Illegal Participation"/> 
+      </play>  
+      <play context="V,2,11,V43" spot="MCG43" down="2" togo="11" hasball="MCG" text="Isaac Marceau punt 48 yards to the BIS19, Cedric Maurice return 3 yards to the BIS22 (Thomas Cote), clock 05:48." newcontext="H,1,10,H22" type="U" clock="05:48" playid="3,4,23"> 
+        <p_pu gain="48" vh="V" name="Isaac Marceau"/>  
+        <p_pr gain="3" vh="H" name="Cedric Maurice"/>  
+        <p_tk vh="V" name="Thomas Cote"/> 
+      </play>  
+      <drivesum driveindex="3" complete="Y" plays="2" yards="-1" top="01:31"/>  
+      <drivestart driveindex="4,24" spot="H22" vh="H" clock="05:48" poss="H,H22,05:48"/>  
+      <play context="H,1,10,H22" spot="BIS22" down="1" togo="10" hasball="BIS" text="Sasha Jouthe-Klang rush for 1 yard to the BIS23 (Charles-Hugo Thomassin; Philippe Bouthot), clock 05:48." newcontext="H,2,9,H23" type="R" clock="05:48" playid="4,1,24"> 
+        <p_ru gain="1" vh="H" name="Sasha Jouthe-Klang"/>  
+        <p_tk vh="V" name="Charles-Hugo Thomassin"/>  
+        <p_tk vh="V" name="Philippe Bouthot" assist="Y"/> 
+      </play>  
+      <play context="H,2,9,H23" spot="BIS23" down="2" togo="9" hasball="BIS" text="Justin Quirion pass complete to Timoté Nehma-Lacasse for no gain to the BIS23 (Thomas Angelin), clock 05:48." newcontext="H,3,9,H23" type="P" clock="05:48" playid="4,2,25"> 
+        <p_pa gain="0" rcv="88" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Thomas Angelin"/> 
+      </play>  
+      <play context="H,3,9,H23" spot="BIS23" down="3" togo="9" hasball="BIS" text="Guillaume Brousseau punt 32 yards to the 55 yardline, Charles Barakett return 3 yards to the BIS52, PENALTY MCG illegal block 10 yards to the MCG48, clock 04:20." newcontext="V,1,10,V48" type="U" clock="04:20" playid="4,3,26"> 
+        <p_pu gain="32" vh="H" name="Guillaume Brousseau"/>  
+        <p_pr gain="3" vh="V" name="Charles Barakett"/>  
+        <p_pn code="BL" vh="V" result="ACCEPT" at="H52" yards="10" type="Illegal Block"/> 
+      </play>  
+      <drivesum driveindex="4" complete="Y" plays="2" yards="1" top="01:28"/>  
+      <drivestart driveindex="5,27" spot="V48" vh="V" clock="04:20" poss="V,V48,04:20"/>  
+      <play context="V,1,10,V48" spot="MCG48" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Hubert Drouin for 13 yards to the BIS49 (Jet Wilson), clock 04:20." newcontext="V,1,10,H49" type="P" clock="04:20" playid="5,1,27"> 
+        <p_pa gain="13" rcv="13" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Jet Wilson"/> 
+      </play>  
+      <play context="V,1,10,H49" spot="BIS49" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Antonio Gioffre, clock 04:20." newcontext="V,2,10,H49" type="P" clock="04:20" playid="5,2,28"> 
+        <p_pa rcv="18" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,2,10,H49" spot="BIS49" down="2" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Charles Barakett, clock 04:20." newcontext="V,3,10,H49" type="P" clock="04:20" playid="5,3,29"> 
+        <p_pa rcv="84" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,3,10,H49" spot="BIS49" down="3" togo="10" hasball="MCG" text="Isaac Marceau punt 42 yards to the BIS07, out-of-bounds, clock 02:34." newcontext="H,1,10,H07" type="U" clock="02:34" ob="y" playid="5,4,30"> 
+        <p_pu gain="42" vh="V" name="Isaac Marceau"/> 
+      </play>  
+      <drivesum driveindex="5" complete="Y" plays="3" yards="13" top="01:46"/>  
+      <drivestart driveindex="6,31" spot="H07" vh="H" clock="02:34" poss="H,H07,02:34"/>  
+      <play context="H,1,10,H07" spot="BIS07" down="1" togo="10" hasball="BIS" text="Justin Quirion pass complete to Timoté Nehma-Lacasse for 5 yards to the BIS12 (Alexandre Milnes-Pominville), clock 02:34." newcontext="H,2,5,H12" type="P" clock="02:34" playid="6,1,31"> 
+        <p_pa gain="5" rcv="88" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Alexandre Milnes-Pominville"/> 
+      </play>  
+      <play context="H,2,5,H12" spot="BIS12" down="2" togo="5" hasball="BIS" text="Justin Quirion pass complete to Charles-Edouard Bizier for 8 yards to the BIS20 (Julien Panet-Raymond), clock 02:34." newcontext="H,1,10,H20" type="P" clock="02:34" playid="6,2,32"> 
+        <p_pa gain="8" rcv="18" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Julien Panet-Raymond"/> 
+      </play>  
+      <play context="H,1,10,H20" spot="BIS20" down="1" togo="10" hasball="BIS" text="Justin Quirion rush for 2 yards to the BIS22, out-of-bounds, clock 02:34." newcontext="H,2,8,H22" type="R" clock="02:34" ob="y" playid="6,3,33"> 
+        <p_ru gain="2" vh="H" name="Justin Quirion"/> 
+      </play>  
+      <play context="H,2,8,H22" spot="BIS22" down="2" togo="8" hasball="BIS" text="Justin Quirion rush for 9 yards to the BIS31, PENALTY BIS holding declined, clock 02:34." newcontext="H,1,10,H31" type="R" clock="02:34" playid="6,4,34"> 
+        <p_ru gain="9" vh="H" name="Justin Quirion"/>  
+        <p_pn code="HO" vh="H" result="DECLINE" type="Holding"/> 
+      </play>  
+      <play context="H,1,10,H31" spot="BIS31" down="1" togo="10" hasball="BIS" text="Guillaume Brousseau punt 36 yards to the MCG43, Charles Barakett return 10 yards to the MCG53 (Louis-Simon Robert), clock 00:18." newcontext="V,1,10,V53" type="U" clock="00:18" playid="6,5,35"> 
+        <p_pu gain="36" vh="H" name="Guillaume Brousseau"/>  
+        <p_pr gain="10" vh="V" name="Charles Barakett"/>  
+        <p_tk vh="H" name="Louis-Simon Robert"/> 
+      </play>  
+      <drivesum driveindex="6" complete="Y" plays="4" yards="24" top="02:16"/>  
+      <drivestart driveindex="7,36" spot="V53" vh="V" clock="00:18" poss="V,V53,00:18"/>  
+      <play context="V,1,10,V53" spot="MCG53" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 4 yards to the BIS53 (Francois Richer; Arnaud Burkel), clock 00:18." newcontext="V,2,6,H53" type="R" clock="00:18" playid="7,1,36"> 
+        <p_ru gain="4" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Francois Richer"/>  
+        <p_tk vh="H" name="Arnaud Burkel" assist="Y"/> 
+      </play>  
+      <endqtr/> 
+    </qtr>  
+    <qtr number="2" text="2nd"> 
+      <play context="V,2,6,H53" spot="BIS53" down="2" togo="6" hasball="MCG" text="Start of 2nd quarter, clock 15:00, MCG ball on BIS53, clock 15:00." newcontext="V,2,10,H53" type="#" clock="15:00" playid="7,2,37"/>  
+      <play context="V,2,10,H53" spot="BIS53" down="2" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Abdala Traore for 24 yards to the BIS29 (Joseph Manga; Bilal El Kebbachi), PENALTY BIS sp 15 yards to the BIS14, clock 15:00." newcontext="V,1,10,H14" type="P" clock="15:00" playid="7,3,38"> 
+        <p_pa gain="24" rcv="3" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Joseph Manga"/>  
+        <p_tk vh="H" name="Bilal El Kebbachi" assist="Y"/>  
+        <p_pn code="SP" vh="H" result="ACCEPT" at="H29" yards="15" type="SP"/> 
+      </play>  
+      <play context="V,1,10,H14" spot="BIS14" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Abdala Traore, clock 15:00." newcontext="V,2,10,H14" type="P" clock="15:00" playid="7,4,39"> 
+        <p_pa rcv="3" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,2,10,H14" spot="BIS14" down="2" togo="10" hasball="MCG" text="Elliott Drapeau rush for 5 yards to the BIS09 (Theodore Tanguay), clock 15:00." newcontext="V,3,5,H09" type="R" clock="15:00" playid="7,5,40"> 
+        <p_ru gain="5" vh="V" name="Elliott Drapeau"/>  
+        <p_tk vh="H" name="Theodore Tanguay"/> 
+      </play>  
+      <play context="V,3,5,H09" spot="BIS09" down="3" togo="5" hasball="MCG" text="Mario Dellifraine field goal attempt from 16 GOOD, BIS ball on BIS35, clock 13:25." newcontext="H,1,10,H35" type="F" clock="13:25" score="Y" playid="7,6,41"> 
+        <p_fg vh="V" name="Mario Dellifraine" distance="16" result="GOOD" score="Y"/> 
+      </play>  
+      <score V="3" H="3"/>  
+      <drivesum driveindex="7" complete="Y" plays="5" yards="48" top="01:53"/>  
+      <play context="H,1,10,H35" spot="BIS35" down="1" togo="10" hasball="BIS" text="Sasha Jouthe-Klang rush for 2 yards to the BIS37 (Raphael Beaudoin), clock 13:25." newcontext="H,2,8,H37" type="R" clock="13:25" playid="7,7,42"> 
+        <p_ru gain="2" vh="H" name="Sasha Jouthe-Klang"/>  
+        <p_tk vh="V" name="Raphael Beaudoin"/> 
+      </play>  
+      <play context="H,2,8,H37" spot="BIS37" down="2" togo="8" hasball="BIS" text="Justin Quirion pass complete to Charles-Edouard Bizier for 26 yards to the MCG47 (Julien Panet-Raymond), clock 13:25." newcontext="H,1,10,V47" type="P" clock="13:25" playid="7,8,43"> 
+        <p_pa gain="26" rcv="18" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Julien Panet-Raymond"/> 
+      </play>  
+      <play context="H,1,10,V47" spot="MCG47" down="1" togo="10" hasball="BIS" text="Justin Quirion pass complete to Christophe Pellerin for 34 yards to the MCG13 (Elyott Boissonneault), clock 13:25." newcontext="H,1,10,V13" type="P" clock="13:25" playid="7,9,44"> 
+        <p_pa gain="34" rcv="11" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Elyott Boissonneault"/> 
+      </play>  
+      <play context="H,1,10,V13" spot="MCG13" down="1" togo="10" hasball="BIS" text="Justin Quirion pass complete to Nicholas Golasovsky for 5 yards to the MCG08 (Hugo Chevalier; Paul Pellet), clock 13:25." newcontext="H,2,5,V08" type="P" clock="13:25" playid="7,10,45"> 
+        <p_pa gain="5" rcv="26" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Hugo Chevalier"/>  
+        <p_tk vh="V" name="Paul Pellet" assist="Y"/> 
+      </play>  
+      <play context="H,2,5,V08" spot="MCG08" down="2" togo="5" hasball="BIS" text="PENALTY BIS th 5 yards to the MCG13, clock 13:25." newcontext="H,2,10,V13" type="E" clock="13:25" playid="7,11,46"> 
+        <p_pn code="TH" vh="H" result="ACCEPT" at="V08" yards="5" type="TH"/> 
+      </play>  
+      <play context="H,2,10,V13" spot="MCG13" down="2" togo="10" hasball="BIS" text="Raphael Louis rush for 13 yards to the MCG00, TOUCHDOWN, clock 10:13." newcontext="H,1,2,V05" type="R" clock="10:13" score="Y" playid="7,12,47"> 
+        <p_ru gain="13" vh="H" name="Raphael Louis"/> 
+      </play>  
+      <play context="H,1,2,V05" spot="MCG05" down="1" togo="2" hasball="BIS" text="PENALTY BIS tc (Cedric Maurice) 5 yards to the MCG10, clock 10:13." newcontext="H,1,7,V10" type="E" clock="10:13" playid="7,13,48"> 
+        <p_pn code="TC" vh="H" result="ACCEPT" at="V05" yards="5" type="TC"/> 
+      </play>  
+      <play context="H,1,0,V10" spot="MCG10" down="1" togo="0" hasball="BIS" text="Guillaume Brousseau kick attempt good, clock 10:13." newcontext="H,1,0,H45" type="X" clock="10:13" score="Y" playid="7,14,49"> 
+        <p_pat vh="H" qb="Guillaume Brousseau" type="K" result="GOOD" score="Y" name="Guillaume Brousseau"/> 
+      </play>  
+      <score V="3" H="9"/>  
+      <play context="H,1,10,H45" spot="BIS45" down="1" togo="10" hasball="BIS" text="Fischer Genge kickoff 61 yards to the MCG04, Abdala Traore return 22 yards to the MCG26, fumble forced by Jet Wilson, fumble by Abdala Traore recovered by MCG Abdala Traore at MCG26, clock 10:06." newcontext="V,1,10,V26" type="K" clock="10:06" playid="7,15,50"> 
+        <p_ko gain="61" vh="H" name="Fischer Genge"/>  
+        <p_kr gain="22" vh="V" name="Abdala Traore"/>  
+        <p_fumb at="V26" frname="Abdala Traore" frvh="V" name="Abdala Traore" vh="V"/>  
+        <p_tk ff="Y" vh="H" name="Jet Wilson"/> 
+      </play>  
+      <drivestart driveindex="8,51" spot="V26" vh="V" clock="10:06" poss="V,V26,10:06"/>  
+      <play context="V,1,10,V26" spot="MCG26" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Jerry Momo for 5 yards to the MCG31 (Jet Wilson), clock 10:06." newcontext="V,2,5,V31" type="P" clock="10:06" playid="8,1,51"> 
+        <p_pa gain="5" rcv="1" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Jet Wilson"/> 
+      </play>  
+      <play context="V,2,5,V31" spot="MCG31" down="2" togo="5" hasball="MCG" text="Jerry Momo rush for 14 yards to the MCG45 (Francois Richer), clock 10:06." newcontext="V,1,10,V45" type="R" clock="10:06" playid="8,2,52"> 
+        <p_ru gain="14" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Francois Richer"/> 
+      </play>  
+      <play context="V,1,10,V45" spot="MCG45" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Abdala Traore for 4 yards to the MCG49, out-of-bounds, clock 10:06." newcontext="V,2,6,V49" type="P" clock="10:06" ob="y" playid="8,3,53"> 
+        <p_pa gain="4" rcv="3" vh="V" qb="Elliott Drapeau" result="COMP"/> 
+      </play>  
+      <play context="V,2,6,V49" spot="MCG49" down="2" togo="6" hasball="MCG" text="Jerry Momo rush for 7 yards to the BIS54 (Howard Jiao), clock 10:06." newcontext="V,1,10,H54" type="R" clock="10:06" playid="8,4,54"> 
+        <p_ru gain="7" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Howard Jiao"/> 
+      </play>  
+      <play context="V,1,10,H54" spot="BIS54" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Hubert Drouin for 12 yards to the BIS42, out-of-bounds, clock 10:06." newcontext="V,1,10,H42" type="P" clock="10:06" ob="y" playid="8,5,55"> 
+        <p_pa gain="12" rcv="13" vh="V" qb="Elliott Drapeau" result="COMP"/> 
+      </play>  
+      <play context="V,1,10,H42" spot="BIS42" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 1 yard to the BIS41, out-of-bounds, PENALTY MCG holding 10 yards to the BIS52, NO PLAY, clock 10:06." newcontext="V,1,20,H52" type="R" clock="10:06" ob="y" playid="8,6,56"> 
+        <p_pn code="HO" vh="V" result="ACCEPT" at="H42" yards="10" type="Holding"/> 
+      </play>  
+      <play context="V,1,20,H52" spot="BIS52" down="1" togo="20" hasball="MCG" text="Elliott Drapeau pass incomplete, clock 10:06." newcontext="V,2,20,H52" type="P" clock="10:06" playid="8,7,57"> 
+        <p_pa vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,2,20,H52" spot="BIS52" down="2" togo="20" hasball="MCG" text="Elliott Drapeau pass complete to Samuel Macieira for 19 yards to the BIS33 (Bilal El Kebbachi), clock 10:06." newcontext="V,3,1,H33" type="P" clock="10:06" playid="8,8,58"> 
+        <p_pa gain="19" rcv="4" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Bilal El Kebbachi"/> 
+      </play>  
+      <play context="V,3,1,H33" spot="BIS33" down="3" togo="1" hasball="MCG" text="Jerry Momo rush for loss of 2 yards to the BIS35 (Alex MacDonald), clock 04:30." newcontext="H,1,10,H35" type="R" clock="04:30" playid="8,9,59"> 
+        <p_ru gain="-2" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Alex MacDonald"/> 
+      </play>  
+      <drivesum driveindex="8" complete="Y" plays="8" yards="0" top="05:36"/>  
+      <drivestart driveindex="9,60" spot="H35" vh="H" clock="04:30" poss="H,H35,04:30"/>  
+      <play context="H,1,10,H35" spot="BIS35" down="1" togo="10" hasball="BIS" text="Mathieu Bellavance rush for 13 yards to the BIS48 (Hugo Chevalier), clock 04:30." newcontext="H,1,10,H48" type="R" clock="04:30" playid="9,1,60"> 
+        <p_ru gain="13" vh="H" name="Mathieu Bellavance"/>  
+        <p_tk vh="V" name="Hugo Chevalier"/> 
+      </play>  
+      <play context="H,1,10,H48" spot="BIS48" down="1" togo="10" hasball="BIS" text="Mathieu Bellavance sacked to Lucas Yanchishyn for loss of 7 yards to the BIS41 (Brian Milien), clock 04:30." newcontext="H,2,17,H41" type="P" clock="04:30" playid="9,2,61"> 
+        <p_pa gain="-7" rcv="24" vh="H" qb="Mathieu Bellavance" result="SACK"/>  
+        <p_tk sack="Y" vh="V" name="Brian Milien"/> 
+      </play>  
+      <play context="H,2,17,H41" spot="BIS41" down="2" togo="17" hasball="BIS" text="Mathieu Bellavance rush for 7 yards to the BIS48 (Frederic Beneteau), clock 04:30." newcontext="H,3,10,H48" type="R" clock="04:30" playid="9,3,62"> 
+        <p_ru gain="7" vh="H" name="Mathieu Bellavance"/>  
+        <p_tk vh="V" name="Frederic Beneteau"/> 
+      </play>  
+      <play context="H,3,10,H48" spot="BIS48" down="3" togo="10" hasball="BIS" text="clock 02:41." newcontext="H,3,10,H48" clock="02:41" playid="9,4,63"/>  
+      <play context="H,3,10,H48" spot="BIS48" down="3" togo="10" hasball="BIS" text="Guillaume Brousseau punt 37 yards to the MCG25, Charles Barakett return 3 yards to the MCG28, out-of-bounds, clock 02:26." newcontext="V,1,10,V28" type="U" clock="02:26" ob="y" playid="9,5,64"> 
+        <p_pu gain="37" vh="H" name="Guillaume Brousseau"/>  
+        <p_pr gain="3" vh="V" name="Charles Barakett"/> 
+      </play>  
+      <drivesum driveindex="9" complete="Y" plays="3" yards="13" top="02:04"/>  
+      <drivestart driveindex="10,65" spot="V28" vh="V" clock="02:26" poss="V,V28,02:26"/>  
+      <play context="V,1,10,V28" spot="MCG28" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 14 yards to the MCG42 (Jet Wilson), clock 02:26." newcontext="V,1,10,V42" type="R" clock="02:26" playid="10,1,65"> 
+        <p_ru gain="14" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Jet Wilson"/> 
+      </play>  
+      <play context="V,1,10,V42" spot="MCG42" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Abdala Traore, dropped pass, clock 02:26." newcontext="V,2,10,V42" type="P" clock="02:26" playid="10,2,66"> 
+        <p_pa rcv="3" vh="V" qb="Elliott Drapeau" result="DROP"/> 
+      </play>  
+      <play context="V,2,10,V42" spot="MCG42" down="2" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Antonio Gioffre for 3 yards to the MCG45 (Alex MacDonald), clock 02:26." newcontext="V,3,7,V45" type="P" clock="02:26" playid="10,3,67"> 
+        <p_pa gain="3" rcv="18" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Alex MacDonald"/> 
+      </play>  
+      <play context="V,3,7,V45" spot="MCG45" down="3" togo="7" hasball="MCG" text="Isaac Marceau punt 47 yards to the BIS18, Cedric Maurice return 7 yards to the BIS25, out-of-bounds, clock 01:38." newcontext="H,1,10,H25" type="U" clock="01:38" ob="y" playid="10,4,68"> 
+        <p_pu gain="47" vh="V" name="Isaac Marceau"/>  
+        <p_pr gain="7" vh="H" name="Cedric Maurice"/> 
+      </play>  
+      <drivesum driveindex="10" complete="Y" plays="3" yards="17" top="00:48"/>  
+      <drivestart driveindex="11,69" spot="H25" vh="H" clock="01:38" poss="H,H25,01:38"/>  
+      <play context="H,1,10,H25" spot="BIS25" down="1" togo="10" hasball="BIS" text="Timeout McGill, clock 01:38." newcontext="H,1,10,H25" clock="01:38" playid="11,1,69"> 
+        <p_to vh="V" team="McGill"/> 
+      </play>  
+      <play context="H,1,10,H25" spot="BIS25" down="1" togo="10" hasball="BIS" text="Justin Quirion pass complete to Christophe Pellerin for 23 yards to the BIS48 (Christophe Roy; Philippe Bouthot), clock 01:38." newcontext="H,1,10,H48" type="P" clock="01:38" playid="11,2,70"> 
+        <p_pa gain="23" rcv="11" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Christophe Roy"/>  
+        <p_tk vh="V" name="Philippe Bouthot" assist="Y"/> 
+      </play>  
+      <play context="H,1,10,H48" spot="BIS48" down="1" togo="10" hasball="BIS" text="Justin Quirion sacked to Jason Ngueguim for loss of 3 yards to the BIS45 (Charles-Hugo Thomassin), clock 01:38." newcontext="H,2,13,H45" type="P" clock="01:38" playid="11,3,71"> 
+        <p_pa gain="-3" rcv="95" vh="H" qb="Justin Quirion" result="SACK"/>  
+        <p_tk sack="Y" vh="V" name="Charles-Hugo Thomassin"/> 
+      </play>  
+      <play context="H,2,13,H45" spot="BIS45" down="2" togo="13" hasball="BIS" text="Justin Quirion sacked to Kenny Obas for loss of 5 yards to the BIS40 (Pierre-Olivier Gagnon), clock 01:38." newcontext="H,3,18,H40" type="P" clock="01:38" playid="11,4,72"> 
+        <p_pa gain="-5" rcv="91" vh="H" qb="Justin Quirion" result="SACK"/>  
+        <p_tk sack="Y" vh="V" name="Pierre-Olivier Gagnon"/> 
+      </play>  
+      <play context="H,3,18,H40" spot="BIS40" down="3" togo="18" hasball="BIS" text="Timeout McGill, clock 01:01." newcontext="H,3,18,H40" clock="01:01" playid="11,5,73"> 
+        <p_to vh="V" team="McGill"/> 
+      </play>  
+      <play context="H,3,18,H40" spot="BIS40" down="3" togo="18" hasball="BIS" text="Guillaume Brousseau punt BLOCKED recovered by Justin Perron at BIS18 (blocked by Justin Perron), Justin Perron return 7 yards to the BIS11 (Guillaume Brousseau), clock 00:54." newcontext="V,1,10,H11" type="U" clock="00:54" playid="11,6,74"> 
+        <p_pu gain="0" vh="H" name="Guillaume Brousseau"/>  
+        <p_pr gain="7" vh="V" name="Justin Perron"/>  
+        <p_tk vh="H" name="Guillaume Brousseau"/> 
+      </play>  
+      <drivesum driveindex="11" complete="Y" plays="3" yards="15" top="00:44"/>  
+      <drivestart driveindex="12,75" spot="H11" vh="V" clock="00:54" poss="V,H11,00:54"/>  
+      <play context="V,1,10,H11" spot="BIS11" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 7 yards to the BIS04 (Alex MacDonald), clock 00:54." newcontext="V,2,3,H04" type="R" clock="00:54" playid="12,1,75"> 
+        <p_ru gain="7" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Alex MacDonald"/> 
+      </play>  
+      <play context="V,2,3,H04" spot="BIS04" down="2" togo="3" hasball="MCG" text="Jerry Momo rush for 3 yards to the BIS01 (Cayden Rae), clock 00:54." newcontext="V,1,0,H01" type="R" clock="00:54" playid="12,2,76"> 
+        <p_ru gain="3" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Cayden Rae"/> 
+      </play>  
+      <play context="V,1,0,H01" spot="BIS01" down="1" togo="0" hasball="MCG" text="Timeout Bishop's, clock 00:32." newcontext="V,1,0,H01" clock="00:32" playid="12,3,77"> 
+        <p_to vh="H" team="Bishop's"/> 
+      </play>  
+      <play context="V,1,0,H01" spot="BIS01" down="1" togo="0" hasball="MCG" text="Edouard Therien rush for 1 yard to the BIS00, TOUCHDOWN, clock 00:29." newcontext="V,1,0,H05" type="R" clock="00:29" score="Y" playid="12,4,78"> 
+        <p_ru gain="1" vh="V" name="Edouard Therien"/> 
+      </play>  
+      <play context="V,1,0,H05" spot="BIS05" down="1" togo="0" hasball="MCG" text="Mario Dellifraine kick attempt good, clock 00:29." newcontext="V,1,0,V45" type="X" clock="00:29" score="Y" playid="12,5,79"> 
+        <p_pat vh="V" qb="Mario Dellifraine" type="K" result="GOOD" score="Y" name="Mario Dellifraine"/> 
+      </play>  
+      <score V="9" H="10"/>  
+      <drivesum driveindex="12" complete="Y" plays="3" yards="11" top="00:25"/>  
+      <play context="V,1,10,V45" spot="MCG45" down="1" togo="10" hasball="MCG" text="Mario Dellifraine kickoff 41 yards to the BIS24, Sasha Jouthe-Klang return 7 yards to the BIS31, out-of-bounds, clock 00:25." newcontext="H,1,10,H31" type="K" clock="00:25" ob="y" playid="12,6,80"> 
+        <p_ko gain="41" vh="V" name="Mario Dellifraine"/>  
+        <p_kr gain="7" vh="H" name="Sasha Jouthe-Klang"/> 
+      </play>  
+      <drivestart driveindex="13,81" spot="H31" vh="H" clock="00:25" poss="H,H31,00:25"/>  
+      <play context="H,1,10,H31" spot="BIS31" down="1" togo="10" hasball="BIS" text="TEAM rush for loss of 1 yard to the BIS30, clock 00:25." newcontext="H,2,11,H30" type="R" clock="00:25" playid="13,1,81"> 
+        <p_ru gain="-1" vh="H" name="TEAM"/> 
+      </play>  
+      <play context="H,2,11,H30" spot="BIS30" down="2" togo="11" hasball="BIS" text="TEAM rush for loss of 1 yard to the BIS29, clock 00:25." newcontext="H,3,12,H29" type="R" clock="00:25" playid="13,2,82"> 
+        <p_ru gain="-1" vh="H" name="TEAM"/> 
+      </play>  
+      <play context="H,3,12,H29" spot="BIS29" down="3" togo="12" hasball="BIS" text="clock 00:00." newcontext="H,3,12,H29" clock="00:00" playid="13,3,83"/>  
+      <endqtr/> 
+    </qtr>  
+    <qtr number="3" text="3rd"> 
+      <play context="H,3,12,H29" spot="BIS29" down="3" togo="12" hasball="BIS" text="BIS ball on BIS45, Start of 3rd quarter, clock 15:00, BIS ball on BIS45, clock 15:00." newcontext="H,3,10,H45" type="#" clock="15:00" playid="13,4,84"/>  
+      <drivesum driveindex="13" complete="Y" plays="2" yards="-2" top="00:37"/>  
+      <play context="H,3,10,H45" spot="BIS45" down="3" togo="10" hasball="BIS" text="Fischer Genge kickoff 50 yards to the MCG15, Charles Barakett return 7 yards to the MCG22, PENALTY MCG holding 5 yards to the MCG27, PENALTY BIS unnecessary roughness 0 yards to the MCG27, clock 14:48." newcontext="V,1,10,V27" type="K" clock="14:48" playid="13,5,85"> 
+        <p_ko gain="50" vh="H" name="Fischer Genge"/>  
+        <p_kr gain="7" vh="V" name="Charles Barakett"/>  
+        <p_pn code="HO" vh="V" result="ACCEPT" at="V22" yards="5" type="Holding"/>  
+        <p_pn code="UNR" vh="H" result="ACCEPT" at="V27" yards="0" type="Unnecessary Roughness"/> 
+      </play>  
+      <drivestart driveindex="14,86" spot="V27" vh="V" clock="14:48" poss="V,V27,14:48"/>  
+      <play context="V,1,10,V27" spot="MCG27" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Abdala Traore for 12 yards to the MCG39 (Mathieu Déry), clock 14:48." newcontext="V,1,10,V39" type="P" clock="14:48" playid="14,1,86"> 
+        <p_pa gain="12" rcv="3" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Mathieu Déry"/> 
+      </play>  
+      <play context="V,1,10,V39" spot="MCG39" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 8 yards to the MCG47 (Muhammed Ibraheem), clock 14:48." newcontext="V,2,2,V47" type="R" clock="14:48" playid="14,2,87"> 
+        <p_ru gain="8" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Muhammed Ibraheem"/> 
+      </play>  
+      <play context="V,2,2,V47" spot="MCG47" down="2" togo="2" hasball="MCG" text="Edouard Therien rush for 2 yards to the MCG49 (Alex MacDonald), clock 14:48." newcontext="V,1,10,V49" type="R" clock="14:48" playid="14,3,88"> 
+        <p_ru gain="2" vh="V" name="Edouard Therien"/>  
+        <p_tk vh="H" name="Alex MacDonald"/> 
+      </play>  
+      <play context="V,1,10,V49" spot="MCG49" down="1" togo="10" hasball="MCG" text="PENALTY MCG tc (Elliott Drapeau) 5 yards to the MCG44, clock 14:48." newcontext="V,1,15,V44" type="E" clock="14:48" playid="14,4,89"> 
+        <p_pn code="TC" vh="V" result="ACCEPT" at="V49" yards="5" type="TC"/> 
+      </play>  
+      <play context="V,1,15,V44" spot="MCG44" down="1" togo="15" hasball="MCG" text="Elliott Drapeau pass complete to Antonio Gioffre for 52 yards to the BIS14 (Theodore Tanguay), PENALTY BIS illegal block declined, clock 14:48." newcontext="V,1,10,H14" type="P" clock="14:48" playid="14,5,90"> 
+        <p_pa gain="52" rcv="18" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Theodore Tanguay"/>  
+        <p_pn code="BL" vh="H" result="DECLINE" type="Illegal Block"/> 
+      </play>  
+      <play context="V,1,10,H14" spot="BIS14" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Abdala Traore for 14 yards to the BIS00, TOUCHDOWN, clock 12:09." newcontext="V,1,1,H05" type="P" clock="12:09" score="Y" playid="14,6,91"> 
+        <p_pa gain="14" rcv="3" vh="V" qb="Elliott Drapeau" result="COMP"/> 
+      </play>  
+      <play context="V,1,0,H05" spot="BIS05" down="1" togo="0" hasball="MCG" text="Mario Dellifraine kick attempt good, clock 12:09." newcontext="V,1,0,V45" type="X" clock="12:09" score="Y" playid="14,7,92"> 
+        <p_pat vh="V" qb="Mario Dellifraine" type="K" result="GOOD" score="Y" name="Mario Dellifraine"/> 
+      </play>  
+      <score V="16" H="10"/>  
+      <drivesum driveindex="14" complete="Y" plays="5" yards="83" top="02:39"/>  
+      <play context="V,1,10,V45" spot="MCG45" down="1" togo="10" hasball="MCG" text="Mario Dellifraine kickoff 68 yards to the BIS-3, Sasha Jouthe-Klang return 9 yards to the BIS06 (Thomas Cote), clock 12:01." newcontext="H,1,10,H06" type="K" clock="12:01" playid="14,8,93"> 
+        <p_ko gain="68" vh="V" name="Mario Dellifraine"/>  
+        <p_kr gain="9" vh="H" name="Sasha Jouthe-Klang"/>  
+        <p_tk vh="V" name="Thomas Cote"/> 
+      </play>  
+      <drivestart driveindex="15,94" spot="H06" vh="H" clock="12:01" poss="H,H06,12:01"/>  
+      <play context="H,1,10,H06" spot="BIS06" down="1" togo="10" hasball="BIS" text="BIS ball on BIS20, clock 12:01." newcontext="H,1,10,H20" clock="12:01" playid="15,1,94"/>  
+      <play context="H,1,10,H20" spot="BIS20" down="1" togo="10" hasball="BIS" text="1st and 10, clock 12:01." newcontext="H,1,10,H20" clock="12:01" playid="15,2,95"/>  
+      <play context="H,1,10,H20" spot="BIS20" down="1" togo="10" hasball="BIS" text="Justin Quirion pass intercepted by Brian Milien at the BIS54, Brian Milien return 0 yards to the BIS54, clock 11:41." newcontext="V,1,10,H54" type="P" clock="11:41" turnover="I" playid="15,3,96"> 
+        <p_pa vh="H" qb="Justin Quirion" result="INT"/>  
+        <p_ir at="H54" gain="0" vh="V" name="Brian Milien"/> 
+      </play>  
+      <drivesum driveindex="15" complete="Y" plays="1" yards="0" top="00:20"/>  
+      <drivestart driveindex="16,97" spot="H54" vh="V" clock="11:41" poss="V,H54,11:41"/>  
+      <play context="V,1,10,H54" spot="BIS54" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Charles Barakett, dropped pass, clock 11:41." newcontext="V,2,10,H54" type="P" clock="11:41" playid="16,1,97"> 
+        <p_pa rcv="84" vh="V" qb="Elliott Drapeau" result="DROP"/> 
+      </play>  
+      <play context="V,2,10,H54" spot="BIS54" down="2" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Jerry Momo, clock 11:41." newcontext="V,3,10,H54" type="P" clock="11:41" playid="16,2,98"> 
+        <p_pa rcv="1" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,3,10,H54" spot="BIS54" down="3" togo="10" hasball="MCG" text="Isaac Marceau punt 36 yards to the BIS18, out-of-bounds, clock 10:57." newcontext="H,1,10,H18" type="U" clock="10:57" ob="y" playid="16,3,99"> 
+        <p_pu gain="36" vh="V" name="Isaac Marceau"/> 
+      </play>  
+      <drivesum driveindex="16" complete="Y" plays="2" yards="0" top="00:44"/>  
+      <drivestart driveindex="17,100" spot="H18" vh="H" clock="10:57" poss="H,H18,10:57"/>  
+      <play context="H,1,10,H18" spot="BIS18" down="1" togo="10" hasball="BIS" text="Justin Quirion pass incomplete to Cedric Maurice, clock 10:57." newcontext="H,2,10,H18" type="P" clock="10:57" playid="17,1,100"> 
+        <p_pa rcv="3" vh="H" qb="Justin Quirion" result="INC"/> 
+      </play>  
+      <play context="H,2,10,H18" spot="BIS18" down="2" togo="10" hasball="BIS" text="Justin Quirion pass incomplete, clock 10:57." newcontext="H,3,10,H18" type="P" clock="10:57" playid="17,2,101"> 
+        <p_pa vh="H" qb="Justin Quirion" result="INC"/> 
+      </play>  
+      <play context="H,3,10,H18" spot="BIS18" down="3" togo="10" hasball="BIS" text="TEAM rush for loss of 18 yards to the BIS00 (TEAM), TEAM safety, MCG ball on MCG35, clock 10:02." newcontext="V,1,10,V35" type="R" clock="10:02" score="Y" playid="17,3,102"> 
+        <p_ru gain="-18" vh="H" name="TEAM"/>  
+        <p_tk vh="V" name="TEAM"/> 
+      </play>  
+      <score V="19" H="10"/>  
+      <play context="V,1,10,V35" spot="MCG35" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Abdala Traore, clock 10:02." newcontext="V,2,10,V35" type="P" clock="10:02" playid="17,4,103"> 
+        <p_pa rcv="3" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,2,10,V35" spot="MCG35" down="2" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Jerry Momo, clock 10:02." newcontext="V,3,10,V35" type="P" clock="10:02" playid="17,5,104"> 
+        <p_pa rcv="1" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,3,10,V35" spot="MCG35" down="3" togo="10" hasball="MCG" text="Isaac Marceau punt 51 yards to the BIS24, Cedric Maurice return 8 yards to the BIS32, out-of-bounds, clock 09:12." newcontext="H,1,10,H32" type="U" clock="09:12" ob="y" playid="17,6,105"> 
+        <p_pu gain="51" vh="V" name="Isaac Marceau"/>  
+        <p_pr gain="8" vh="H" name="Cedric Maurice"/> 
+      </play>  
+      <drivesum driveindex="17" complete="Y" plays="5" yards="-18" top="01:45"/>  
+      <drivestart driveindex="18,106" spot="H32" vh="H" clock="09:12" poss="H,H32,09:12"/>  
+      <play context="H,1,10,H32" spot="BIS32" down="1" togo="10" hasball="BIS" text="Russel Agbor rush for 3 yards to the BIS35 (Alexandre Milnes-Pominville), clock 09:12." newcontext="H,2,7,H35" type="R" clock="09:12" playid="18,1,106"> 
+        <p_ru gain="3" vh="H" name="Russel Agbor"/>  
+        <p_tk vh="V" name="Alexandre Milnes-Pominville"/> 
+      </play>  
+      <play context="H,2,7,H35" spot="BIS35" down="2" togo="7" hasball="BIS" text="Russel Agbor rush for 8 yards to the BIS43 (Hugo Chevalier), clock 09:12." newcontext="H,1,10,H43" type="R" clock="09:12" playid="18,2,107"> 
+        <p_ru gain="8" vh="H" name="Russel Agbor"/>  
+        <p_tk vh="V" name="Hugo Chevalier"/> 
+      </play>  
+      <play context="H,1,10,H43" spot="BIS43" down="1" togo="10" hasball="BIS" text="Justin Quirion pass incomplete to Joey Julien, clock 09:12." newcontext="H,2,10,H43" type="P" clock="09:12" playid="18,3,108"> 
+        <p_pa rcv="17" vh="H" qb="Justin Quirion" result="INC"/> 
+      </play>  
+      <play context="H,2,10,H43" spot="BIS43" down="2" togo="10" hasball="BIS" text="PENALTY MCG offside 5 yards to the BIS48, clock 09:12." newcontext="H,2,5,H48" type="E" clock="09:12" playid="18,4,109"> 
+        <p_pn code="OS" vh="V" result="ACCEPT" at="H43" yards="5" type="Offside"/> 
+      </play>  
+      <play context="H,2,5,H48" spot="BIS48" down="2" togo="5" hasball="BIS" text="Justin Quirion pass complete to Joey Julien for 4 yards to the BIS52 (Hugo Chevalier), clock 09:12." newcontext="H,3,1,H52" type="P" clock="09:12" playid="18,5,110"> 
+        <p_pa gain="4" rcv="17" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Hugo Chevalier"/> 
+      </play>  
+      <play context="H,3,1,H52" spot="BIS52" down="3" togo="1" hasball="BIS" text="Mathieu Bellavance rush for 1 yard to the BIS53 (Frederic Beneteau; Oshman Tounkara), PENALTY MCG offside 5 yards to the MCG53, NO PLAY, clock 09:12." newcontext="H,1,10,V53" type="R" clock="09:12" playid="18,6,111"> 
+        <p_pn code="OS" vh="V" result="ACCEPT" at="H52" yards="5" type="Offside"/> 
+      </play>  
+      <play context="H,1,10,V53" spot="MCG53" down="1" togo="10" hasball="BIS" text="Russel Agbor rush for loss of 1 yard to the MCG54 (Alexandre Milnes-Pominville), clock 09:12." newcontext="H,2,11,V54" type="R" clock="09:12" playid="18,7,112"> 
+        <p_ru gain="-1" vh="H" name="Russel Agbor"/>  
+        <p_tk vh="V" name="Alexandre Milnes-Pominville"/> 
+      </play>  
+      <play context="H,2,11,V54" spot="MCG54" down="2" togo="11" hasball="BIS" text="Mathieu Bellavance pass complete to Cedric Maurice for 23 yards to the MCG31 (Victor Paradis), clock 09:12." newcontext="H,1,10,V31" type="P" clock="09:12" playid="18,8,113"> 
+        <p_pa gain="23" rcv="3" vh="H" qb="Mathieu Bellavance" result="COMP"/>  
+        <p_tk vh="V" name="Victor Paradis"/> 
+      </play>  
+      <play context="H,1,10,V31" spot="MCG31" down="1" togo="10" hasball="BIS" text="Mouhamadou Dia rush for 18 yards to the MCG13 (Alexandre Milnes-Pominville), clock 09:12." newcontext="H,1,10,V13" type="R" clock="09:12" playid="18,9,114"> 
+        <p_ru gain="18" vh="H" name="Mouhamadou Dia"/>  
+        <p_tk vh="V" name="Alexandre Milnes-Pominville"/> 
+      </play>  
+      <play context="H,1,10,V13" spot="MCG13" down="1" togo="10" hasball="BIS" text="Mathieu Bellavance pass incomplete to Joey Julien, clock 09:12." newcontext="H,2,10,V13" type="P" clock="09:12" playid="18,10,115"> 
+        <p_pa rcv="17" vh="H" qb="Mathieu Bellavance" result="INC"/> 
+      </play>  
+      <play context="H,2,10,V13" spot="MCG13" down="2" togo="10" hasball="BIS" text="Mathieu Bellavance rush for 3 yards to the MCG10 (Charles-Hugo Thomassin), clock 09:12." newcontext="H,3,7,V10" type="R" clock="09:12" playid="18,11,116"> 
+        <p_ru gain="3" vh="H" name="Mathieu Bellavance"/>  
+        <p_tk vh="V" name="Charles-Hugo Thomassin"/> 
+      </play>  
+      <play context="H,3,7,V10" spot="MCG10" down="3" togo="7" hasball="BIS" text="Guillaume Brousseau field goal attempt from 19 GOOD, MCG ball on MCG35, clock 03:39." newcontext="V,1,10,V35" type="F" clock="03:39" score="Y" playid="18,12,117"> 
+        <p_fg vh="H" name="Guillaume Brousseau" distance="19" result="GOOD" score="Y"/> 
+      </play>  
+      <drivesum driveindex="18" complete="Y" plays="10" yards="68" top="05:33"/>  
+      <play context="V,1,10,V35" spot="MCG35" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 12 yards to the MCG47 (Alex MacDonald), clock 03:39." newcontext="V,1,10,V47" type="R" clock="03:39" playid="18,13,118"> 
+        <p_ru gain="12" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Alex MacDonald"/> 
+      </play>  
+      <play context="V,1,10,V47" spot="MCG47" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 4 yards to the MCG51 (Jet Wilson; Howard Jiao), clock 03:39." newcontext="V,2,6,V51" type="R" clock="03:39" playid="18,14,119"> 
+        <p_ru gain="4" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Jet Wilson"/>  
+        <p_tk vh="H" name="Howard Jiao" assist="Y"/> 
+      </play>  
+      <play context="V,2,6,V51" spot="MCG51" down="2" togo="6" hasball="MCG" text="Elliott Drapeau pass complete to Abdala Traore for 14 yards to the BIS45 (Alex MacDonald), clock 03:39." newcontext="V,1,10,H45" type="P" clock="03:39" playid="18,15,120"> 
+        <p_pa gain="14" rcv="3" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Alex MacDonald"/> 
+      </play>  
+      <play context="V,1,10,H45" spot="BIS45" down="1" togo="10" hasball="MCG" text="Elliott Drapeau rush for no gain to the BIS45, fumble forced by TEAM, fumble by Elliott Drapeau recovered by MCG Hugo Chevalier at BIS50, clock 03:39." newcontext="V,2,15,H50" type="R" clock="03:39" playid="18,16,121"> 
+        <p_ru gain="-5" vh="V" name="Elliott Drapeau"/>  
+        <p_fumb at="H50" frname="Hugo Chevalier" frvh="V" name="Elliott Drapeau" vh="V"/>  
+        <p_tk ff="Y" vh="H" name="TEAM"/> 
+      </play>  
+      <play context="V,2,15,H50" spot="BIS50" down="2" togo="15" hasball="MCG" text="Elliott Drapeau pass incomplete to Antonio Gioffre, clock 03:39." newcontext="V,3,15,H50" type="P" clock="03:39" playid="18,17,122"> 
+        <p_pa rcv="18" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,3,15,H50" spot="BIS50" down="3" togo="15" hasball="MCG" text="Isaac Marceau punt 40 yards to the BIS10, Cedric Maurice return 10 yards to the BIS20, out-of-bounds, clock 00:54." newcontext="H,1,10,H20" type="U" clock="00:54" ob="y" playid="18,18,123"> 
+        <p_pu gain="40" vh="V" name="Isaac Marceau"/>  
+        <p_pr gain="10" vh="H" name="Cedric Maurice"/> 
+      </play>  
+      <drivestart driveindex="19,124" spot="H20" vh="H" clock="00:54" poss="H,H20,00:54"/>  
+      <play context="H,1,10,H20" spot="BIS20" down="1" togo="10" hasball="BIS" text="Justin Quirion pass complete to Lionel Ostiguy for 10 yards to the BIS30 (Paul Pellet), clock 00:54." newcontext="H,1,10,H30" type="P" clock="00:54" playid="19,1,124"> 
+        <p_pa gain="10" rcv="80" vh="H" qb="Justin Quirion" result="COMP"/>  
+        <p_tk vh="V" name="Paul Pellet"/> 
+      </play>  
+      <play context="H,1,10,H30" spot="BIS30" down="1" togo="10" hasball="BIS" text="Mouhamadou Dia rush for 7 yards to the BIS37 (Paul Pellet), clock 00:54." newcontext="H,2,3,H37" type="R" clock="00:54" playid="19,2,125"> 
+        <p_ru gain="7" vh="H" name="Mouhamadou Dia"/>  
+        <p_tk vh="V" name="Paul Pellet"/> 
+      </play>  
+      <endqtr/> 
+    </qtr>  
+    <qtr number="4" text="4th"> 
+      <play context="H,2,3,H37" spot="BIS37" down="2" togo="3" hasball="BIS" text="Start of 4th quarter, clock 15:00, BIS ball on BIS37, clock 15:00." newcontext="H,2,10,H37" type="#" clock="15:00" playid="19,3,126"/>  
+      <play context="H,2,10,H37" spot="BIS37" down="2" togo="10" hasball="BIS" text="Sasha Jouthe-Klang rush for 4 yards to the BIS41 (Hugo Chevalier; Frederic Beneteau), clock 15:00." newcontext="H,3,6,H41" type="R" clock="15:00" playid="19,4,127"> 
+        <p_ru gain="4" vh="H" name="Sasha Jouthe-Klang"/>  
+        <p_tk vh="V" name="Hugo Chevalier"/>  
+        <p_tk vh="V" name="Frederic Beneteau" assist="Y"/> 
+      </play>  
+      <play context="H,3,6,H41" spot="BIS41" down="3" togo="6" hasball="BIS" text="PENALTY BIS illegal procedure 5 yards to the BIS36, clock 15:00." newcontext="H,3,11,H36" type="E" clock="15:00" playid="19,5,128"> 
+        <p_pn code="IP" vh="H" result="ACCEPT" at="H41" yards="5" type="Illegal Procedure"/> 
+      </play>  
+      <play context="H,3,11,H36" spot="BIS36" down="3" togo="11" hasball="BIS" text="Lionel Ostiguy rush for loss of 1 yard to the BIS35 (Paul Pellet), clock 15:00." newcontext="V,1,10,H35" type="R" clock="15:00" playid="19,6,129"> 
+        <p_ru gain="-1" vh="H" name="Lionel Ostiguy"/>  
+        <p_tk vh="V" name="Paul Pellet"/> 
+      </play>  
+      <drivesum driveindex="19" complete="Y" plays="4" yards="15" top="00:54"/>  
+      <drivestart driveindex="20,130" spot="H35" vh="V" clock="15:00" poss="V,H35,15:00"/>  
+      <play context="V,1,10,H35" spot="BIS35" down="1" togo="10" hasball="MCG" text="Victor Paradis pass complete to Stivan Sotirov for loss of 16 yards to the BIS51 (Justin Quirion), clock 15:00." newcontext="V,2,26,H51" type="P" clock="15:00" playid="20,1,130"> 
+        <p_pa gain="-16" rcv="17" vh="V" qb="Victor Paradis" result="COMP"/>  
+        <p_tk vh="H" name="Justin Quirion"/> 
+      </play>  
+      <play context="V,2,26,H51" spot="BIS51" down="2" togo="26" hasball="MCG" text="Eloa Latendresse-Regimbald rush for 1 yard to the BIS50, clock 15:00." newcontext="V,3,25,H50" type="R" clock="15:00" playid="20,2,131"> 
+        <p_ru gain="1" vh="V" name="Eloa Latendresse-Regimbald"/> 
+      </play>  
+      <play context="V,3,25,H50" spot="BIS50" down="3" togo="25" hasball="MCG" text="Victor Paradis pass complete to Isaac Lussier-Roy for loss of 8 yards to the MCG52 (Cayden Rae; Guillaume Brousseau), clock 15:00." newcontext="H,1,10,V52" type="P" clock="15:00" playid="20,3,132"> 
+        <p_pa gain="-8" rcv="80" vh="V" qb="Victor Paradis" result="COMP"/>  
+        <p_tk vh="H" name="Cayden Rae"/>  
+        <p_tk vh="H" name="Guillaume Brousseau" assist="Y"/> 
+      </play>  
+      <drivesum driveindex="20" complete="Y" plays="3" yards="-23" top="04:06"/>  
+      <drivestart driveindex="21,133" spot="V52" vh="H" clock="10:54" poss="H,V52,10:54"/>  
+      <play context="H,1,10,V52" spot="MCG52" down="1" togo="10" hasball="BIS" text="Guillaume Brousseau punt 47 yards to the MCG05, Stivan Sotirov return 0 yards to the MCG05, out-of-bounds, clock 10:54." newcontext="V,1,10,V05" type="U" clock="10:54" ob="y" playid="21,1,133"> 
+        <p_pu gain="47" vh="H" name="Guillaume Brousseau"/>  
+        <p_pr gain="0" vh="V" name="Stivan Sotirov"/> 
+      </play>  
+      <drivesum driveindex="21" complete="Y" plays="0" yards="0" top="00:00"/>  
+      <drivestart driveindex="22,134" spot="V05" vh="V" clock="10:54" poss="V,V05,10:54"/>  
+      <play context="V,1,10,V05" spot="MCG05" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Abdala Traore for 30 yards to the MCG35 (Bilal El Kebbachi), clock 10:54." newcontext="V,1,10,V35" type="P" clock="10:54" playid="22,1,134"> 
+        <p_pa gain="30" rcv="3" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Bilal El Kebbachi"/> 
+      </play>  
+      <play context="V,1,10,V35" spot="MCG35" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 9 yards to the MCG44 (Louis-Simon Robert; Alex MacDonald), clock 10:54." newcontext="V,2,1,V44" type="R" clock="10:54" playid="22,2,135"> 
+        <p_ru gain="9" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Louis-Simon Robert"/>  
+        <p_tk vh="H" name="Alex MacDonald" assist="Y"/> 
+      </play>  
+      <play context="V,2,1,V44" spot="MCG44" down="2" togo="1" hasball="MCG" text="Edouard Therien rush for 1 yard to the MCG45 (Isak Parenteau), clock 10:54." newcontext="V,1,10,V45" type="R" clock="10:54" playid="22,3,136"> 
+        <p_ru gain="1" vh="V" name="Edouard Therien"/>  
+        <p_tk vh="H" name="Isak Parenteau"/> 
+      </play>  
+      <play context="V,1,10,V45" spot="MCG45" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Samuel Macieira, clock 10:54." newcontext="V,2,10,V45" type="P" clock="10:54" playid="22,4,137"> 
+        <p_pa rcv="4" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,2,10,V45" spot="MCG45" down="2" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Olivier Jean, PENALTY BIS pass interference 15 yards to the BIS50, NO PLAY, clock 10:54." newcontext="V,1,10,H50" type="P" clock="10:54" playid="22,5,138"> 
+        <p_pn code="PI" vh="H" result="ACCEPT" at="V45" yards="15" type="Pass Interference"/> 
+      </play>  
+      <play context="V,1,10,H50" spot="BIS50" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 31 yards to the BIS19 (Alex MacDonald), clock 10:54." newcontext="V,1,10,H19" type="R" clock="10:54" playid="22,6,139"> 
+        <p_ru gain="31" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Alex MacDonald"/> 
+      </play>  
+      <play context="V,1,10,H19" spot="BIS19" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass complete to Samuel Macieira for 8 yards to the BIS11 (Isak Parenteau; Cayden Rae), clock 10:54." newcontext="V,2,2,H11" type="P" clock="10:54" playid="22,7,140"> 
+        <p_pa gain="8" rcv="4" vh="V" qb="Elliott Drapeau" result="COMP"/>  
+        <p_tk vh="H" name="Isak Parenteau"/>  
+        <p_tk vh="H" name="Cayden Rae" assist="Y"/> 
+      </play>  
+      <play context="V,2,2,H11" spot="BIS11" down="2" togo="2" hasball="MCG" text="Jerry Momo rush for 4 yards to the BIS07 (Mathieu Payette), clock 10:54." newcontext="V,1,0,H07" type="R" clock="10:54" playid="22,8,141"> 
+        <p_ru gain="4" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Mathieu Payette"/> 
+      </play>  
+      <play context="V,1,0,H07" spot="BIS07" down="1" togo="0" hasball="MCG" text="Jerry Momo rush for loss of 3 yards to the BIS10 (Louis-Simon Robert), clock 10:54." newcontext="V,2,0,H10" type="R" clock="10:54" playid="22,9,142"> 
+        <p_ru gain="-3" vh="V" name="Jerry Momo"/>  
+        <p_tk vh="H" name="Louis-Simon Robert"/> 
+      </play>  
+      <play context="V,2,0,H10" spot="BIS10" down="2" togo="0" hasball="MCG" text="Elliott Drapeau pass incomplete to Abdala Traore, PENALTY BIS pass interference 9 yards to the BIS01, NO PLAY, clock 10:54." newcontext="V,1,0,H01" type="P" clock="10:54" playid="22,10,143"> 
+        <p_pn code="PI" vh="H" result="ACCEPT" at="H10" yards="9" type="Pass Interference"/> 
+      </play>  
+      <play context="V,1,0,H01" spot="BIS01" down="1" togo="0" hasball="MCG" text="Jerry Momo rush for 1 yard to the BIS00, TOUCHDOWN, clock 05:25." newcontext="V,1,0,H05" type="R" clock="05:25" score="Y" playid="22,11,144"> 
+        <p_ru gain="1" vh="V" name="Jerry Momo"/> 
+      </play>  
+      <play context="V,1,0,H05" spot="BIS05" down="1" togo="0" hasball="MCG" text="Elliott Drapeau pass attempt failed, clock 05:25." newcontext="V,1,0,V45" type="X" clock="05:25" playid="22,12,145"> 
+        <p_pat vh="V" qb="Elliott Drapeau" type="P" result="MISSED" name="Elliott Drapeau"/> 
+      </play>  
+      <score V="25" H="13"/>  
+      <drivesum driveindex="22" complete="Y" plays="9" yards="105" top="05:29"/>  
+      <play context="V,1,10,V45" spot="MCG45" down="1" togo="10" hasball="MCG" text="Mario Dellifraine kickoff 51 yards to the BIS14, Charles-Edouard Bizier return 17 yards to the BIS31, out-of-bounds, clock 05:18." newcontext="H,1,10,H31" type="K" clock="05:18" ob="y" playid="22,13,146"> 
+        <p_ko gain="51" vh="V" name="Mario Dellifraine"/>  
+        <p_kr gain="17" vh="H" name="Charles-Edouard Bizier"/> 
+      </play>  
+      <drivestart driveindex="23,147" spot="H31" vh="H" clock="05:18" poss="H,H31,05:18"/>  
+      <play context="H,1,10,H31" spot="BIS31" down="1" togo="10" hasball="BIS" text="Justin Quirion pass incomplete to Lionel Ostiguy, clock 05:18." newcontext="H,2,10,H31" type="P" clock="05:18" playid="23,1,147"> 
+        <p_pa rcv="80" vh="H" qb="Justin Quirion" result="INC"/> 
+      </play>  
+      <play context="H,2,10,H31" spot="BIS31" down="2" togo="10" hasball="BIS" text="Justin Quirion pass complete to Mouhamadou Dia for 5 yards to the BIS36, out-of-bounds, clock 05:18." newcontext="H,3,5,H36" type="P" clock="05:18" ob="y" playid="23,2,148"> 
+        <p_pa gain="5" rcv="5" vh="H" qb="Justin Quirion" result="COMP"/> 
+      </play>  
+      <play context="H,3,5,H36" spot="BIS36" down="3" togo="5" hasball="BIS" text="Guillaume Brousseau punt 49 yards to the MCG25, Stivan Sotirov return 12 yards to the MCG37 (Alex MacDonald), clock 04:11." newcontext="V,1,10,V37" type="U" clock="04:11" playid="23,3,149"> 
+        <p_pu gain="49" vh="H" name="Guillaume Brousseau"/>  
+        <p_pr gain="12" vh="V" name="Stivan Sotirov"/>  
+        <p_tk vh="H" name="Alex MacDonald"/> 
+      </play>  
+      <drivesum driveindex="23" complete="Y" plays="2" yards="5" top="01:07"/>  
+      <drivestart driveindex="24,150" spot="V37" vh="V" clock="04:11" poss="V,V37,04:11"/>  
+      <play context="V,1,10,V37" spot="MCG37" down="1" togo="10" hasball="MCG" text="Jerry Momo rush for 6 yards to the MCG43 (Mathieu Payette), PENALTY MCG holding 10 yards to the MCG27, NO PLAY, clock 04:11." newcontext="V,1,20,V27" type="R" clock="04:11" playid="24,1,150"> 
+        <p_pn code="HO" vh="V" result="ACCEPT" at="V37" yards="10" type="Holding"/> 
+      </play>  
+      <play context="V,1,20,V27" spot="MCG27" down="1" togo="20" hasball="MCG" text="Elliott Drapeau rush for 3 yards to the MCG30 (Mathieu Payette), clock 04:11." newcontext="V,2,17,V30" type="R" clock="04:11" playid="24,2,151"> 
+        <p_ru gain="3" vh="V" name="Elliott Drapeau"/>  
+        <p_tk vh="H" name="Mathieu Payette"/> 
+      </play>  
+      <play context="V,2,17,V30" spot="MCG30" down="2" togo="17" hasball="MCG" text="Elliott Drapeau sacked to Samuel Macieira for loss of 7 yards to the MCG23 (Alex Lazic), clock 04:11." newcontext="V,3,24,V23" type="P" clock="04:11" playid="24,3,152"> 
+        <p_pa gain="-7" rcv="4" vh="V" qb="Elliott Drapeau" result="SACK"/>  
+        <p_tk sack="Y" vh="H" name="Alex Lazic"/> 
+      </play>  
+      <play context="V,3,24,V23" spot="MCG23" down="3" togo="24" hasball="MCG" text="clock 02:46." newcontext="V,3,24,V23" clock="02:46" playid="24,4,153"/>  
+      <play context="V,3,24,V23" spot="MCG23" down="3" togo="24" hasball="MCG" text="Isaac Marceau punt 25 yards to the MCG48, Cedric Maurice return -9 yards to the BIS53, out-of-bounds, clock 02:20." newcontext="H,1,10,H53" type="U" clock="02:20" ob="y" playid="24,5,154"> 
+        <p_pu gain="25" vh="V" name="Isaac Marceau"/>  
+        <p_pr gain="-9" vh="H" name="Cedric Maurice"/> 
+      </play>  
+      <drivesum driveindex="24" complete="Y" plays="2" yards="-14" top="01:51"/>  
+      <drivestart driveindex="25,155" spot="H53" vh="H" clock="02:20" poss="H,H53,02:20"/>  
+      <play context="H,1,10,H53" spot="BIS53" down="1" togo="10" hasball="BIS" text="Raphael Louis rush for 5 yards to the MCG52 (Alexandre Milnes-Pominville), PENALTY BIS holding 10 yards to the BIS43, NO PLAY, clock 02:20." newcontext="H,1,20,H43" type="R" clock="02:20" playid="25,1,155"> 
+        <p_pn code="HO" vh="H" result="ACCEPT" at="H53" yards="10" type="Holding"/> 
+      </play>  
+      <play context="H,1,20,H43" spot="BIS43" down="1" togo="20" hasball="BIS" text="Justin Quirion pass complete to Cedric Maurice for 3 yards to the BIS46, clock 02:20." newcontext="H,2,17,H46" type="P" clock="02:20" playid="25,2,156"> 
+        <p_pa gain="3" rcv="3" vh="H" qb="Justin Quirion" result="COMP"/> 
+      </play>  
+      <play context="H,2,17,H46" spot="BIS46" down="2" togo="17" hasball="BIS" text="Justin Quirion rush for 2 yards to the BIS48, clock 02:20." newcontext="H,3,15,H48" type="R" clock="02:20" playid="25,3,157"> 
+        <p_ru gain="2" vh="H" name="Justin Quirion"/> 
+      </play>  
+      <play context="H,3,15,H48" spot="BIS48" down="3" togo="15" hasball="BIS" text="Justin Quirion pass incomplete to Cedric Maurice, clock 02:20." newcontext="V,1,10,H48" type="P" clock="02:20" playid="25,4,158"> 
+        <p_pa rcv="3" vh="H" qb="Justin Quirion" result="INC"/> 
+      </play>  
+      <drivesum driveindex="25" complete="Y" plays="3" yards="-5" top="00:55"/>  
+      <drivestart driveindex="26,159" spot="H48" vh="V" clock="01:25" poss="V,H48,01:25"/>  
+      <play context="V,1,10,H48" spot="BIS48" down="1" togo="10" hasball="MCG" text="clock 01:25." newcontext="V,1,10,H48" clock="01:25" playid="26,1,159"/>  
+      <play context="V,1,10,H48" spot="BIS48" down="1" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Antonio Gioffre, clock 01:25." newcontext="V,2,10,H48" type="P" clock="01:25" playid="26,2,160"> 
+        <p_pa rcv="18" vh="V" qb="Elliott Drapeau" result="INC"/> 
+      </play>  
+      <play context="V,2,10,H48" spot="BIS48" down="2" togo="10" hasball="MCG" text="Elliott Drapeau pass incomplete to Abdala Traore, PENALTY MCG holding declined, clock 01:25." newcontext="V,3,10,H48" type="P" clock="01:25" playid="26,3,161"> 
+        <p_pa rcv="3" vh="V" qb="Elliott Drapeau" result="INC"/>  
+        <p_pn code="HO" vh="V" result="DECLINE" type="Holding"/> 
+      </play>  
+      <play context="V,3,10,H48" spot="BIS48" down="3" togo="10" hasball="MCG" text="Isaac Marceau punt 45 yards to the BIS03, Cedric Maurice return 15 yards to the BIS18, out-of-bounds, clock 01:05." newcontext="H,1,10,H18" type="U" clock="01:05" ob="y" playid="26,4,162"> 
+        <p_pu gain="45" vh="V" name="Isaac Marceau"/>  
+        <p_pr gain="15" vh="H" name="Cedric Maurice"/> 
+      </play>  
+      <drivesum driveindex="26" complete="Y" plays="2" yards="0" top="00:20"/>  
+      <drivestart driveindex="27,163" spot="H18" vh="H" clock="01:05" poss="H,H18,01:05"/>  
+      <play context="H,1,10,H18" spot="BIS18" down="1" togo="10" hasball="BIS" text="Mathieu Bellavance pass complete to Charles-Edouard Bizier for 32 yards to the BIS50 (Hugo Chevalier), clock 01:05." newcontext="H,1,10,H50" type="P" clock="01:05" playid="27,1,163"> 
+        <p_pa gain="32" rcv="18" vh="H" qb="Mathieu Bellavance" result="COMP"/>  
+        <p_tk vh="V" name="Hugo Chevalier"/> 
+      </play>  
+      <play context="H,1,10,H50" spot="BIS50" down="1" togo="10" hasball="BIS" text="Mathieu Bellavance pass incomplete to Timoté Nehma-Lacasse, clock 01:05." newcontext="H,2,10,H50" type="P" clock="01:05" playid="27,2,164"> 
+        <p_pa rcv="88" vh="H" qb="Mathieu Bellavance" result="INC"/> 
+      </play>  
+      <play context="H,2,10,H50" spot="BIS50" down="2" togo="10" hasball="BIS" text="Mathieu Bellavance pass incomplete to Lionel Ostiguy, clock 01:05." newcontext="H,3,10,H50" type="P" clock="01:05" playid="27,3,165"> 
+        <p_pa rcv="80" vh="H" qb="Mathieu Bellavance" result="INC"/> 
+      </play>  
+      <play context="H,3,10,H50" spot="BIS50" down="3" togo="10" hasball="BIS" text="PENALTY BIS offside 5 yards to the BIS45, clock 00:40." newcontext="H,3,15,H45" type="E" clock="00:40" playid="27,4,166"> 
+        <p_pn code="OS" vh="H" result="ACCEPT" at="H50" yards="5" type="Offside"/> 
+      </play>  
+      <play context="H,3,15,H45" spot="BIS45" down="3" togo="15" hasball="BIS" text="Mathieu Bellavance pass incomplete to Charles-Edouard Bizier, clock 00:40." newcontext="V,1,10,H45" type="P" clock="00:40" playid="27,5,167"> 
+        <p_pa rcv="18" vh="H" qb="Mathieu Bellavance" result="INC"/> 
+      </play>  
+      <drivesum driveindex="27" complete="Y" plays="4" yards="27" top="00:33"/>  
+      <drivestart driveindex="28,168" spot="H45" vh="V" clock="00:32" poss="V,H45,00:32"/>  
+      <play context="V,1,10,H45" spot="BIS45" down="1" togo="10" hasball="MCG" text="clock 00:32." newcontext="V,1,10,H45" clock="00:32" playid="28,1,168"/>  
+      <play context="V,1,10,H45" spot="BIS45" down="1" togo="10" hasball="MCG" text="Zachary Couture rush for 7 yards to the BIS38 (Charles-Arthur Mvele; Sean Deasy), clock 00:32." newcontext="V,2,3,H38" type="R" clock="00:32" playid="28,2,169"> 
+        <p_ru gain="7" vh="V" name="Zachary Couture"/>  
+        <p_tk vh="H" name="Charles-Arthur Mvele"/>  
+        <p_tk vh="H" name="Sean Deasy" assist="Y"/> 
+      </play>  
+      <play context="V,2,3,H38" spot="BIS38" down="2" togo="3" hasball="MCG" text="Zachary Couture rush for 7 yards to the BIS31 (Jet Wilson; Mathieu Déry), clock 00:32." newcontext="V,1,10,H31" type="R" clock="00:32" playid="28,3,170"> 
+        <p_ru gain="7" vh="V" name="Zachary Couture"/>  
+        <p_tk vh="H" name="Jet Wilson"/>  
+        <p_tk vh="H" name="Mathieu Déry" assist="Y"/> 
+      </play>  
+      <play context="V,1,10,H31" spot="BIS31" down="1" togo="10" hasball="MCG" text="TEAM rush for loss of 1 yard to the BIS32, clock 00:32." newcontext="V,2,11,H32" type="R" clock="00:32" playid="28,4,171"> 
+        <p_ru gain="-1" vh="V" name="TEAM"/> 
+      </play>  
+      <play context="V,2,11,H32" spot="BIS32" down="2" togo="11" hasball="MCG" text="clock 00:00." newcontext="V,2,11,H32" clock="00:00" playid="28,5,172"/>  
+      <drivesum driveindex="28" complete="Y" plays="3" yards="13" top="00:32"/>  
+      <score V="25" H="13" final="Y"/>  
+      <endqtr/> 
+    </qtr>  
+    <downtogo hasball="V" id="" down="2" togo="11" spot="H32" context="V,2,11,H32" qtr="4" clock="00:00" vtoh="0" htoh="0" lastplay="clock 00:00."/> 
+  </plays>  
+  <message text=""/>  
+  <dnp id="MCG" vh="V"> 
+    <player checkname="RIDDELL,JAMES" code="0" name="James Riddell" uni="0" gp="0"/>  
+    <player checkname="LATENDRESSE-REGIMBALD,ELOA" code="5" name="Eloa Latendresse-Regimbald" uni="5" gp="0"/>  
+    <player checkname="PILON,MATHIS" code="6" name="Mathis Pilon" uni="6" gp="0"/>  
+    <player checkname="DUPLESSIS,AMBROISE" code="7" name="Ambroise Duplessis" uni="7" gp="0"/>  
+    <player checkname="JOLY,FELIX" code="11" name="Felix Joly" uni="11" gp="0"/>  
+    <player checkname="DUGAS,ARNAUD" code="15" name="Arnaud Dugas" uni="15" gp="0"/>  
+    <player checkname="SENATUS,EDWIN" code="19" name="Edwin Senatus" uni="19" gp="0"/>  
+    <player checkname="POULARD,EMIL" code="20" name="Emil Poulard" uni="20" gp="0"/>  
+    <player checkname="PERDIDO,TRISTAN" code="27" name="Tristan Perdido" uni="27" gp="0"/>  
+    <player checkname="BREBNER,SAMUEL" code="34" name="Samuel Brebner" uni="34" gp="0"/>  
+    <player checkname="LALIBERTE,MAXIME" code="35" name="Maxime Laliberte" uni="35" gp="0"/>  
+    <player checkname="FABER,XAVIER" code="37" name="Xavier Faber" uni="37" gp="0"/>  
+    <player checkname="SUTTON,JALEN" code="40" name="Jalen Sutton" uni="40" gp="0"/>  
+    <player checkname="QASEM,ABDULLAH" code="42" name="Abdullah Qasem" uni="42" gp="0"/>  
+    <player checkname="GAUTHIER-GONZALEZ,DAVID" code="43" name="David Gauthier-Gonzalez" uni="43" gp="0"/>  
+    <player checkname="BOCCHIERI,ALEX" code="50" name="Alex Bocchieri" uni="50" gp="0"/>  
+    <player checkname="TREMBLAY,ZACHARY" code="51" name="Zachary Tremblay" uni="51" gp="0"/>  
+    <player checkname="LAFLAMME,JUSTIN" code="52" name="Justin Laflamme" uni="52" gp="0"/>  
+    <player checkname="DEPATIE,MAX" code="53" name="Max Depatie" uni="53" gp="0"/>  
+    <player checkname="SAWYER,AARON" code="54" name="Aaron Sawyer" uni="54" gp="0"/>  
+    <player checkname="ROY,CHRIS" code="55" name="Chris Roy" uni="55" gp="0"/>  
+    <player checkname="PIGEON,DAVID-WILLIAM" code="56" name="David-William Pigeon" uni="56" gp="0"/>  
+    <player checkname="PARADIS,OLIVIER" code="57" name="Olivier Paradis" uni="57" gp="0"/>  
+    <player checkname="BILLO,SASHA" code="61" name="Sasha Billo" uni="61" gp="0"/>  
+    <player checkname="DONALDSON,JARRED" code="62" name="Jarred Donaldson" uni="62" gp="0"/>  
+    <player checkname="LESCARBEAULT,ALEXIS" code="65" name="Alexis Lescarbeault" uni="65" gp="0"/>  
+    <player checkname="RIVEST,ALEXIS" code="66" name="Alexis Rivest" uni="66" gp="0"/>  
+    <player checkname="GINGRAS,THOMAS" code="67" name="Thomas Gingras" uni="67" gp="0"/>  
+    <player checkname="DUHAMEL,JUSTIN" code="68" name="Justin Duhamel" uni="68" gp="0"/>  
+    <player checkname="TCHOMNOU,KEYAN" code="70" name="Keyan Tchomnou" uni="70" gp="0"/>  
+    <player checkname="PARENT,PATRICK" code="71" name="Patrick Parent" uni="71" gp="0"/>  
+    <player checkname="HALLE,LOUIS-GABRIEL" code="72" name="Louis-Gabriel Halle" uni="72" gp="0"/>  
+    <player checkname="SAVARY-RODNEY,MAEL" code="74" name="Mael Savary-Rodney" uni="74" gp="0"/>  
+    <player checkname="MURPHY,LIAM" code="75" name="Liam Murphy" uni="75" gp="0"/>  
+    <player checkname="ROBILLARD,FELIX" code="77" name="Felix Robillard" uni="77" gp="0"/>  
+    <player checkname="LUSSIER-ROY,ISAAC" code="80" name="Isaac Lussier-Roy" uni="80" gp="0"/>  
+    <player checkname="DUBROVSKY,JOSHUA" code="81" name="Joshua Dubrovsky" uni="81" gp="0"/>  
+    <player checkname="LEJOUR,LOGAN" code="82" name="Logan Lejour" uni="82" gp="0"/>  
+    <player checkname="BOULANGER,OLIVIER" code="85" name="Olivier Boulanger" uni="85" gp="0"/>  
+    <player checkname="TURCOTTE,FABIEN" code="86" name="Fabien Turcotte" uni="86" gp="0"/>  
+    <player checkname="HORNECKER,CHARLES" code="87" name="Charles Hornecker" uni="87" gp="0"/>  
+    <player checkname="MAC,TERENCE" code="89" name="Terence Mac" uni="89" gp="0"/>  
+    <player checkname="DOMINGUEZ,GERARD" code="90" name="Gerard Dominguez" uni="90" gp="0"/>  
+    <player checkname="DIYAMONA,MIKE" code="96" name="Mike Diyamona" uni="96" gp="0"/>  
+    <player checkname="TOUNKARA,OSHMAN" code="98" name="Oshman Tounkara" uni="98" gp="0"/>  
+    <player checkname="SAREAULT,KILIAN" code="99" name="Kilian Sareault" uni="99" gp="0"/>  
+    <player checkname="BUILDER,BLAKE" code="bb" name="Blake Builder" uni="bb" gp="0"/>  
+    <player checkname="BRISSON,CHARLES-ETIENNE" code="cb" name="Charles-Etienne Brisson" uni="cb" gp="0"/>  
+    <player checkname="COLLE,CRISTIAN" code="cc" name="Cristian Colle" uni="cc" gp="0"/>  
+    <player checkname="PRINCE,CHARLIE" code="cp" name="Charlie Prince" uni="cp" gp="0"/>  
+    <player checkname="DEVINE,DANIEL" code="dd" name="Daniel Devine" uni="dd" gp="0"/>  
+    <player checkname="MACLEAY,ELIE" code="em" name="Elie Macleay" uni="em" gp="0"/>  
+    <player checkname="VANDERMEER,HUDSON" code="hv" name="Hudson Vandermeer" uni="hv" gp="0"/>  
+    <player checkname="KORENBLIT,JOSEPH" code="jk" name="Joseph Korenblit" uni="jk" gp="0"/>  
+    <player checkname="SKOULAKIS,JOHNNY" code="js" name="Johnny Skoulakis" uni="js" gp="0"/>  
+    <player checkname="VILLAFANA-WILLIAMS,JAYDEN" code="jv" name="Jayden Villafana-Williams" uni="jv" gp="0"/>  
+    <player checkname="CAMARA,KARIFA" code="kc" name="Karifa Camara" uni="kc" gp="0"/>  
+    <player checkname="NGATSONO,LOIC" code="ln" name="Loic Ngatsono" uni="ln" gp="0"/>  
+    <player checkname="ROY,LUKE" code="lr" name="Luke Roy" uni="lr" gp="0"/>  
+    <player checkname="BOILY,MATHIAS" code="mb" name="Mathias Boily" uni="mb" gp="0"/>  
+    <player checkname="ROYCE,NATHAN" code="nr" name="Nathan Royce" uni="nr" gp="0"/>  
+    <player checkname="DESGAGNES,OLIVIER" code="od" name="Olivier Desgagnes" uni="od" gp="0"/>  
+    <player checkname="CASSAB-SANCHEZ,SALOMON" code="sc" name="Salomon Cassab-Sanchez" uni="sc" gp="0"/>  
+    <player checkname="NICOLLE-LANGLAIS,SAMUEL" code="sn" name="Samuel Nicolle-Langlais" uni="sn" gp="0"/>  
+    <player checkname="WALKER,TRES" code="tw" name="Tres Walker" uni="tw" gp="0"/>  
+    <player checkname="LEMOINE,VICTOR" code="vl" name="Victor Lemoine" uni="vl" gp="0"/>  
+    <player checkname="MICHAUD,ZACHARY" code="zm" name="Zachary Michaud" uni="zm" gp="0"/> 
+  </dnp>  
+  <dnp id="BIS" vh="H"> 
+    <player checkname="HARNETT,JACKSON" code="1" name="Jackson Harnett" uni="1" gp="0"/>  
+    <player checkname="SANSOUCY,ISMAI" code="6" name="Ismai Sansoucy" uni="6" gp="0"/>  
+    <player checkname="DENOMME,JUSTIN" code="A" name="Justin Denomme" uni="A" gp="0"/>  
+    <player checkname="TODD,JACOB" code="B" name="Jacob Todd" uni="B" gp="0"/>  
+    <player checkname="HOLMAN,JAKE" code="C" name="Jake Holman" uni="C" gp="0"/>  
+    <player checkname="PICARD,JEREMY" code="D" name="Jeremy Picard" uni="D" gp="0"/>  
+    <player checkname="TOMLIN,LANDON" code="E" name="Landon Tomlin" uni="E" gp="0"/>  
+    <player checkname="BEAUDOIN,OLIVIER" code="F" name="Olivier Beaudoin" uni="F" gp="0"/>  
+    <player checkname="BANGA,NOLAN" code="G" name="Nolan Banga" uni="G" gp="0"/>  
+    <player checkname="YOUNG,DA-VERNE" code="H" name="Da-Verne Young" uni="H" gp="0"/>  
+    <player checkname="MISIUREK,ARTHUR" code="I" name="Arthur Misiurek" uni="I" gp="0"/>  
+    <player checkname="CORNET,JONATHAN" code="J" name="Jonathan Cornet" uni="J" gp="0"/>  
+    <player checkname="BRUNETTE,RYKER" code="K" name="Ryker Brunette" uni="K" gp="0"/>  
+    <player checkname="MILLER-BOIS,XAVIER" code="L" name="Xavier Miller-Bois" uni="L" gp="0"/>  
+    <player checkname="HOWARD,HAYDEN" code="M" name="Hayden Howard" uni="M" gp="0"/>  
+    <player checkname="GRIBINET,ADRIAN" code="N" name="Adrian Gribinet" uni="N" gp="0"/>  
+    <player checkname="DUNN,SAMUEL" code="P" name="Samuel Dunn" uni="P" gp="0"/>  
+    <player checkname="LOVIG,JACKSON" code="R" name="Jackson Lovig" uni="R" gp="0"/>  
+    <player checkname="JONATHAS-BEAUCIQUOT,EMRYCK" code="15" name="Emryck Jonathas-Beauciquot" uni="15" gp="0"/>  
+    <player checkname="ABBEY,EL-ANDRE" code="19" name="El-Andre Abbey" uni="19" gp="0"/>  
+    <player checkname="MCKERACHER,ROBBIE" code="20A" name="Robbie Mckeracher" uni="20A" gp="0"/>  
+    <player checkname="YANCHISHYN,LUCAS" code="24" name="Lucas Yanchishyn" uni="24" gp="0"/>  
+    <player checkname="BALMER,YAN-LUCA" code="25" name="Yan-Luca Balmer" uni="25" gp="0"/>  
+    <player checkname="COUEDRAOGO,DAVID" code="29" name="David C.Ouedraogo" uni="29" gp="0"/>  
+    <player checkname="ADOLPHE,SAMUEL" code="30" name="Samuel Adolphe" uni="30" gp="0"/>  
+    <player checkname="LAFLEUR,FELIX" code="33" name="Felix Lafleur" uni="33" gp="0"/>  
+    <player checkname="CHEMALI,CHARLES" code="34" name="Charles Chemali" uni="34" gp="0"/>  
+    <player checkname="BERNARD,OLIVIER" code="35" name="Olivier Bernard" uni="35" gp="0"/>  
+    <player checkname="POUTHIER,LUCAS" code="37" name="Lucas Pouthier" uni="37" gp="0"/>  
+    <player checkname="DROUIN,BENJAMIN" code="39" name="Benjamin Drouin" uni="39" gp="0"/>  
+    <player checkname="GODBOUT,SACHA" code="40" name="Sacha Godbout" uni="40" gp="0"/>  
+    <player checkname="CHARCHUK-DAVIS,MICHAEL" code="41" name="Michael Charchuk-Davis" uni="41" gp="0"/>  
+    <player checkname="NAWEZI,ELISHAMA" code="42" name="Elishama Nawezi" uni="42" gp="0"/>  
+    <player checkname="QUIRION,ANTOINE" code="50" name="Antoine Quirion" uni="50" gp="0"/>  
+    <player checkname="GITTENS,KENYON" code="51" name="Kenyon Gittens" uni="51" gp="0"/>  
+    <player checkname="THEROUX,PHILIPPE" code="56" name="Philippe Theroux" uni="56" gp="0"/>  
+    <player checkname="BESNER,CHASE" code="57" name="Chase Besner" uni="57" gp="0"/>  
+    <player checkname="CHU,DAMIEN" code="58" name="Damien Chu" uni="58" gp="0"/>  
+    <player checkname="IMBEAULT,WILLIAM" code="61" name="William Imbeault" uni="61" gp="0"/>  
+    <player checkname="BANTILA,QUEMEN" code="65" name="Quemen Bantila" uni="65" gp="0"/>  
+    <player checkname="LETOURNEAU,PHILIPPE" code="66" name="Philippe Letourneau" uni="66" gp="0"/>  
+    <player checkname="FORGUES,EMILE" code="67" name="Emile Forgues" uni="67" gp="0"/>  
+    <player checkname="ST-JACQUES,THIERRY" code="68" name="Thierry St-Jacques" uni="68" gp="0"/>  
+    <player checkname="MACKENZIE,ERIK" code="69" name="Erik MacKenzie" uni="69" gp="0"/>  
+    <player checkname="DUNN,MARTY" code="75" name="Marty Dunn" uni="75" gp="0"/>  
+    <player checkname="ROY,ANTONY" code="76" name="Antony Roy" uni="76" gp="0"/>  
+    <player checkname="PATTIN,MIKAEL" code="77" name="Mikael Pattin" uni="77" gp="0"/>  
+    <player checkname="RICHARDSON,TRENTIN" code="78" name="Trentin Richardson" uni="78" gp="0"/>  
+    <player checkname="BEAUDOIN,CEDRIC" code="81" name="Cedric Beaudoin" uni="81" gp="0"/>  
+    <player checkname="SABA,MAXIMILIAN" code="82" name="Maximilian Saba" uni="82" gp="0"/>  
+    <player checkname="BLAIS,NOAH" code="83" name="Noah Blais" uni="83" gp="0"/>  
+    <player checkname="WATTS,CHARLES-EDWARD" code="84" name="Charles-Edward Watts" uni="84" gp="0"/>  
+    <player checkname="HUNTER,DAWSON" code="85" name="Dawson Hunter" uni="85" gp="0"/>  
+    <player checkname="CHOLLET,PIERRE" code="86" name="Pierre Chollet" uni="86" gp="0"/>  
+    <player checkname="ROBITAILLE,FELIX" code="87" name="Felix Robitaille" uni="87" gp="0"/>  
+    <player checkname="LEMAIRE,SACHA" code="89" name="Sacha Lemaire" uni="89" gp="0"/>  
+    <player checkname="OBAS,KENNY" code="91" name="Kenny Obas" uni="91" gp="0"/>  
+    <player checkname="GUÉRIN,OLIVIER" code="93" name="Olivier Guérin" uni="93" gp="0"/>  
+    <player checkname="NGUEGUIM,JASON" code="95" name="Jason Ngueguim" uni="95" gp="0"/>  
+    <player checkname="JOSEPH,JACKY-TYLENS" code="97" name="Jacky-Tylens Joseph" uni="97" gp="0"/>  
+    <player checkname="TAHAMTAN,OLIVER" code="98" name="Oliver Tahamtan" uni="98" gp="0"/>  
+    <player checkname="CARTER,SHEAMUS" code="99" name="Sheamus Carter" uni="99" gp="0"/> 
+  </dnp> 
+</fbgame>
