@@ -45,26 +45,34 @@ def recolter_s1(conf, etat, equipes, depuis):
     """Collégial : 1 appel par ligue + les feuilles nouvelles ou récentes."""
     J = s1.Joueurs(etat.setdefault('athletes', {}))
     offi = {}
+    ligues = {}
+    tid, div = {}, {}                             # identifiant S1 -> équipe ; équipe -> division
     for code, lid in (conf.get('s1') or {}).items():
         if not lid:
             anomalie('C', f'identifiant de ligue S1 manquant pour {code} (config)')
             continue
         try:
-            L = s1.ligue(lid)
+            ligues[code] = L = s1.ligue(lid)
         except Exception as e:
             anomalie('C', f'ligue {code} illisible : {e!r}'[:200])
             continue
-        tid = {}
         for t in L.get('Teams') or []:
             x = conf['equipes_s1'].get(norm(t['TeamName']))
             if not x:
                 anomalie('C', f'équipe S1 inconnue : « {t["TeamName"]} » ({code}) — ajouter à equipes_s1')
             tid[t['TeamId']] = x
+            if x:
+                div[x] = code
+    faits = set()
+    for code, L in ligues.items():
         for m in s1.matchs_de_ligue(L):
             gid = s1.id_match(m['gid'])
-            if not (tid.get(m['v']) and tid.get(m['h'])):
+            if not (tid.get(m['v']) and tid.get(m['h'])) or gid in faits:
                 continue
-            g = {'id': gid, 'lg': code, 'd': m['d'], 'v': tid[m['v']], 'h': tid[m['h']], 'vs': m['vs'], 'hs': m['hs'],
+            faits.add(gid)
+            dv, dh = div.get(tid[m['v']]), div.get(tid[m['h']])
+            lg = dv if dv == dh else (code.rsplit('-', 1)[0] if code.count('-') > 1 else code)
+            g = {'id': gid, 'lg': lg, 'd': m['d'], 'v': tid[m['v']], 'h': tid[m['h']], 'vs': m['vs'], 'hs': m['hs'],
                  'po': m['po'], 'site': m['site'], 'src': 'rseq', 'ph': m['ph'], 'niveau': 'C'}
             etat['matchs'][gid] = {**etat['matchs'].get(gid, {}), **g}
             if not s1.joue(m) or not m['stats']:
@@ -203,6 +211,9 @@ def recolter_sidearm(conf, etat, teams, depuis, alignements_aussi):
             local = tid == h
             ancien = etat['feuilles'].get(gid)
             vus[url] = {'gid': gid, 'd': d, 'site': tid}
+            if ancien and ancien.get('site') != tid and (ancien['q'][0][-1], ancien['q'][1][-1]) != (f['q'][0][-1], f['q'][1][-1]):
+                anomalie('U', f'{gid} : les sites des deux équipes ne donnent pas le même pointage final '
+                              f'({ancien["q"][0][-1]}-{ancien["q"][1][-1]} contre {f["q"][0][-1]}-{f["q"][1][-1]}) — à vérifier')
             if ancien and ancien.get('local') and not local:
                 continue                             # on garde la version du site de l'équipe locale
             L = {}
@@ -216,13 +227,6 @@ def recolter_sidearm(conf, etat, teams, depuis, alignements_aussi):
                         pid, nom = identifier(t, j['nom'], idx)
                     rows.append([pid, nom, j['s']])
                 L[t] = rows
-            try:
-                fin = (int(f['sc'][-1][3]), int(f['sc'][-1][4])) if f['sc'] else None
-            except (ValueError, IndexError):
-                fin = None
-            if fin and fin != (f['q'][0][-1], f['q'][1][-1]):
-                anomalie('U', f'{gid} : pointage final {f["q"][0][-1]}-{f["q"][1][-1]} mais le sommaire des points finit à '
-                              f'{fin[0]}-{fin[1]} — à vérifier ({url})')
             etat['feuilles'][gid] = {'src': 'sidearm', 'site': tid, 'local': local, 'q': f['q'], 'sc': f['sc'],
                                      'ts': f['ts'], 'L': L}
             etat['matchs'][gid] = {'id': gid, 'lg': lg, 'd': d, 'v': v, 'h': h, 'vs': f['q'][0][-1], 'hs': f['q'][1][-1],
