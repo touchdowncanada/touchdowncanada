@@ -1,5 +1,17 @@
 # nom adresse
-s1-league-d1.json https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f
-diff-league-d1.html https://diffusion.rseq.ca/Default.aspx?Type=League&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f
-rsequ-index.html https://rseq-stats-universitaire-football-stats-2026.vercel.app/index.html
-rsequ-match.html https://rseq-stats-universitaire-football-stats-2026.vercel.app/match.html
+s1-game-d2.json https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=5fe9e726-1c41-4cc2-9f6c-110a2475e812
+s1-game-d3so.json https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=d9cdbaf8-e148-4b35-9757-02e0a12ff034
+s1-game-d3ne.json https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=b72fcf49-bed2-440e-afb4-3e3c5620d3ef
+acadia-sidearm.html https://acadiaathletics.ca/sports/football/schedule/2026
+acadia-presto.html https://acadiaathletics.ca/sports/fball/2026-27/schedule
+mta-sidearm.html https://mtamounties.ca/sports/football/schedule/2026
+mta-presto.html https://mtamounties.ca/sports/fball/2026-27/schedule
+smu-sidearm.html https://smuhuskies.ca/sports/football/schedule/2026
+smu-presto.html https://smuhuskies.ca/sports/fball/2026-27/schedule
+stfx-sidearm.html https://goxgo.ca/sports/football/schedule/2026
+stfx-presto.html https://goxgo.ca/sports/fball/2026-27/schedule
+carleton-sidearm.html https://goravens.ca/sports/football/schedule/2026
+carleton-presto.html https://goravens.ca/sports/fball/2026-27/schedule
+ottawa-sidearm.html https://geegees.ca/sports/football/schedule/2026
+ottawa-presto.html https://geegees.ca/sports/fball/2026-27/schedule
+windsor-sidearm.html https://golancers.ca/sports/football/schedule/2026
