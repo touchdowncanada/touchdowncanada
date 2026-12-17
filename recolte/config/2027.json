@@ -1,0 +1,189 @@
+{
+ "_note": "Configuration de la récolte. Les identifiants de ligue S1 changent chaque année scolaire (à remplir en juillet).",
+ "equipes_s1": {
+  "garneau": "c-garneau",
+  "ch.-lennoxville": "c-lennoxville",
+  "limoilou": "c-limoilou",
+  "notre-dame": "c-notre-dame",
+  "andre-grasset": "c-andre-grasset",
+  "saint-jean": "c-saint-jean",
+  "vieux montreal": "c-vieux-montreal",
+  "vanier": "c-vanier",
+  "montmorency": "c-montmorency",
+  "john abbott": "c-john-abbott",
+  "sherbrooke": "c-sherbrooke",
+  "lionel-groulx": "c-lionel-groulx",
+  "trois-rivieres": "c-trois-rivieres",
+  "edouard-montpetit": "c-edouard-montpetit",
+  "valleyfield": "c-valleyfield",
+  "beauce-appalaches": "c-beauce",
+  "saint-hyacinthe": "c-saint-hyacinthe",
+  "levis": "c-levis",
+  "drummondville": "c-drummondville",
+  "ahuntsic": "c-ahuntsic",
+  "victoriaville": "c-victoriaville",
+  "ch.-st-lambert": "c-saint-lambert",
+  "outaouais": "c-outaouais",
+  "lanaudiere": "c-lanaudiere",
+  "shawinigan": "c-shawinigan",
+  "jonquiere": "c-jonquiere",
+  "thetford": "c-thetford",
+  "rimouski": "c-rimouski",
+  "chicoutimi": "c-chicoutimi",
+  "la pocatiere": "c-la-pocatiere",
+  "merici": "c-merici"
+ },
+ "equipes_noms": {
+  "acadia": "acadia",
+  "acadia axemen": "acadia",
+  "alberta": "alberta",
+  "alberta golden bears": "alberta",
+  "bishop's": "bishops",
+  "bishop's gaiters": "bishops",
+  "calgary": "calgary",
+  "calgary dinos": "calgary",
+  "carleton": "carleton",
+  "carleton ravens": "carleton",
+  "concordia": "concordia",
+  "concordia stingers": "concordia",
+  "guelph": "guelph",
+  "guelph gryphons": "guelph",
+  "laurier": "laurier",
+  "laurier golden hawks": "laurier",
+  "lav": "laval",
+  "laval": "laval",
+  "laval rouge et or": "laval",
+  "manitoba": "manitoba",
+  "manitoba bisons": "manitoba",
+  "mcgill": "mcgill",
+  "mcgill redbirds": "mcgill",
+  "mcmaster": "mcmaster",
+  "mcmaster marauders": "mcmaster",
+  "montreal": "montreal",
+  "montreal carabins": "montreal",
+  "mount allison": "mta",
+  "mount allison mounties": "mta",
+  "ottawa": "ottawa",
+  "ottawa gee-gees": "ottawa",
+  "queen's": "queens",
+  "queen's gaels": "queens",
+  "regina": "regina",
+  "regina rams": "regina",
+  "saint mary's": "smu",
+  "saint mary's huskies": "smu",
+  "saskatchewan": "saskatchewan",
+  "saskatchewan huskies": "saskatchewan",
+  "sherbrooke": "sherbrooke",
+  "sherbrooke vert & or": "sherbrooke",
+  "st. francis xavier x-men": "stfx",
+  "stfx": "stfx",
+  "toronto": "toronto",
+  "toronto varsity blues": "toronto",
+  "ubc": "ubc",
+  "ubc thunderbirds": "ubc",
+  "waterloo": "waterloo",
+  "waterloo warriors": "waterloo",
+  "western": "western",
+  "western mustangs": "western",
+  "windsor": "windsor",
+  "windsor lancers": "windsor",
+  "york": "york",
+  "york lions": "york"
+ },
+ "sidearm": {
+  "mcgill": {
+   "roster": "https://mcgillathletics.ca/sports/football/roster",
+   "origin": "https://mcgillathletics.ca"
+  },
+  "bishops": {
+   "roster": "https://gaiters.ca/sports/football/roster",
+   "origin": "https://gaiters.ca"
+  },
+  "guelph": {
+   "roster": "https://gryphons.ca/sports/football/roster",
+   "origin": "https://gryphons.ca"
+  },
+  "mcmaster": {
+   "roster": "https://marauders.ca/sports/football/roster/2026",
+   "origin": "https://marauders.ca"
+  },
+  "queens": {
+   "roster": "https://gogaelsgo.com/sports/football/roster",
+   "origin": "https://gogaelsgo.com"
+  },
+  "toronto": {
+   "roster": "https://varsityblues.ca/sports/football/roster/2026",
+   "origin": "https://varsityblues.ca"
+  },
+  "waterloo": {
+   "roster": "https://athletics.uwaterloo.ca/sports/football/roster",
+   "origin": "https://athletics.uwaterloo.ca"
+  },
+  "western": {
+   "roster": "https://westernmustangs.ca/sports/football/roster",
+   "origin": "https://westernmustangs.ca"
+  },
+  "windsor": {
+   "roster": "https://golancers.ca/sports/football/roster/2026",
+   "origin": "https://golancers.ca"
+  },
+  "laurier": {
+   "roster": "https://laurierathletics.com/sports/football/roster/2026",
+   "origin": "https://laurierathletics.com"
+  },
+  "york": {
+   "roster": "https://yorkulions.ca/sports/football/roster/2026",
+   "origin": "https://yorkulions.ca"
+  },
+  "alberta": {
+   "roster": "https://bearsandpandas.ca/sports/football/roster/2026",
+   "origin": "https://bearsandpandas.ca"
+  },
+  "calgary": {
+   "roster": "https://godinos.com/sports/football/roster/2026",
+   "origin": "https://godinos.com"
+  },
+  "manitoba": {
+   "roster": "https://gobisons.ca/sports/football/roster/2026",
+   "origin": "https://gobisons.ca"
+  },
+  "regina": {
+   "roster": "https://cougarsandrams.com/sports/football/roster/2026",
+   "origin": "https://cougarsandrams.com"
+  },
+  "saskatchewan": {
+   "roster": "https://huskies.usask.ca/sports/football/roster",
+   "origin": "https://huskies.usask.ca"
+  },
+  "ubc": {
+   "roster": "https://gothunderbirds.ca/sports/football/roster",
+   "origin": "https://gothunderbirds.ca"
+  }
+ },
+ "rsequ": true,
+ "sans_source": [
+  "acadia",
+  "mta",
+  "smu",
+  "stfx"
+ ],
+ "ignorer_noms": [
+  "team west",
+  "team east"
+ ],
+ "saison": 2027,
+ "s1": {
+  "C-D1": null,
+  "C-D2": null,
+  "C-D3-SO": null,
+  "C-D3-NE": null
+ },
+ "debut_reguliere": null,
+ "fin_reguliere": {
+  "U-OUA": null,
+  "U-AUS": null,
+  "U-CW": null,
+  "U-RSEQ": null
+ },
+ "nationaux": {}
+}

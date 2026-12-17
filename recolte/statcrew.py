@@ -51,8 +51,6 @@ def ligne_joueur(p):
         elif t == 'pat':
             s.update(k_pata=_n(el, 'kickatt'), k_patm=_n(el, 'kickmade'),
                      pt2=_n(el, 'rushmade') + _n(el, 'rcvmade'))   # transformations de 2 points (au marqueur)
-        elif t == 'scoring':
-            s['k_s'] = s.get('k_s', 0) + _n(el, 'rouge') + _n(el, 'single')
     if not s.get('k_fgm'):
         s.pop('k_lg', None)
     return {k: v for k, v in s.items() if v}
@@ -66,6 +64,12 @@ def lire(xml_texte):
     res = {'d': v.get('date') if v is not None else '', 'site': (v.get('location') if v is not None else '') or '',
            'equipes': [], 'q': [], 'joueurs': []}
     equipes = sorted(r.findall('team'), key=lambda t: 0 if t.get('vh') == 'V' else 1)
+    # simples (rouges) : entrées « 1PT » du sommaire des points, au nom du botteur
+    simples = {}
+    for sc in (r.find('scores') if r.find('scores') is not None else []):
+        if (sc.get('type') or '').upper() == '1PT' and sc.get('scorer'):
+            k = (sc.get('vh'), sc.get('scorer').strip().lower())
+            simples[k] = simples.get(k, 0) + 1
     for t in equipes:
         res['equipes'].append((t.get('vh'), t.get('id'), t.get('name'), t.get('abb')))
         ls = t.find('linescore')
@@ -76,6 +80,9 @@ def lire(xml_texte):
             if (p.get('uni') or '').upper() == 'TM' or (p.get('name') or '').lower() == 'team':
                 continue
             s = ligne_joueur(p)
+            for nm in {(p.get('name') or '').strip().lower(), (p.get('shortname') or '').strip().lower()}:
+                if (t.get('vh'), nm) in simples:
+                    s['k_s'] = simples.pop((t.get('vh'), nm))
             if not s:
                 continue
             nom = p.get('name') or ''
