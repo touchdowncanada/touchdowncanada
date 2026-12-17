@@ -1,2 +1,2 @@
 # Une commande par ligne, exécutée à chaque poussée dans recolte-2027
-python3 recolte/test_sidearm_2026.py
+python3 recolte/sonde_rsequ.py
