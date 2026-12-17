@@ -1,11 +1,5 @@
 # nom adresse
-s1-game.json https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=451edf4e-1884-4e77-93d0-1a8df5a5cea7
-s1-app.js https://s1.rseq.ca/bundles/app?v=K-b_mMk79NTGM8ehWGcu5GBbcse_gYcsVCFjo8aBHQc1
-s1-robots.txt https://s1.rseq.ca/robots.txt
-rsequ-compilation.js https://rseq-stats-universitaire-football-stats-2026.vercel.app/compilation.js
-rsequ-commun.js https://rseq-stats-universitaire-football-stats-2026.vercel.app/commun.js
-rsequ-robots.txt https://rseq-stats-universitaire-football-stats-2026.vercel.app/robots.txt
-sidearm-box-8947.html https://bearsandpandas.ca/sports/football/stats/2026/university-of-british-columbia/boxscore/8947
-sidearm-robots.txt https://bearsandpandas.ca/robots.txt
-windsor-schedule.html https://golancers.ca/sports/football/schedule/2026
-usp-robots.txt https://en.usports.ca/robots.txt
+s1-league-d1.json https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f
+diff-league-d1.html https://diffusion.rseq.ca/Default.aspx?Type=League&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f
+rsequ-index.html https://rseq-stats-universitaire-football-stats-2026.vercel.app/index.html
+rsequ-match.html https://rseq-stats-universitaire-football-stats-2026.vercel.app/match.html
