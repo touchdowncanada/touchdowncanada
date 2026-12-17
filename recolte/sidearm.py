@@ -141,7 +141,15 @@ def _ligne(quoi, cellules):
             continue
         if v:
             s[cle] = v
+    if quoi == 'Individual Defensive Statistics' and (s.get('d_solo') or s.get('d_ast')):
+        s['d_tot'] = plaques_totaux(s.get('d_solo', 0), s.get('d_ast', 0))
     return {k: v for k, v in s.items() if v}
+
+
+def plaques_totaux(solo, ast):
+    """Règle du RSEQ et d'U SPORTS : une plaque assistée vaut ½ (certains sites Sidearm comptent 1)."""
+    t = solo + ast / 2
+    return int(t) if t == int(t) else t
 
 
 def _ajouter(cote, nom, rp, s):

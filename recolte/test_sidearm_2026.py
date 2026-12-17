@@ -62,6 +62,14 @@ for tid, url in liens:
     d = f'{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}'
     vs, hs = f['q'][0][-1], f['q'][1][-1]
     cands = [g for g in G_u if g['d'] == d and g['vs'] == vs and g['hs'] == hs]
+    inverse = False
+    if not cands:
+        cands = [g for g in G_u if g['d'] == d and g['vs'] == hs and g['hs'] == vs]
+        inverse = bool(cands)
+        if inverse:
+            f['q'].reverse(); f['abr'].reverse(); f['noms'].reverse(); f['joueurs'].reverse()
+            f['sc'] = [[a, b, c, h, v] for a, b, c, v, h in f['sc']]
+            f['ts'] = [[l, h, v] for l, v, h in f['ts']]
     if len(cands) != 1:
         pb[f'feuille sans match correspondant ({d} {f["noms"]} {vs}-{hs})'] += 1
         continue
@@ -85,7 +93,7 @@ for p in D['players']:
 def pid_de(tid, j):
     if j['rp'] and j['rp'] in alignements.get(tid, {}):
         return f'{tid}-{slug(alignements[tid][j["rp"]]["n"])}'
-    n = sidearm.resoudre(j['nom'], connus[tid])
+    n = sidearm.resoudre(j['nom'], list(dict.fromkeys(connus[tid])))
     return f'{tid}-{slug(n or j["nom"])}' if n else ''
 
 
@@ -108,18 +116,20 @@ for gid, x in feuilles.items():
     c_sc += b['sc'] == old['sc']
     c_ts += b['ts'] == old['ts']
     for tid in L:
-        A = {row[1]: row for row in L[tid]}
-        B = {row[1]: row for row in old['L'].get(tid, [])}
+        A = {(row[0] or row[1]): row for row in L[tid]}
+        B = {(row[0] or row[1]): row for row in old['L'].get(tid, [])}
         for nom in set(A) | set(B):
             a, o = A.get(nom), B.get(nom)
+            if o and o[2].get('d_tot') is not None and (o[2].get('d_solo') or o[2].get('d_ast')):
+                o = [o[0], o[1], dict(o[2], d_tot=sidearm.plaques_totaux(o[2].get('d_solo', 0), o[2].get('d_ast', 0)))]
             if a and o and a[2] == o[2]:
                 c_j += 1
                 ident['même id' if a[0] == o[0] else ('id vide chez nous' if not a[0] else 'id différent')] += 1
-                if a[0] != o[0] and len(ex) < 12:
+                if a[0] != o[0] and len(ex) < 40:
                     ex.append(f'id {gid} {nom}: nous={a[0]!r} site={o[0]!r}')
             else:
                 c_jd += 1
-                if len(ex) < 30:
+                if len(ex) < 40:
                     ex.append(f'stats {gid} {tid} {nom}: nous={a and a[2]} site={o and o[2]}')
 n_cmp = sum(1 for gid in boites if gid in D['box'])
 r(f'\n## Comparaison avec data.json ({n_cmp} feuilles en commun)\n'
