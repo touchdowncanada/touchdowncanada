@@ -697,3 +697,11 @@ ok
   "s": 0.3
  }
 ]
+[anomalie] U : alignement alberta illisible : KeyError('alignements')
+Traceback (most recent call last):
+  File "/home/runner/work/touchdowncanada/touchdowncanada/recolte/test_hebdo_2026.py", line 18, in <module>
+    hebdo.recolter_sidearm(conf, etat, D['teams'], '0000', True)
+  File "/home/runner/work/touchdowncanada/touchdowncanada/recolte/hebdo.py", line 202, in recolter_sidearm
+    connus = list(dict.fromkeys([a['n'] for a in etat['alignements'].get(t, {}).values()] +
+                                                 ~~~~^^^^^^^^^^^^^^^
+KeyError: 'alignements'
