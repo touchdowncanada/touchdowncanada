@@ -70,3 +70,13 @@ Les séries (y compris le Bol d'Or D3) sont dans `PostSeasonGames` de ces ligues
    anomalies → issue GitHub (gh issue create, GH_TOKEN fourni par le workflow).
 5. Multi-saisons dans le site (2026 en archive, totaux de carrière) : data par saison, sélecteur de saison.
 6. Configuration 2027 : identifiants des ligues S1 (juillet), sites Sidearm (adresses 2027).
+
+## État au 17 décembre 2026 — saison 2026 rejouée par le programme hebdomadaire
+- Matchs : 273/273 retrouvés. Classements identiques au site pour les 4 divisions collégiales et U-RSEQ, U-CW, U-AUS. U-OUA : seul l'écart Waterloo–Guelph (26 sept.) subsiste.
+- Waterloo–Guelph (26 sept.) : le site de Guelph donne 25-44, celui de Waterloo 22-47. Le programme le signale maintenant en anomalie dès que les sites des deux équipes ne concordent pas.
+- Identifiants : les noms des feuilles (« Brown, Darrien », « C. Rednour-Bruc », « Ch. Levesque ») sont rapprochés des fiches déjà publiées. L'identifiant existant est conservé, et en 2027 ceux de 2026 seront repris (saisons/2026.json). Il reste 38 nouveaux identifiants sur 4 637, contre 213 avant.
+- Joueurs U : 1 767 identiques et 355 qui ne diffèrent que par la règle ½ ou les matchs joués. Les 344 autres viennent surtout d'écarts entre sources (site 2026 importé d'ailleurs, feuilles Sidearm).
+- Séries collégiales : S1 ne publie que le pointage, sans statistiques individuelles. Les séries D3 sont regroupées sous C-D3, et la finale D3 porte le nom « Bol d'Or » (config).
+- Matchs AUS conservés tels quels (aucune source).
+- Domicile/visiteur : 3 matchs OUA 2026 étaient inversés dans le site. Ils sont corrigés par patches-orientation.json (a-publier).
+- À faire : sélecteur de saison et totaux de carrière (avant août 2027) ; config 2027 en juillet (ligues S1, dates).
