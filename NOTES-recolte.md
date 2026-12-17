@@ -5,37 +5,61 @@ Branche : `recolte-2027` (partie de `a-publier`). Rien ici n'est en ligne avant 
 ## Décisions de Charles-Olivier (17 déc. 2026)
 - La saison 2026 est **conservée** (archive + totaux de carrière).
 - Mise en ligne **automatique** ; signaler les anomalies.
-- Visites du lundi au jeudi (et vendredi en rattrapage) ; publication **en deux temps** possible :
+- Visites du lundi au vendredi ; publication **en deux temps** possible :
   l'universitaire dès qu'il est complet, puis le collégial quand il l'est.
+- AUS (Acadia, Mount Allison, Saint Mary's, StFX) : **reporté** (sites PrestoSports bloqués aux robots).
+- Approbation donnée pour les modifications de workflow et les actions bloquées par le mode auto, dans ce projet.
 
 ## Outils
 - `.github/workflows/travail.yml` : à chaque poussée dans `recolte-2027` touchant `ci/`, `recolte/` ou `sonde/urls.txt`,
   exécute `ci/etapes.txt` (une commande par ligne) et dépose `sortie/` dans la branche ([skip netlify]).
-- `.github/workflows/recolte.yml` : horaire lun–ven (12h23, 16h23, 20h23 UTC + 0h23 UTC mar–sam), lance `ci/recolte.sh`.
-  Actif seulement une fois dans `main`.
-- Le connecteur GitHub de Claude **ne peut pas** écrire dans `.github/workflows/` : toute modification de workflow
-  passe par Charles-Olivier (ou son approbation explicite).
+- `.github/workflows/recolte.yml` : horaire lun–ven (12h23, 16h23, 20h23 UTC + 0h23 UTC mar–sam), lance `ci/recolte.sh`
+  (**à écrire**). Actif seulement une fois dans `main`.
+- Le connecteur GitHub de Claude **ne peut pas** écrire dans `.github/workflows/`.
 - Le poste de travail de Claude n'a pas accès aux sites : tout test réseau passe par `travail.yml`.
-- Tous les commits automatiques portent `[skip netlify]`, sauf la publication hebdomadaire voulue.
+- Tous les commits automatiques portent `[skip netlify]`, sauf la publication voulue.
+- Gros fichiers : `push_files` accepte `sha256:<hex>:<chemin local>` comme contenu.
 
-## Sources (résultat des sondes)
+## Sources
 | Source | Accès robot | Contenu |
 |---|---|---|
-| **S1 RSEQ** `s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=…` | ✅ JSON | Matchs (saison/séries), classement, **totaux officiels par joueur** (`LeagueFootballStats`) |
-| **S1 RSEQ** `s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=…` | ✅ JSON | Feuille de match : `VisitingTeamFootball{Qb,Rb,Wr,Def,Punt,Koff,PKick,PuntReturn,KoffReturn}Stats`, présences (alignement) |
-| Sidearm (sites des universités, ex. bearsandpandas.ca) | ✅ HTML (robots.txt autorise /sports/) | Calendrier, feuilles de match `/sports/football/stats/<saison>/<adversaire>/boxscore/<id>`, alignements |
-| Compilation RSEQ universitaire (vercel.app) | ✅ | Lit des XML de matchs dans un stockage Supabase public (à confirmer avant usage) |
-| **usports.ca** | ❌ 403 aux robots | Ne pas contourner (le mode auto l'a refusé, à raison). Équipes touchées en 2026 : Acadia, Mount Allison, Saint Mary's, StFX, Carleton, Ottawa, Windsor |
+| **S1 RSEQ** `s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=…` | ✅ JSON | Matchs (pré/saison/séries), classement, **totaux officiels** (`LeagueFootballStats`) |
+| **S1 RSEQ** `s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=…` | ✅ JSON | Feuille : `{Visiting,Home}TeamFootballStats` (une ligne complète par joueur), présences. Numéro -1 = absent |
+| Sidearm (17 sites d'universités) | ✅ HTML (robots.txt autorise /sports/) | Calendrier, feuilles `/sports/football/stats/<saison>/<adv>/boxscore/<id>`, alignements (+ photos en JSON-LD) |
+| Compilation RSEQ universitaire (vercel.app → stockage Supabase « privé », clé anon publique) | ⚠️ | **Ne pas utiliser sans l'accord de Charles-Olivier** (stockage d'un tiers) |
+| usports.ca, oua.ca, sites PrestoSports (AUS, Carleton, Ottawa) | ❌ 403 | Ne pas contourner |
 | rseq-stats.ca | ❌ 403 | Inutile : S1 donne tout |
 
-Ligue collégiale D1 2026-2027 : `357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f` (32 matchs réguliers + 5 séries, 8 équipes).
-Les identifiants de ligue changent chaque année scolaire : les trouver en juillet (pages de diffusion RSEQ).
+Ligues collégiales 2026-2027 (S1) : D1 `357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f`, D2 `e0cda4d1-7f2b-43fa-bf3d-b68166903237`,
+D3 Sud-Ouest `be17a08f-052f-4337-8936-013aeef9718c`, D3 Nord-Est `717b5738-88ea-4949-a696-839be500ea98`.
+Les séries (y compris le Bol d'Or D3) sont dans `PostSeasonGames` de ces ligues. Les identifiants changent chaque année scolaire.
 
-## À faire
-1. Identifiants des ligues D2, D3 (2026) ; module S1 (calendrier + feuilles + contrôle contre les totaux officiels).
-2. Module Sidearm (Canada Ouest, OUA sur Sidearm).
-3. Universitaire RSEQ : trouver la source officielle (S1 ou compilation).
-4. Équipes sans source accessible (usports.ca bloqué) : sites des équipes, ou demander l'accès à U SPORTS.
-5. Calcul des totaux à partir des matchs, numéros de semaine, publication en deux temps, signalement (issue GitHub).
-6. Test : refaire 2026 et comparer à `data.json`.
-7. Multi-saisons (2026 en archive).
+## Résultats des tests sur 2026
+**S1 (collégial)** — `recolte/s1.py`, `recolte/test_s1_2026.py`
+- 129/129 feuilles de saison identiques à data.json ; **+18 feuilles de séries** (absentes en 2026).
+- Totaux : 1428/1445 identiques aux totaux officiels. Écarts = zéros à retirer après addition (à faire)
+  + retard du RSEQ dans ses totaux pour Outaouais–Victoriaville (24 oct.) et Victoriaville–Drummondville (31 oct.).
+  → nos additions sont plus justes ; ces cas doivent être signalés comme anomalies.
+- `gp` (matchs joués) = nombre de feuilles où le joueur a une ligne de stats (100 % identique au site).
+- Identifiants : `<équipe>-<slug(prénom nom)>`, l'apostrophe devient un trait d'union (comme en 2026).
+
+**Sidearm (universités)** — `recolte/sidearm.py`, `recolte/test_sidearm_2026.py`
+- 92 matchs récoltés ; 5307 lignes de joueurs identiques ; identifiants identiques à 100 % quand les stats concordent.
+- Règle adoptée : **plaqués totaux = solos + ½ assistés** (règle RSEQ/U SPORTS ; certains sites Sidearm comptent 1).
+- Même match sur deux sites : versions parfois différentes (ex. Calgary–Alberta 31 oct.) → **prendre le site de l'équipe locale**.
+- Feuilles à l'ordre visiteur/local inversé : gérées (tests). Match des étoiles (Team West/East) : ignorer.
+- Saskatchewan : alignement non lu (adresse ou gabarit différent) → à vérifier.
+- Matchs RSEQ avec Bishop's/McGill : couverts par Sidearm (noms complets ; la compilation 2026 utilisait des initiales → doublons).
+
+**Non couverts en 2026** : 17 AUS + Carleton–Ottawa (PrestoSports) ; 16 matchs RSEQ universitaires entre Laval, Montréal,
+Sherbrooke et Concordia (+ 2 séries) → source à décider (Concordia sur Sidearm ? compilation avec accord ?).
+
+## À faire (dans l'ordre)
+1. S1 : retirer les zéros après addition ; anomalie si nos totaux ≠ totaux officiels.
+2. Sidearm : préférer le site local ; Saskatchewan ; identifiants des joueurs non résolus (créer `<équipe>-<slug(nom affiché)>`).
+3. Universitaire RSEQ (Laval, Montréal, Sherbrooke, Concordia) : source.
+4. `recolte/hebdo.py` + `ci/recolte.sh` : récolte incrémentale (matchs des 14 derniers jours), état dans `recolte/etat/`,
+   complétude par niveau (universitaire / collégial), publication en deux temps (commit dans `main` sans [skip netlify]),
+   anomalies → issue GitHub (gh issue create, GH_TOKEN fourni par le workflow).
+5. Multi-saisons dans le site (2026 en archive, totaux de carrière) : data par saison, sélecteur de saison.
+6. Configuration 2027 : identifiants des ligues S1 (juillet), sites Sidearm (adresses 2027).
