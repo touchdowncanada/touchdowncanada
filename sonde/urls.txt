@@ -1,11 +1,13 @@
 # nom adresse
 usp-schedule.html https://en.usports.ca/sports/fball/2026-27/schedule
 usp-box-aus.xml https://en.usports.ca/sports/fball/2026-27/boxscores/20260904_m54m.xml
+usp-box-aus.html https://en.usports.ca/sports/fball/2026-27/boxscores/20260904_m54m.xml?view=boxscore
 usp-lineup-laval.html https://en.usports.ca/sports/fball/2026-27/teams/laval?view=lineup
 usp-team-laval.html https://en.usports.ca/sports/fball/2026-27/teams/laval
 usp-players.html https://en.usports.ca/sports/fball/2026-27/players
 rseqc-game.html https://diffusion.rseq.ca/Default.aspx?Type=Game&GameId=451edf4e-1884-4e77-93d0-1a8df5a5cea7
 rseqc-home.html https://diffusion.rseq.ca/
+rseqc-s1.html https://s1.rseq.ca/
 rseqc-stats.html https://www.rseq-stats.ca/collegial/
 rsequ-vercel.html https://rseq-stats-universitaire-football-stats-2026.vercel.app/index.html
 sidearm-alberta-schedule.html https://bearsandpandas.ca/sports/football/schedule/2026
