@@ -1,0 +1,100 @@
+[
+ {
+  "name": "usp-schedule.html",
+  "url": "https://en.usports.ca/sports/fball/2026-27/schedule",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ {
+  "name": "usp-box-aus.xml",
+  "url": "https://en.usports.ca/sports/fball/2026-27/boxscores/20260904_m54m.xml",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ {
+  "name": "usp-box-aus.html",
+  "url": "https://en.usports.ca/sports/fball/2026-27/boxscores/20260904_m54m.xml?view=boxscore",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ {
+  "name": "usp-lineup-laval.html",
+  "url": "https://en.usports.ca/sports/fball/2026-27/teams/laval?view=lineup",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ {
+  "name": "usp-team-laval.html",
+  "url": "https://en.usports.ca/sports/fball/2026-27/teams/laval",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ {
+  "name": "usp-players.html",
+  "url": "https://en.usports.ca/sports/fball/2026-27/players",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ {
+  "name": "rseqc-game.html",
+  "url": "https://diffusion.rseq.ca/Default.aspx?Type=Game&GameId=451edf4e-1884-4e77-93d0-1a8df5a5cea7",
+  "final": "https://diffusion.rseq.ca/Default?Type=Game&GameId=451edf4e-1884-4e77-93d0-1a8df5a5cea7",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 150255,
+  "s": 0.9
+ },
+ {
+  "name": "rseqc-home.html",
+  "url": "https://diffusion.rseq.ca/",
+  "final": "https://diffusion.rseq.ca/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 4,
+  "s": 0.3
+ },
+ {
+  "name": "rseqc-s1.html",
+  "url": "https://s1.rseq.ca/",
+  "final": "https://s1.rseq.ca/",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 11190,
+  "s": 0.3
+ },
+ {
+  "name": "rseqc-stats.html",
+  "url": "https://www.rseq-stats.ca/collegial/",
+  "error": "<HTTPError 403: 'Forbidden'>"
+ },
+ {
+  "name": "rsequ-vercel.html",
+  "url": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/index.html",
+  "final": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/index.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 79341,
+  "s": 0.1
+ },
+ {
+  "name": "sidearm-alberta-schedule.html",
+  "url": "https://bearsandpandas.ca/sports/football/schedule/2026",
+  "final": "https://bearsandpandas.ca/sports/football/schedule/2026",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 821108,
+  "s": 0.5
+ },
+ {
+  "name": "sidearm-alberta-stats.html",
+  "url": "https://bearsandpandas.ca/sports/football/stats/2026",
+  "final": "https://bearsandpandas.ca/sports/football/stats/2026",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 1123956,
+  "s": 1.3
+ },
+ {
+  "name": "sidearm-alberta-roster.html",
+  "url": "https://bearsandpandas.ca/sports/football/roster/2026",
+  "final": "https://bearsandpandas.ca/sports/football/roster/2026",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 2337093,
+  "s": 0.8
+ }
+]

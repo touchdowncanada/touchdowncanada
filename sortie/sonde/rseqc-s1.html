@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <link href="/Content/libs/css?v=NyH5Cll7ppobMaXn5txI2Li0rFVdAZVKYwm0lcT-wys1" rel="stylesheet"/>
+<link href="/Content/css?v=-MEM7P8eIN_GOuQAtbyEuZ8X-iu0K57p2XzHA3m59zs1" rel="stylesheet"/>
+
+    <script src="/bundles/modernizr?v=inCVuEFe6J4Q07A0AcRsbJic_UE5MwpRMNGcOtk94TE1"></script>
+
+    <script src="/bundles/jquery?v=235DeCRyc2KKtm5-u-WowaGmWHU3ft44y448NxHpMf41"></script>
+
+    <script src="/bundles/jqueryui?v=yqCVigxSu97_s_vulMWzX97PVmpAp1RUApV3df4vSeo1"></script>
+
+    <script src="/bundles/lib/jqueryplugins?v=RBSUFB9c_XDlY2UTRNQFi0VYKGlY3rXT7WagTYQ3PR41"></script>
+
+    <script src="/bundles/knockout?v=7-bd92rWRb9NnTLJbqj2HCm-6NflRnRg0Cryc7Ck6Ek1"></script>
+
+    <script src="/bundles/app?v=K-b_mMk79NTGM8ehWGcu5GBbcse_gYcsVCFjo8aBHQc1"></script>
+
+</head>
+<body style="padding-top: 0px;">
+    
+    <input id="isRseqAuthenticated" type="hidden" value="False" />
+    <div class="clearfix container">
+        <div class="container" id="modalcontainer">
+        </div>
+    </div>
+    <div id="s1RegularUsage" class="displayNone" style="padding-top: 70px;" display: none>
+        <div class="clearfix container">
+            <nav class="navbar navbar-default navbar-fixed-top">
+                <div class="container">
+                    <div class="row" style="margin-top:9px">
+                        <div class="col-md-12">
+                            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                                <span class="glyphicon glyphicon-bar"></span>
+                                <span class="glyphicon glyphicon-bar"></span>
+                                <span class="glyphicon glyphicon-bar"></span>
+                            </button>
+                            <div class="navbar-header">
+                                <a class="navbar-brand"><img src="Images/s1_logo_21px.png" /></a>
+                            </div>
+                            <div class="navbar-collapse collapse" style="height: 0px;">
+                                <ul class="nav nav-pills">
+                                    <li class="current active"><a href="/"><span class="glyphicon glyphicon-home" style="padding-right:10px"></span>Accueil</a></li>
+                                    <li><a id="linkAbout"><i class="glyphicon glyphicon-file" style="padding-right:0px"></i> &#192; propos</a></li>
+                                    <li><a id="linkContact"><i class="glyphicon glyphicon-comment" style="padding-right:0px"></i> Contactez-nous</a></li>
+                                    <li><a id="linkLanguage"> English</a></li>
+                                    <li class="divider-vertical"></li>
+                                        <li><a id="linkLogin"><i class="glyphicon glyphicon-user"></i> <b>Connexion</b></a></li>
+                                    <li class="divider-vertical"></li>
+                                    <li><div class="navbar-header"><a class="navbar-brand" href="http://www.rseq.ca" target="_blank"><img src="Images/logo2.png" /></a></div></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="clearfix container">
+            <div class="container" id="maincontainer">
+                  <div class="row">
+    <div class="col-md-2">            
+        <ul class="nav nav-pills nav-stacked" id="leftSideMenu">
+        </ul>
+    </div>
+    <div class="col-md-10">
+        <div class="tab-content" id="rightSideContent">
+        </div>
+    </div>
+</div>
+            </div>
+        </div>
+        <footer class="container footer">
+            <span>© 2013-2026 - Réseau du sport étudiant du Québec - RSEQ - <a href="http://rseq.ca/" target="_blank">rseq.ca</a> - Tous droits r&#233;serv&#233;s | <a href="http://rseq.ca/legal/" target="_blank">L&#233;gal</a></span>
+            <span class="pull-right">S1 est une r&#233;alisation de Sampi technologies inc. - <a href="http://www.sampi.ca/" target="_blank">www.sampi.ca</a></span>
+        </footer>
+    </div>
+    <div id="s1LiveScoresUsage" class="displayNone" display: none>
+        <div id="headerLiveScoresUsage" class="clearfix container">
+            <div class="container">
+                <div class="row" style="margin-top:2px">
+                    <div class="col-md-4">
+                        <h3>RSEQ - Pointage en direct</h3>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="navbar-collapse collapse" style="height: 0px;">
+                            <ul class="nav nav-pills" style="padding-top: 15px;">
+                                <li><a id="linkLanguage2">English</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="contentLiveScoresUsage" class="clearfix container">
+            <div class="row" style="margin-top:2px;">
+                <div class="col-md-12">
+                    <div class="container" id="gamecontainer" style="margin-top:0px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="s2StepsTrackerUsage" class="displayNone" display: none>
+        <div id="headerStepsTrackerUsage" class="clearfix container">
+            <div class="container">
+                <div class="row" style="margin-top:2px">
+                    <div class="col-md-4">
+                        <h3>Suivi des pas</h3>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="navbar-collapse collapse" style="height: 0px;">
+                            <ul class="nav nav-pills" style="padding-top: 15px;">
+                                <li><a id="linkLanguage3">English</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="contentStepsTrackerUsage" class="clearfix container">
+            <div class="row" style="margin-top:2px;">
+                <div class="col-md-12">
+                    <div class="container" id="stepsTrackerContainer" style="margin-top:0px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="s2RaceEventsMngtUsage" class="displayNone" display: none>
+        <div id="headerRaceEventsMngtUsage" class="clearfix container">
+            <div class="container">
+                <div class="row hidden-xs hidden-sm" style="margin-top:2px">
+                    <div class="col-md-8">
+                        <h3>Gestion des &#233;v&#233;nements de course</h3>
+                    </div>
+                    <div class="col-md-2">
+                        <div class="navbar-collapse collapse" style="height: 0px;">
+                            <ul class="nav nav-pills" style="padding-top: 15px;">
+                                <li><a id="linkLanguage4">English</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-2" style="padding-top: 20px;">
+                        <button id="dropActionsButton2" type="button" class="btn btn-default dropdown-toggle" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span>Actions&nbsp;&nbsp;</span><span class="glyphicon glyphicon-cog" aria-hidden="true"></span></button>
+                        <ul id="actionsDropDown2" class="dropdown-menu" role="menu" aria-labelledby="dropCommands"></ul>
+                    </div>
+                </div>
+                <div class="row hidden-md hidden-lg">
+                    <div class="col-md-6">
+                        <span style="font-size:large; font-weight: bold; width: 300px;">Gestion des &#233;v&#233;nements</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a id="linkLanguage5">English</a>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <div id="contentRaceEventsMngtUsage" class="clearfix container">
+            <div class="row" style="margin-top:2px;">
+                <div class="col-md-12">
+                    <div id="raceEventsMngtContainer" style="margin-top:0px;">
+                        <div class="row">
+                            <div class="col-md-2" style="padding-top: 20px;">
+                                <ul class="nav nav-pills nav-stacked" id="leftSideMenu2"></ul>
+                            </div>
+                            <div class="col-md-10">
+                                <div class="tab-content" id="rightSideContent2">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="s2RaceParticipantResultsUsage" class="displayNone" display: none>
+        <div id="headerRaceParticipantResultsUsage" class="clearfix container">
+            <div class="container">
+                <div class="row" style="padding-top: 15px;">
+                    <div class="col-sm-6">
+                        <a style="padding-left: 15px;"><img src="Images/Chrono900.AvecURL_200px.png" /></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a id="linkLanguage6">English</a>
+                    </div>
+                    <div class="col-sm-6">
+
+                    </div>
+                </div>
+                <div class="row" style="margin-top:2px">
+                    <div class="col-md-12">
+                        <h3>Chrono900 - R&#233;sultats</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="contentRaceParticipantResultsUsage" class="clearfix container">
+            <div class="row" style="margin-top:2px;">
+                <div class="col-md-12">
+                    <div class="container" id="participantresultscontainer" style="margin-top:0px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="s2RaceEventResultsUsage" class="displayNone" display: none>
+        <div id="contentRaceEventResultsUsage" class="clearfix container">
+            <div class="row" style="margin-top:0px;">
+                <div class="col-md-12">
+                    <div class="container" id="eventresultscontainer" style="margin-top:0px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
