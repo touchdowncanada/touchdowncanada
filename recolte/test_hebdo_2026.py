@@ -49,14 +49,14 @@ P1 = {p['id']: p for p in S['players']}
 r(f'\n## Joueurs\n- site : {len(P0)} ; reconstruits : {len(P1)} ; nouveaux identifiants : {len(set(P1) - set(P0))}')
 cat = collections.Counter()
 ex = []
-sans = lambda s: {k: v for k, v in (s or {}).items() if k not in ('d_tot',)}
+sans = lambda s: {k: v for k, v in (s or {}).items() if k not in ('d_tot', 'gp')}
 for pid in set(P0) & set(P1):
     a, b = P0[pid].get('s') or {}, P1[pid].get('s') or {}
     niv = 'C' if pid.startswith('c-') else 'U'
     if a == b:
         cat[(niv, 'identiques')] += 1
     elif sans(a) == sans(b):
-        cat[(niv, 'plaqués totaux seulement (règle ½)')] += 1
+        cat[(niv, 'plaqués totaux (règle ½) ou matchs joués seulement')] += 1
     elif 'po' in (P1[pid].get('ph') or {}) and 'po' not in (P0[pid].get('ph') or {}):
         cat[(niv, 'séries ajoutées')] += 1
     else:

@@ -147,9 +147,10 @@ def phase_univ(conf, lg, d, v, h, teams):
 def recolter_sidearm(conf, etat, teams, depuis, alignements_aussi):
     """Universités Sidearm : calendrier de chaque équipe, feuilles nouvelles ou récentes, alignements."""
     vus = etat.setdefault('liens', {})          # url -> {'gid', 'd', 'site'}
+    etat.setdefault('alignements', {})
     for tid, src in sorted((conf.get('sidearm') or {}).items()):
         o = src['origin']
-        if alignements_aussi or tid not in etat.setdefault('alignements', {}):
+        if alignements_aussi or tid not in etat['alignements']:
             try:
                 etat['alignements'][tid] = sidearm.lire_alignement(
                     telecharger(src.get('roster') or f'{o}/sports/football/roster/{conf["saison"]}'), o)
@@ -259,6 +260,7 @@ def construire(conf, etat, base):
                 additionner(total, ph[p])
         if total:
             total = {k: (int(v) if isinstance(v, float) and v == int(v) else v) for k, v in total.items() if v}
+            total = {'gp': total.pop('gp', 0), **total} if total.get('gp') else total
             if points(total):
                 total['pts'] = points(total)
         if not total and f.get('t') in conf.get('sans_source', []) and f.get('s'):
