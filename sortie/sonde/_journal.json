@@ -1,98 +1,29 @@
 [
  {
-  "name": "s1-game-d2.json",
-  "url": "https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=5fe9e726-1c41-4cc2-9f6c-110a2475e812",
-  "final": "https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=5fe9e726-1c41-4cc2-9f6c-110a2475e812",
-  "status": 200,
-  "type": "application/json; charset=utf-8",
-  "bytes": 893077,
-  "s": 1.0
- },
- {
-  "name": "s1-game-d3so.json",
-  "url": "https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=d9cdbaf8-e148-4b35-9757-02e0a12ff034",
-  "final": "https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=d9cdbaf8-e148-4b35-9757-02e0a12ff034",
-  "status": 200,
-  "type": "application/json; charset=utf-8",
-  "bytes": 818657,
-  "s": 1.2
- },
- {
-  "name": "s1-game-d3ne.json",
-  "url": "https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=b72fcf49-bed2-440e-afb4-3e3c5620d3ef",
-  "final": "https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=b72fcf49-bed2-440e-afb4-3e3c5620d3ef",
-  "status": 200,
-  "type": "application/json; charset=utf-8",
-  "bytes": 693058,
-  "s": 1.0
- },
- {
-  "name": "acadia-sidearm.html",
-  "url": "https://acadiaathletics.ca/sports/football/schedule/2026",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- {
-  "name": "acadia-presto.html",
-  "url": "https://acadiaathletics.ca/sports/fball/2026-27/schedule",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- {
-  "name": "mta-sidearm.html",
-  "url": "https://mtamounties.ca/sports/football/schedule/2026",
-  "error": "URLError(gaierror(-2, 'Name or service not known'))"
- },
- {
-  "name": "mta-presto.html",
-  "url": "https://mtamounties.ca/sports/fball/2026-27/schedule",
-  "error": "URLError(gaierror(-2, 'Name or service not known'))"
- },
- {
-  "name": "smu-sidearm.html",
-  "url": "https://smuhuskies.ca/sports/football/schedule/2026",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- {
-  "name": "smu-presto.html",
-  "url": "https://smuhuskies.ca/sports/fball/2026-27/schedule",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- {
-  "name": "stfx-sidearm.html",
-  "url": "https://goxgo.ca/sports/football/schedule/2026",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- {
-  "name": "stfx-presto.html",
-  "url": "https://goxgo.ca/sports/fball/2026-27/schedule",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- {
-  "name": "carleton-sidearm.html",
-  "url": "https://goravens.ca/sports/football/schedule/2026",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- {
-  "name": "carleton-presto.html",
-  "url": "https://goravens.ca/sports/fball/2026-27/schedule",
-  "error": "<HTTPError 403: 'Forbidden'>"
- },
- {
-  "name": "ottawa-sidearm.html",
-  "url": "https://geegees.ca/sports/football/schedule/2026",
-  "error": "<HTTPError 404: 'Not Found'>"
- },
- {
-  "name": "ottawa-presto.html",
-  "url": "https://geegees.ca/sports/fball/2026-27/schedule",
-  "error": "<HTTPError 404: 'Not Found'>"
- },
- {
-  "name": "windsor-sidearm.html",
-  "url": "https://golancers.ca/sports/football/schedule/2026",
-  "final": "https://golancers.ca/sports/football/schedule/2026",
+  "name": "sask-roster.html",
+  "url": "https://huskies.usask.ca/sports/football/roster",
+  "final": "https://huskies.usask.ca/sports/football/roster",
   "status": 200,
   "type": "text/html; charset=utf-8",
-  "bytes": 574419,
-  "s": 0.5
+  "bytes": 535225,
+  "s": 0.4
+ },
+ {
+  "name": "sask-roster-2026.html",
+  "url": "https://huskies.usask.ca/sports/football/roster/2026",
+  "final": "https://huskies.usask.ca/sports/football/roster",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 535225,
+  "s": 0.4
+ },
+ {
+  "name": "sask-robots.txt",
+  "url": "https://huskies.usask.ca/robots.txt",
+  "final": "https://huskies.usask.ca/robots.txt",
+  "status": 200,
+  "type": "text/plain; charset=utf-8",
+  "bytes": 6001,
+  "s": 0.2
  }
 ]
