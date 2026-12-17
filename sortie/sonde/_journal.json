@@ -1,29 +1,20 @@
 [
  {
-  "name": "sask-roster.html",
-  "url": "https://huskies.usask.ca/sports/football/roster",
+  "name": "sask-print.html",
+  "url": "https://huskies.usask.ca/sports/football/roster/2026?print=true",
   "final": "https://huskies.usask.ca/sports/football/roster",
   "status": 200,
   "type": "text/html; charset=utf-8",
   "bytes": 535225,
-  "s": 0.4
+  "s": 0.3
  },
  {
-  "name": "sask-roster-2026.html",
-  "url": "https://huskies.usask.ca/sports/football/roster/2026",
+  "name": "sask-print2.html",
+  "url": "https://huskies.usask.ca/roster.aspx?path=football&print=true",
   "final": "https://huskies.usask.ca/sports/football/roster",
   "status": 200,
   "type": "text/html; charset=utf-8",
   "bytes": 535225,
-  "s": 0.4
- },
- {
-  "name": "sask-robots.txt",
-  "url": "https://huskies.usask.ca/robots.txt",
-  "final": "https://huskies.usask.ca/robots.txt",
-  "status": 200,
-  "type": "text/plain; charset=utf-8",
-  "bytes": 6001,
-  "s": 0.2
+  "s": 0.3
  }
 ]
