@@ -314,3 +314,66 @@
   "s": 0.5
  }
 ]
+# Test S1 — saison collégiale 2026 refaite depuis l’API du RSEQ
+
+- C-D1 : Football C M D1 Provincial (2026-2027) — 37 matchs (Counter({'reg': 32, 'po': 5})), 8 équipes, 555 joueurs aux totaux officiels
+- C-D2 : Football C M D2 Provincial (2026-2027) — 51 matchs (Counter({'reg': 45, 'po': 6})), 10 équipes, 699 joueurs aux totaux officiels
+- C-D3-SO : Football C M D3 Provincial Sud-Ouest (2026-2027) — 35 matchs (Counter({'reg': 28, 'po': 7})), 7 équipes, 487 joueurs aux totaux officiels
+- C-D3-NE : Football C M D3 Provincial Nord-Est (2026-2027) — 31 matchs (Counter({'reg': 24, 'po': 7})), 6 équipes, 392 joueurs aux totaux officiels
+
+Équipes associées : 31 / 31
+
+{"Garneau": "c-garneau", "Ch.-Lennoxville": "c-lennoxville", "Limoilou": "c-limoilou", "Notre-Dame": "c-notre-dame", "André-Grasset": "c-andre-grasset", "Saint-Jean": "c-saint-jean", "Vieux Montréal": "c-vieux-montreal", "Vanier": "c-vanier", "Montmorency": "c-montmorency", "John Abbott": "c-john-abbott", "Sherbrooke": "c-sherbrooke", "Lionel-Groulx": "c-lionel-groulx", "Trois-Rivières": "c-trois-rivieres", "Édouard-Montpetit": "c-edouard-montpetit", "Valleyfield": "c-valleyfield", "Beauce-Appalaches": "c-beauce", "Saint-Hyacinthe": "c-saint-hyacinthe", "Lévis": "c-levis", "Drummondville": "c-drummondville", "Ahuntsic": "c-ahuntsic", "Victoriaville": "c-victoriaville", "Ch.-St-Lambert": "c-saint-lambert", "Outaouais": "c-outaouais", "Lanaudière": "c-lanaudiere", "Shawinigan": "c-shawinigan", "Jonquière": "c-jonquiere", "Thetford": "c-thetford", "Rimouski": "c-rimouski", "Chicoutimi": "c-chicoutimi", "La Pocatière": "c-la-pocatiere", "Mérici": "c-merici"}
+
+Feuilles récoltées : 147 (Counter({'reg': 129, 'po': 18})) en 151 s
+
+## Feuilles de match
+- identiques au site : **129**
+- différentes : **0**
+- absentes du site (nouvelles) : **18** ['rseqc-1407afad po Quart de finale', 'rseqc-2ff265a0 po Quart de finale', 'rseqc-3620ed4b po Quart de finale', 'rseqc-4885a3b0 po Quart de finale', 'rseqc-4ba14802 po Demi-finale', 'rseqc-54c305b2 po Demi-finale', 'rseqc-5ab7acc7 po Quart de finale', 'rseqc-69e12298 po Finale', 'rseqc-840bed36 po Demi-finale', 'rseqc-9dadacbe po Quart de finale', 'rseqc-a5739d28 po Demi-finale', 'rseqc-b42eee83 po Finale', 'rseqc-ca8679bd po Finale', 'rseqc-cc587343 po Quart de finale', 'rseqc-d296bd64 po Demi-finale', 'rseqc-e4d798c6 po Quart de finale', 'rseqc-ed877370 po Quart de finale', 'rseqc-f6c2aeb7 po Demi-finale']
+- au site mais pas récoltées : **0** []
+
+## Nos totaux (saison régulière) vs totaux officiels du RSEQ
+- joueurs vérifiés : 1445
+- identiques : **1428**
+- écarts : **17**
+  - C-D1 c-andre-grasset-hugo-de-benedictis (Hugo De Benedictis) : {'ru_y': (0, None)}
+  - C-D1 c-lennoxville-jules-vaugeois-perron (Jules Vaugeois Perron) : {'re_y': (0, None)}
+  - C-D3-SO c-victoriaville-liam-collard (Liam Collard) : {'re_y': (-9, None), 're_n': (3, None)}
+  - C-D3-SO c-victoriaville-lloic-forand-renelique (Lloïc Forand-Renélique) : {'re_y': (89, None), 're_td': (2, None), 're_n': (6, 1)}
+  - C-D3-SO c-victoriaville-felix-trudeau (Félix Trudeau) : {'re_y': (30, 14), 're_n': (3, 1)}
+  - C-D3-SO c-drummondville-karim-bouaicha-fugere (Karim Bouaïcha-Fugère) : {'d_ast': (4, 3), 'd_tot': (3.0, 2.5)}
+  - C-D3-SO c-drummondville-yanik-slight (Yanik Slight) : {'d_tot': (14.5, 12.5), 'd_solo': (12, 10)}
+  - C-D3-SO c-drummondville-maxime-houle (Maxime Houle) : {'d_tot': (9.0, 7), 'd_tfl': (2, 1), 'd_ast': (8, 6), 'd_solo': (5, 4)}
+  - C-D3-SO c-drummondville-nathan-lacroix (Nathan Lacroix) : {'re_y': (41, 23), 're_n': (8, 5)}
+  - C-D3-SO c-drummondville-ritchi-pharel-njeumeni-tchegue (Ritchi Pharel Njeumeni Tchegue) : {'d_tot': (9.5, 7.5), 'd_solo': (9, 7)}
+  - C-D3-SO c-drummondville-william-guerin-lopez (William Guérin-Lopez) : {'re_y': (110, 79), 're_td': (2, 1), 're_n': (5, 4)}
+  - C-D3-SO c-drummondville-mahamat-abdoulaye (Mahamat Abdoulaye) : {'ru_a': (3, 2), 'ru_y': (10, 7), 're_y': (88, 65), 're_n': (10, 7)}
+  - C-D3-SO c-drummondville-victor-labbe (Victor Labbé) : {'re_y': (65, 39), 're_n': (6, 4)}
+  - C-D3-SO c-drummondville-vincent-lacasse (Vincent Lacasse) : {'p_n': (22, 20), 'p_y': (736, 661)}
+  - C-D3-SO c-victoriaville-elijah-ryan (Elijah Ryan) : {'re_y': (34, None), 're_n': (3, None)}
+  - C-D3-NE c-thetford-noah-calvet (Noah Calvet) : {'ru_y': (0, None)}
+  - C-D3-NE c-merici-antoine-cloutier (Antoine Cloutier) : {'re_y': (3, None), 're_n': (2, None)}
+
+## Nos totaux vs ce qu’affiche le site (data.json)
+- identiques : **2116**
+- différents : **17**
+  - c-lennoxville-jules-vaugeois-perron : nous={'ru_a': 59, 'ru_y': 356, 'ru_td': 6, 're_n': 3, 're_y': 0, 'd_solo': 1, 'd_tot': 1.5, 'd_ast': 1, 're_td': 1, 'pts': 42} site={'ru_a': 59, 'ru_y': 356, 'ru_td': 6, 're_n': 3, 're_td': 1, 'd_solo': 1, 'd_ast': 1, 'd_tot': 1.5, 'pts': 42}
+  - c-andre-grasset-hugo-de-benedictis : nous={'ru_a': 3, 'ru_y': 0, 're_n': 4, 're_y': 20, 'd_solo': 4, 'd_tot': 5.0, 'kr_n': 3, 'kr_y': 21, 're_td': 1, 'd_ast': 2, 'pts': 6} site={'ru_a': 3, 're_n': 4, 're_y': 20, 're_td': 1, 'd_solo': 4, 'd_ast': 2, 'd_tot': 5, 'kr_n': 3, 'kr_y': 21, 'pts': 6}
+  - c-victoriaville-lloic-forand-renelique : nous={'ru_a': 45, 'ru_y': 394, 'ru_td': 4, 're_n': 6, 're_y': 89, 're_td': 2, 'pts': 36} site={'ru_a': 45, 'ru_y': 394, 'ru_td': 4, 're_n': 1, 'pts': 24}
+  - c-victoriaville-liam-collard : nous={'pa_c': 68, 'pa_a': 129, 'pa_y': 886, 'pa_td': 9, 'pa_int': 7, 'ru_a': 33, 'ru_y': 151, 'ru_td': 2, 're_n': 3, 're_y': -9, 'pts': 12} site={'pa_c': 68, 'pa_a': 129, 'pa_y': 886, 'pa_td': 9, 'pa_int': 7, 'ru_a': 33, 'ru_y': 151, 'ru_td': 2, 'pts': 12}
+  - c-drummondville-karim-bouaicha-fugere : nous={'d_ast': 4, 'd_tot': 3.0, 'd_solo': 1} site={'d_solo': 1, 'd_ast': 3, 'd_tot': 2.5}
+  - c-victoriaville-felix-trudeau : nous={'re_n': 3, 're_y': 30, 'pr_n': 19, 'pr_y': 89, 'kr_n': 1} site={'re_n': 1, 're_y': 14, 'kr_n': 1, 'pr_n': 19, 'pr_y': 89}
+  - c-drummondville-yanik-slight : nous={'d_solo': 12, 'd_tot': 14.5, 'd_ast': 5} site={'d_solo': 10, 'd_ast': 5, 'd_tot': 12.5}
+  - c-drummondville-nathan-lacroix : nous={'re_n': 8, 're_y': 41, 're_td': 1, 'pr_n': 1, 'pr_y': 1, 'ru_a': 1, 'ru_y': 4, 'pts': 6} site={'ru_a': 1, 'ru_y': 4, 're_n': 5, 're_y': 23, 're_td': 1, 'pr_n': 1, 'pr_y': 1, 'pts': 6}
+  - c-drummondville-ritchi-pharel-njeumeni-tchegue : nous={'d_solo': 9, 'd_tot': 9.5, 'd_tfl': 1, 'd_ast': 1} site={'d_solo': 7, 'd_ast': 1, 'd_tot': 7.5, 'd_tfl': 1}
+  - c-drummondville-william-guerin-lopez : nous={'re_n': 5, 're_y': 110, 're_td': 2, 'ru_a': 2, 'ru_y': 3, 'ru_td': 1, 'pts': 18} site={'ru_a': 2, 'ru_y': 3, 'ru_td': 1, 're_n': 4, 're_y': 79, 're_td': 1, 'pts': 12}
+  - c-drummondville-vincent-lacasse : nous={'p_n': 22, 'p_y': 736, 'ko_n': 31, 'ko_y': 1424, 'k_fgm': 5, 'k_fga': 9, 'k_patm': 21, 'k_s': 2, 'pts': 38} site={'k_fgm': 5, 'k_fga': 9, 'k_patm': 21, 'k_s': 2, 'p_n': 20, 'p_y': 661, 'ko_n': 31, 'ko_y': 1424, 'pts': 38}
+  - c-drummondville-victor-labbe : nous={'re_n': 6, 're_y': 65, 're_td': 1, 'pts': 6} site={'re_n': 4, 're_y': 39, 're_td': 1, 'pts': 6}
+  - c-drummondville-maxime-houle : nous={'d_ast': 8, 'd_tot': 9.0, 'd_solo': 5, 'd_tfl': 2} site={'d_solo': 4, 'd_ast': 6, 'd_tot': 7, 'd_tfl': 1}
+  - c-victoriaville-elijah-ryan : nous={'pa_c': 9, 'pa_a': 19, 'pa_y': 210, 'ru_a': 15, 'ru_y': 109, 'ru_td': 1, 'pa_td': 3, 're_n': 3, 're_y': 34, 'pts': 6} site={'pa_c': 9, 'pa_a': 19, 'pa_y': 210, 'pa_td': 3, 'ru_a': 15, 'ru_y': 109, 'ru_td': 1, 'pts': 6}
+  - c-drummondville-mahamat-abdoulaye : nous={'kr_n': 19, 'kr_y': 406, 'kr_td': 1, 're_n': 10, 're_y': 88, 'ru_a': 3, 'ru_y': 10, 'pts': 6} site={'ru_a': 2, 'ru_y': 7, 're_n': 7, 're_y': 65, 'kr_n': 19, 'kr_y': 406, 'kr_td': 1, 'pts': 6}
+- matchs joués (gp, présences) identiques : 402, différents : 1043
+- joueurs récoltés absents du site : 0 []
+
+Durée totale : 151 s
