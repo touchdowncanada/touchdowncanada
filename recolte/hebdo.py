@@ -242,6 +242,9 @@ def construire(conf, etat, base):
                 numeros[pid] = str(no)
     joueurs = []
     for pid in sorted(set(tot) | {p for p, f in fiches.items() if f.get('t') in teams}):
+        if pid in fiches and fiches[pid].get('t') in conf.get('sans_source', []):
+            joueurs.append(fiches[pid])       # équipe sans source accessible : fiche conservée telle quelle
+            continue
         f = dict(fiches.get(pid) or {'id': pid, 'n': noms.get(pid, pid), 't': equipe_de.get(pid, pid.split('-')[0])})
         al = next((a for a in etat.get('alignements', {}).get(f['t'], {}).values() if f'{f["t"]}-{slug(a["n"])}' == pid), None)
         if al:
@@ -263,9 +266,6 @@ def construire(conf, etat, base):
             total = {'gp': total.pop('gp', 0), **total} if total.get('gp') else total
             if points(total):
                 total['pts'] = points(total)
-        if not total and f.get('t') in conf.get('sans_source', []) and f.get('s'):
-            joueurs.append(f)                 # équipe sans source accessible : on garde ce qu'on avait
-            continue
         f['s'] = total
         if ph:
             f['ph'] = ph
@@ -293,7 +293,8 @@ def construire(conf, etat, base):
             r['pos'] = i + 1
         if rows:
             stand[lg] = {'rows': rows, 'src': 'calculé (résultats)'}
-    games = sorted(({k: v for k, v in g.items() if k != 'niveau'} for g in matchs.values()), key=lambda g: (g['d'], g['id']))
+    games = sorted(({k: v for k, v in g.items() if k not in ('niveau', 'manuel')} for g in matchs.values()),
+                   key=lambda g: (g['d'], g['id']))
     box = {gid: {k: v for k, v in b.items() if k not in ('pres', 'local')} for gid, b in etat['feuilles'].items()}
     return {**base, 'meta': {**base.get('meta', {}), 'season': conf['saison'],
                              'built': dt.datetime.now().strftime('%Y-%m-%d %H:%M')},
@@ -327,6 +328,10 @@ def complet(etat, conf, niveau, debut, fin):
     for g in etat['matchs'].values():
         if g.get('niveau') != niveau or not (debut <= g['d'] <= fin):
             continue
+        if g.get('manuel'):
+            continue                          # résultat inscrit à la main (aucune feuille accessible)
+        if niveau == 'C' and g.get('ph') == 'po' and conf.get('series_collegiales_sans_stats', True):
+            continue                          # S1 ne publie pas de stats individuelles en séries
         if g['v'] in conf.get('sans_source', []) and g['h'] in conf.get('sans_source', []):
             continue
         if g['id'] not in etat['feuilles']:
@@ -361,6 +366,8 @@ def main():
     print(f'Saison {saison} — passage du {auj} ({["lun", "mar", "mer", "jeu", "ven", "sam", "dim"][auj.weekday()]}), '
           f'feuilles re-vérifiées depuis {depuis}', flush=True)
 
+    for gid, g in (conf.get('resultats_manuels') or {}).items():
+        etat['matchs'][gid] = {**g, 'id': gid, 'manuel': True, 'niveau': g.get('niveau', 'U')}
     offi = recolter_s1(conf, etat, None, depuis)
     recolter_rsequ(conf, etat, depuis)
     recolter_sidearm(conf, etat, base['teams'], depuis, alignements_aussi=auj.weekday() == 0)

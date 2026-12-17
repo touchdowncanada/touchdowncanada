@@ -13,6 +13,8 @@ etat = {'matchs': {}, 'feuilles': {}, 'athletes': {}, 'publie': {}}
 etat['noms_connus'] = {}
 for p in D['players']:
     etat['noms_connus'].setdefault(p['t'], []).append(p['n'])
+for gid, g in (conf.get('resultats_manuels') or {}).items():
+    etat['matchs'][gid] = {**g, 'id': gid, 'manuel': True, 'niveau': g.get('niveau', 'U')}
 offi = hebdo.recolter_s1(conf, etat, None, '0000')
 hebdo.recolter_rsequ(conf, etat, '0000')
 hebdo.recolter_sidearm(conf, etat, D['teams'], '0000', True)

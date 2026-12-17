@@ -15,7 +15,7 @@ COLONNES = {
     'Rushing': {'Att.': 'ru_a', 'Net': 'ru_y', 'TD': 'ru_td', 'Lg.': 'ru_lg', 'Long': 'ru_lg'},
     'Receiving': {'Rec.': 're_n', 'No.': 're_n', 'Yds.': 're_y', 'TD': 're_td', 'Long': 're_lg', 'Lg.': 're_lg'},
     'Individual Defensive Statistics': {'Solo': 'd_solo', 'Ast': 'd_ast', 'Tot': 'd_tot', 'TFL': 'd_tfl', 'Sacks': 'd_sk',
-                                        'INT': 'd_int', 'BrUp': 'd_pd'},
+                                        'INT': 'd_int', 'BrUp': 'd_pd', 'FF': 'd_ff', 'FR-Yds': 'd_fr'},
     'Punting': {'Punts': 'p_n', 'Yds.': 'p_y', 'Long': 'p_lg'},
     'All Returns': {'Punt: #': 'pr_n', 'Punt: Yds.': 'pr_y', 'KO: #': 'kr_n', 'KO: Yds.': 'kr_y'},
     'Kickoffs': {'No.': 'ko_n', 'Yds.': 'ko_y'},
@@ -115,7 +115,60 @@ def lire_feuille(page):
                     a, f = _nombre(cellules[0][1]) or 0, _nombre(cellules[1][1]) or 0
                     if a or f:
                         _ajouter(res['joueurs'][cote], nom, rp, {'k_pata': a, 'k_patm': f})
+    # visiteur / local : en-têtes « away-team » / « home-team » du tableau des stats d'équipe
+    vis = re.search(r'<th[^>]*id="away-team"[^>]*>(.*?)</th>', page)
+    if vis and len(res['abr']) == 2 and _txt(vis.group(1)) == res['abr'][1] and res['abr'][0] != res['abr'][1]:
+        for k in ('q', 'abr', 'noms', 'joueurs'):
+            res[k].reverse()
+        res['sc'] = [[a, b, c, h, v] for a, b, c, v, h in res['sc']]
+        res['ts'] = [[l, h, v] for l, v, h in res['ts']]
+    _jeux_du_sommaire(res)
     return res
+
+
+RETOUR = re.compile(r'^(?P<qui>.+?) (?P<y>-?\d+) yd (?P<t>punt return|kickoff return|kick return|interception return|fumble return|blocked punt return|blocked field goal return|missed field goal return)', re.I)
+DEUX = re.compile(r'\((?P<qui>[^()]+?) (?:rush|pass from [^()]+?)\)')
+
+
+def _trouver(cote, nom):
+    """Joueur d'un côté de la feuille d'après un nom du sommaire (complet ou abrégé)."""
+    cible = slug(nom)
+    for j in cote.values():
+        if slug(j['nom']) == cible:
+            return j
+    noms = [j['nom'] for j in cote.values()]
+    n = resoudre(nom, noms)
+    if n:
+        return next(j for j in cote.values() if j['nom'] == n)
+    for j in cote.values():                 # la feuille abrège, le sommaire donne le nom complet
+        if resoudre(j['nom'], [nom]):
+            return j
+    return None
+
+
+def _jeux_du_sommaire(res):
+    """TD sur retour (pr_td, kr_td, d_td) et transformations de 2 points (pt2), absents des tableaux Sidearm."""
+    for qtr, clock, jeu, *_ in res['sc']:
+        m = re.match(r'^\s*([^-]+?)\s+-\s+(.*)$', jeu or '')
+        if not m:
+            continue
+        cote = _cote(m.group(1).strip(), res)
+        if cote is None:
+            continue
+        texte = m.group(2)
+        r = RETOUR.match(texte)
+        if r:
+            t = r.group('t').lower()
+            cle = 'pr_td' if t.startswith('punt') else 'kr_td' if t.startswith('kick') else 'd_td'
+            j = _trouver(res['joueurs'][cote], r.group('qui'))
+            if j:
+                j['s'][cle] = j['s'].get(cle, 0) + 1
+        for d in DEUX.finditer(texte):
+            if 'failed' in d.group(0).lower():
+                continue
+            j = _trouver(res['joueurs'][cote], d.group('qui'))
+            if j:
+                j['s']['pt2'] = j['s'].get('pt2', 0) + 1
 
 
 def _cote(qui, res):
@@ -133,6 +186,8 @@ def _ligne(quoi, cellules):
         cle = carte.get(etiq) or carte.get(etiq.rstrip('.') + '.') or carte.get(etiq.rstrip('.'))
         if not cle:
             continue
+        if etiq == 'FR-Yds' and '/' in val:
+            val = val.split('/')[0]               # « 1/12 » : recouvrements / verges
         v = _nombre(val)
         if v is None:                     # « 1-30 », « 0.5/1 » : colonnes combinées, ignorées
             continue

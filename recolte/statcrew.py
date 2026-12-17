@@ -1,5 +1,6 @@
 """Lecteur de feuilles de match au format StatCrew XML (<fbgame>), utilisé par la compilation RSEQ universitaire
 et par PrestoSports. Produit le même format que les autres sources du site."""
+import re
 import xml.etree.ElementTree as ET
 from .commun import nom_propre
 
@@ -61,7 +62,11 @@ def lire(xml_texte):
     où chaque joueur = {'nom', 'no', 'pid_src', 's'} ; ordre : visiteur puis local."""
     r = ET.fromstring(xml_texte)
     v = r.find('venue')
-    res = {'d': v.get('date') if v is not None else '', 'site': (v.get('location') if v is not None else '') or '',
+    d = (v.get('date') if v is not None else '') or ''
+    m = re.match(r'^(\d{1,2})/(\d{1,2})/(\d{4})$', d.strip())
+    if m:                                      # « 9/26/2026 » -> « 2026-09-26 »
+        d = f'{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}'
+    res = {'d': d, 'site': (v.get('location') if v is not None else '') or '',
            'equipes': [], 'q': [], 'joueurs': []}
     equipes = sorted(r.findall('team'), key=lambda t: 0 if t.get('vh') == 'V' else 1)
     # simples (rouges) : entrées « 1PT » du sommaire des points, au nom du botteur

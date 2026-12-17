@@ -188,5 +188,21 @@
  "nationaux": {
   "2026-11-21": "Demi-finale nationale",
   "2026-11-28": "Coupe Vanier"
- }
+ },
+ "series_collegiales_sans_stats": true,
+ "resultats_manuels": {
+  "U-OUA-2026-10-04-carleton-ottawa": {
+   "lg": "U-OUA",
+   "d": "2026-10-04",
+   "v": "carleton",
+   "h": "ottawa",
+   "vs": 32,
+   "hs": 35,
+   "po": "",
+   "site": "",
+   "src": "v25",
+   "ph": "reg"
+  }
+ },
+ "_note_resultats_manuels": "Matchs sans feuille accessible (ex. Carleton–Ottawa) : {id: {lg, d, v, h, vs, hs, po, site, src, ph}}"
 }
