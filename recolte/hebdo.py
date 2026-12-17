@@ -16,7 +16,7 @@ import argparse, collections, datetime as dt, json, os, re, sys, hashlib
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from recolte import s1, sidearm, statcrew
 from recolte.rsequ import Compilation
-from recolte.commun import (RACINE, lire_json, ecrire_json, telecharger, Refus, slug, sans_accents,
+from recolte.commun import (nom_propre, RACINE, lire_json, ecrire_json, telecharger, Refus, slug, sans_accents,
                             additionner, points)
 
 FENETRE = 14          # jours re-vérifiés à chaque passage
@@ -118,7 +118,14 @@ def recolter_rsequ(conf, etat, depuis):
         if not all(ids):
             anomalie('U', f'équipe inconnue dans {f} : {x["equipes"]}')
             continue
-        L = {tid: [[f'{tid}-{slug(j["nom"])}', j['nom'], j['s']] for j in x['joueurs'][i]] for i, tid in enumerate(ids)}
+        L, pres = {}, {}
+        for i, tid in enumerate(ids):
+            idx = index_noms(etat, tid)
+            L[tid] = []
+            for j in x['joueurs'][i]:
+                pid, nom = identifier(tid, j['nom'], idx)
+                L[tid].append([pid, nom, j['s']])
+                pres[pid] = j['no']
         serie = no.upper().startswith('S')
         etat['matchs'][gid] = {'id': gid, 'lg': 'U-RSEQ', 'd': x['d'] or info.get('date', ''), 'v': ids[0], 'h': ids[1],
                                'vs': x['q'][0][-1], 'hs': x['q'][1][-1], 'po': {'quart': 'Quart de finale', 'demi': 'Demi-finale', 'finale': 'Finale'}.get(
@@ -126,7 +133,7 @@ def recolter_rsequ(conf, etat, depuis):
                                'site': x['site'] or info.get('endroit', ''), 'src': 'rseq', 'box': 1,
                                'ph': 'po' if serie else 'reg', 'niveau': 'U'}
         etat['feuilles'][gid] = {'src': 'rseq-u', 'q': x['q'], 'sc': [], 'ts': [], 'L': L,
-                                 'pres': {f'{tid}-{slug(j["nom"])}': j['no'] for i, tid in enumerate(ids) for j in x['joueurs'][i]}}
+                                 'pres': pres}
 
 
 def phase_univ(conf, lg, d, v, h, teams):
@@ -200,20 +207,51 @@ def recolter_sidearm(conf, etat, teams, depuis, alignements_aussi):
                 continue                             # on garde la version du site de l'équipe locale
             L = {}
             for cote, t in ((0, v), (1, h)):
-                connus = list(dict.fromkeys([a['n'] for a in etat['alignements'].get(t, {}).values()] +
-                                            etat.get('noms_connus', {}).get(t, [])))
+                idx = index_noms(etat, t)
                 rows = []
                 for j in f['joueurs'][cote].values():
                     if j['rp'] and t == tid and j['rp'] in etat['alignements'].get(t, {}):
-                        nom = etat['alignements'][t][j['rp']]['n']
+                        pid, nom = identifier(t, etat['alignements'][t][j['rp']]['n'], idx)
                     else:
-                        nom = sidearm.resoudre(j['nom'], connus) or j['nom']
-                    rows.append([f'{t}-{slug(nom)}', nom, j['s']])
+                        pid, nom = identifier(t, j['nom'], idx)
+                    rows.append([pid, nom, j['s']])
                 L[t] = rows
+            try:
+                fin = (int(f['sc'][-1][3]), int(f['sc'][-1][4])) if f['sc'] else None
+            except (ValueError, IndexError):
+                fin = None
+            if fin and fin != (f['q'][0][-1], f['q'][1][-1]):
+                anomalie('U', f'{gid} : pointage final {f["q"][0][-1]}-{f["q"][1][-1]} mais le sommaire des points finit à '
+                              f'{fin[0]}-{fin[1]} — à vérifier ({url})')
             etat['feuilles'][gid] = {'src': 'sidearm', 'site': tid, 'local': local, 'q': f['q'], 'sc': f['sc'],
                                      'ts': f['ts'], 'L': L}
             etat['matchs'][gid] = {'id': gid, 'lg': lg, 'd': d, 'v': v, 'h': h, 'vs': f['q'][0][-1], 'hs': f['q'][1][-1],
                                    'po': po, 'site': '', 'src': 'sidearm', 'box': 1, 'ph': ph, 'niveau': 'U'}
+
+
+def index_noms(etat, t):
+    """Noms connus d'une équipe -> identifiant : fiches déjà publiées (identifiants conservés), puis alignement."""
+    idx = dict(etat.get('noms_connus', {}).get(t, {}))
+    for a in etat.get('alignements', {}).get(t, {}).values():
+        idx.setdefault(a['n'], f'{t}-{slug(a["n"])}')
+    return idx
+
+
+def identifier(t, brut, idx):
+    """Nom tel qu'écrit sur une feuille -> (identifiant, nom). « Brown, Darrien » est remis à l'endroit ; un nom abrégé
+    ou tronqué est rapproché d'un nom connu ; sinon nouvel identifiant tiré du nom."""
+    nom = re.sub(r'\s+', ' ', brut or '').strip()
+    if ',' in nom:
+        l, f = nom.split(',', 1)
+        nom = nom_propre(f.strip(), l.strip())
+    cible = slug(nom)
+    for n, pid in idx.items():
+        if slug(n) == cible or pid == f'{t}-{cible}':
+            return pid, n
+    n = sidearm.resoudre(nom, list(idx)) or sidearm.resoudre_large(nom, list(idx))
+    if n:
+        return idx[n], n
+    return f'{t}-{cible}', nom
 
 
 # ---------------------------------------------------------------------------------------------- saison
@@ -246,7 +284,8 @@ def construire(conf, etat, base):
             joueurs.append(fiches[pid])       # équipe sans source accessible : fiche conservée telle quelle
             continue
         f = dict(fiches.get(pid) or {'id': pid, 'n': noms.get(pid, pid), 't': equipe_de.get(pid, pid.split('-')[0])})
-        al = next((a for a in etat.get('alignements', {}).get(f['t'], {}).values() if f'{f["t"]}-{slug(a["n"])}' == pid), None)
+        al = next((a for a in etat.get('alignements', {}).get(f['t'], {}).values()
+                   if f'{f["t"]}-{slug(a["n"])}' == pid or slug(a['n']) == slug(f['n'])), None)
         if al:
             for k in ('no', 'pos', 'ht', 'wt', 'yr', 'home', 'prev', 'img', 'bio'):
                 if al.get(k):
@@ -272,6 +311,17 @@ def construire(conf, etat, base):
         else:
             f.pop('ph', None)
         joueurs.append(f)
+    games = [{k: v for k, v in g.items() if k not in ('niveau', 'manuel')} for g in matchs.values()]
+    box = {gid: {k: v for k, v in b.items() if k not in ('pres', 'local')} for gid, b in etat['feuilles'].items()}
+    # équipes sans source accessible (AUS) : leurs matchs déjà au site sont conservés tels quels
+    ss = set(conf.get('sans_source', []))
+    ids = {g['id'] for g in games}
+    for g in base.get('games', []):
+        if g['id'] not in ids and (g.get('v') in ss or g.get('h') in ss) and str(g.get('d', '')).startswith(str(conf['saison'])):
+            games.append(g)
+            if g['id'] in base.get('box', {}):
+                box[g['id']] = base['box'][g['id']]
+    games.sort(key=lambda g: (g['d'], g['id']))
     # classements : officiels S1 pour le collégial, calculés pour l'universitaire
     stand = {}
     for code, rows in (etat.get('classements_s1') or {}).items():
@@ -280,8 +330,8 @@ def construire(conf, etat, base):
         if lg in stand or not lg.startswith('U-'):
             continue
         rec = collections.defaultdict(lambda: {'gp': 0, 'w': 0, 'l': 0, 'tie': 0, 'pf': 0, 'pa': 0})
-        for g in matchs.values():
-            if g['lg'] != lg or g['ph'] != 'reg' or g.get('vs') is None or (g['vs'] or 0) + (g['hs'] or 0) == 0:
+        for g in games:
+            if g['lg'] != lg or g.get('ph', 'reg') != 'reg' or g.get('vs') is None or (g['vs'] or 0) + (g['hs'] or 0) == 0:
                 continue
             for t, pf, pa in ((g['v'], g['vs'], g['hs']), (g['h'], g['hs'], g['vs'])):
                 r = rec[t]
@@ -293,9 +343,6 @@ def construire(conf, etat, base):
             r['pos'] = i + 1
         if rows:
             stand[lg] = {'rows': rows, 'src': 'calculé (résultats)'}
-    games = sorted(({k: v for k, v in g.items() if k not in ('niveau', 'manuel')} for g in matchs.values()),
-                   key=lambda g: (g['d'], g['id']))
-    box = {gid: {k: v for k, v in b.items() if k not in ('pres', 'local')} for gid, b in etat['feuilles'].items()}
     return {**base, 'meta': {**base.get('meta', {}), 'season': conf['saison'],
                              'built': dt.datetime.now().strftime('%Y-%m-%d %H:%M')},
             'players': joueurs, 'games': games, 'standings': stand, 'box': box}
@@ -359,9 +406,11 @@ def main():
     if base.get('meta', {}).get('season') != saison:
         base = {k: base[k] for k in ('leagues', 'teams', 'status') if k in base}
         base['players'] = []
+    # noms déjà connus -> identifiants conservés (saison courante, puis saison précédente pour les joueurs qui reviennent)
     etat['noms_connus'] = {}
-    for p in base.get('players', []):
-        etat['noms_connus'].setdefault(p['t'], []).append(p['n'])
+    prec = lire_json(os.path.join(RACINE, 'saisons', f'{saison - 1}.json')) or {}
+    for p in base.get('players', []) + prec.get('players', []):
+        etat['noms_connus'].setdefault(p['t'], {}).setdefault(p['n'], p['id'])
     depuis = (auj - dt.timedelta(days=FENETRE)).isoformat()
     print(f'Saison {saison} — passage du {auj} ({["lun", "mar", "mer", "jeu", "ven", "sam", "dim"][auj.weekday()]}), '
           f'feuilles re-vérifiées depuis {depuis}', flush=True)

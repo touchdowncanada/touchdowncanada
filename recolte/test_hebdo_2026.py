@@ -12,7 +12,7 @@ D = lire_json(os.path.join(RACINE, 'data.json'))
 etat = {'matchs': {}, 'feuilles': {}, 'athletes': {}, 'publie': {}}
 etat['noms_connus'] = {}
 for p in D['players']:
-    etat['noms_connus'].setdefault(p['t'], []).append(p['n'])
+    etat['noms_connus'].setdefault(p['t'], {}).setdefault(p['n'], p['id'])
 for gid, g in (conf.get('resultats_manuels') or {}).items():
     etat['matchs'][gid] = {**g, 'id': gid, 'manuel': True, 'niveau': g.get('niveau', 'U')}
 offi = hebdo.recolter_s1(conf, etat, None, '0000')

@@ -257,7 +257,21 @@ def resoudre(nom_affiche, noms_complets):
         return None
     ini, nom = sans_accents(m.group(1)).lower(), slug(m.group(2))
     cands = [n for n in noms_complets
-             if slug(n).startswith(ini) and '-'.join(slug(n).split('-')[1:]).startswith(nom)]
+             if slug(n).startswith(ini) and any('-'.join(slug(n).split('-')[k:]).startswith(nom)
+                                                for k in range(1, len(slug(n).split('-'))))]
+    if len(cands) > 1:                      # « Alex. Benoit » : le début du prénom départage
+        pre = slug(nom_affiche).split('-')[0]
+        cands = [n for n in cands if slug(n).startswith(pre)] or cands
+    return cands[0] if len(cands) == 1 else None
+
+
+def resoudre_large(nom_affiche, noms_complets):
+    """Dernier recours : même premier prénom et même dernier mot du nom (« Jonathan Claudy Saincyr »
+    -> « Jonathan Saincyr »), un seul candidat."""
+    t = slug(nom_affiche).split('-')
+    if len(t) < 2:
+        return None
+    cands = [n for n in noms_complets if slug(n).split('-')[0] == t[0] and slug(n).split('-')[-1] == t[-1]]
     return cands[0] if len(cands) == 1 else None
 
 
