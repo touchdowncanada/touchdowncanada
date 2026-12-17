@@ -1,0 +1,2 @@
+# Une commande par ligne, exécutée à chaque poussée dans recolte-2027
+python3 sonde/sonde.py
