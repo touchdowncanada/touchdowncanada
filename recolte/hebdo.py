@@ -72,6 +72,9 @@ def recolter_s1(conf, etat, equipes, depuis):
             faits.add(gid)
             dv, dh = div.get(tid[m['v']]), div.get(tid[m['h']])
             lg = dv if dv == dh else (code.rsplit('-', 1)[0] if code.count('-') > 1 else code)
+            if m['ph'] == 'po' and lg in (conf.get('series_regroupees') or {}):
+                lg = conf['series_regroupees'][lg]      # ex. séries D3 : sud-ouest et nord-est réunis (C-D3)
+            m['po'] = (conf.get('libelles_series') or {}).get(lg, {}).get(m['po'], m['po'])
             g = {'id': gid, 'lg': lg, 'd': m['d'], 'v': tid[m['v']], 'h': tid[m['h']], 'vs': m['vs'], 'hs': m['hs'],
                  'po': m['po'], 'site': m['site'], 'src': 'rseq', 'ph': m['ph'], 'niveau': 'C'}
             etat['matchs'][gid] = {**etat['matchs'].get(gid, {}), **g}
