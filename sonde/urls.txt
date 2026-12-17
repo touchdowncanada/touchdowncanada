@@ -1,4 +1,3 @@
 # nom adresse
-sask-roster.html https://huskies.usask.ca/sports/football/roster
-sask-roster-2026.html https://huskies.usask.ca/sports/football/roster/2026
-sask-robots.txt https://huskies.usask.ca/robots.txt
+sask-print.html https://huskies.usask.ca/sports/football/roster/2026?print=true
+sask-print2.html https://huskies.usask.ca/roster.aspx?path=football&print=true
