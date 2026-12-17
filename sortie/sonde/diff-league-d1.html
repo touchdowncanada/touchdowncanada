@@ -1,0 +1,1099 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+        <link  media="all" rel="stylesheet" type="text/css" href="https://diffusion.rseq.ca/Content/Site.css">
+        <script type='text/javascript' src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+        <script type='text/javascript' src="https://ajax.aspnetcdn.com/ajax/knockout/knockout-3.2.0.debug.js"></script>
+        <script type='text/javascript' src="https://cdnjs.cloudflare.com/ajax/libs/knockout.mapping/2.4.1/knockout.mapping.min.js"></script>
+    </head>
+    <body>
+        <div id="globalForm" style="display:none;">
+    	    <form name="diffusionLeague" style="width:650px;">
+                <table class="table table-condensed table-striped table-bordered table-hover calendarTable" data-bind="visible: ShowLeagueDraw">
+                    <thead>
+                        <tr>
+                            <th class="title calendarTable-left "><span>Consultez le visuel du championnat</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="calendarTable-left" style="word-wrap:break-word; line-height: 30px;" data-bind="html: LeagueDrawHtml"></td>
+                        </tr>
+                    </tbody>
+                </table>
+		        <table style="width:100%" data-bind="visible: ShowLeagueDraw">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+
+                <div style="margin-top:10px" data-bind="visible: ShowStandingsPreliminaryRound">
+                    <table id="standingsTablePoolTitle" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%; margin-bottom: 5px;">
+                        <thead>
+                            <tr>
+                                <th class="title standingsTable-left"><span data-bind="text: StandingsPoolName"></span></th>
+					            <th class="title2 standingsTable-right"><a class="title2" target="_blank" href="https://diffusion.rseq.ca/Default.aspx?Type=LeagueTieBreaking&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f"  data-bind="visible: ShowTieBreakingLink">Bris d'égalité »</a></th>
+                            </tr>
+                        </thead>
+                    </table>
+		            <table id="standingsTablePool" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%">
+			            <thead>
+                            <tr>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Équipe</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">MJ</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">V</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">D</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">N</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">DG</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">DP</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">DN</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">PP</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">PC</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Diff.</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">PTS</th>
+                            </tr>
+                        </thead>
+                        <tbody data-bind="foreach: StandingsPool">
+                            <tr data-bind="attr: { 'id': StandingsId }">
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: PoolPosition"></td>
+                                <td class="standingsTable-left" style="word-wrap:break-word; width:60px;" data-bind="text: TeamName"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: GamesPlayed"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: Wins"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: Losses"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: Draws"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: HalfWins"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: HalfLosses"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: HalfDraws"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: PointsFor"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: PointsAgaints"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: Diff1"></td>
+                                <td style="word-wrap:break-word; width:20px;" data-bind="text: LeaguePoints"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+		            <table style="width:100%">
+			            <thead>
+				            <tr>
+					            <th><span>&nbsp;</span></th>
+				            </tr>
+			            </thead>
+		            </table>
+                </div>
+		        <table id="standingsTableTitle" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%; margin-bottom: 5px;" data-bind="visible: ShowStandings">
+			        <thead>
+				        <tr>
+					        <th class="title standingsTable-left"><span data-bind="text: StandingsName"></span></th>
+					        <th class="title2 standingsTable-right"><a class="title2" target="_blank" href="https://diffusion.rseq.ca/Default.aspx?Type=LeagueTieBreaking&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f"  data-bind="visible: ShowTieBreakingLink">Bris d'égalité »</a></th>
+					        <th class="title2 standingsTable-right">&nbsp;<a class="title2" target="_blank" href="https://diffusion.rseq.ca/Default.aspx?Type=League&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f">Imprimer »</a></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="standingsTable" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%" data-bind="visible: ShowStandings">
+			        <thead>
+						<tr style="border-bottom: 1px solid">
+							<th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Pos</th>
+							<th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Équipe</th>
+							<th class="header" data-bind="visible: Show_MJ, css: { headerOtherRegions: Region() < 15 }">MJ</th>
+							<th class="header" data-bind="visible: Show_V, css: { headerOtherRegions: Region() < 15 }">V</th>
+							<th class="header" data-bind="visible: Show_Vpr, css: { headerOtherRegions: Region() < 15 }">Vpr</th>
+							<th class="header" data-bind="visible: Show_Vfu, css: { headerOtherRegions: Region() < 15 }">Vfu</th>
+							<th class="header" data-bind="visible: Show_D, css: { headerOtherRegions: Region() < 15 }">D</th>
+							<th class="header" data-bind="visible: Show_Dpr, css: { headerOtherRegions: Region() < 15 }">Dpr</th>
+							<th class="header" data-bind="visible: Show_Dfu, css: { headerOtherRegions: Region() < 15 }">Dfu</th>
+							<th class="header" data-bind="visible: ShowForfeits, css: { headerOtherRegions: Region() < 15 }">Forf</th>
+							<th class="header" data-bind="visible: Show_V_2Sets0, css: { headerOtherRegions: Region() < 15 }">V 2-0</th>
+							<th class="header" data-bind="visible: Show_V_2Sets1, css: { headerOtherRegions: Region() < 15 }">V 2-1</th>
+							<th class="header" data-bind="visible: Show_D_2Sets0, css: { headerOtherRegions: Region() < 15 }">D 2-0</th>
+							<th class="header" data-bind="visible: Show_D_2Sets1, css: { headerOtherRegions: Region() < 15 }">D 2-1</th>
+							<th class="header" data-bind="visible: Show_V_3Sets0, css: { headerOtherRegions: Region() < 15 }">V 3-0</th>
+							<th class="header" data-bind="visible: Show_V_3Sets1, css: { headerOtherRegions: Region() < 15 }">V 3-1</th>
+							<th class="header" data-bind="visible: Show_V_3Sets2, css: { headerOtherRegions: Region() < 15 }">V 3-2</th>
+							<th class="header" data-bind="visible: Show_D_3Sets0, css: { headerOtherRegions: Region() < 15 }">D 3-0</th>
+							<th class="header" data-bind="visible: Show_D_3Sets1, css: { headerOtherRegions: Region() < 15 }">D 3-1</th>
+							<th class="header" data-bind="visible: Show_D_3Sets2, css: { headerOtherRegions: Region() < 15 }">D 3-2</th>
+							<th class="header" data-bind="visible: Show_N, css: { headerOtherRegions: Region() < 15 }">N</th>
+							<th class="header" data-bind="visible: Show_SG, css: { headerOtherRegions: Region() < 15 }">SG</th>
+							<th class="header" data-bind="visible: Show_SP, css: { headerOtherRegions: Region() < 15 }">SP</th>
+							<th class="header" data-bind="visible: Show_DG, css: { headerOtherRegions: Region() < 15 }">DG</th>
+							<th class="header" data-bind="visible: Show_DP, css: { headerOtherRegions: Region() < 15 }">DP</th>
+							<th class="header" data-bind="visible: Show_DN, css: { headerOtherRegions: Region() < 15 }">DN</th>
+							<th class="header" data-bind="visible: Show_PP, css: { headerOtherRegions: Region() < 15 }">PP</th>
+							<th class="header" data-bind="visible: Show_PC, css: { headerOtherRegions: Region() < 15 }">PC</th>
+							<th class="header" data-bind="visible: Show_BP, css: { headerOtherRegions: Region() < 15 }">BP</th>
+							<th class="header" data-bind="visible: Show_BC, css: { headerOtherRegions: Region() < 15 }">BC</th>
+							<th class="header" data-bind="visible: Show_MOY, css: { headerOtherRegions: Region() < 15 }">MOY</th>
+							<th class="header" data-bind="visible: Show_MOYPTS, css: { headerOtherRegions: Region() < 15 }">MOY PTS</th>
+							<th class="header" data-bind="visible: Show_DIFF1, css: { headerOtherRegions: Region() < 15 }">Diff.</th>
+							<th class="header" data-bind="visible: Show_DIFF2, css: { headerOtherRegions: Region() < 15 }">Diff.</th>
+							<th class="header" data-bind="visible: Show_PlusMinus, css: { headerOtherRegions: Region() < 15 }">±</th>
+							<th class="header" data-bind="visible: Show_PTS1, css: { headerOtherRegions: Region() < 15 }">PTS</th>
+							<th class="header" data-bind="visible: Show_PES, css: { headerOtherRegions: Region() < 15 }">PTS Eth</th>
+							<th class="header" data-bind="visible: Show_PB, css: { headerOtherRegions: Region() < 15 }">Bonis</th>
+							<th class="header" data-bind="visible: Show_PTS, css: { headerOtherRegions: Region() < 15 }">PTS tot</th>
+						</tr>
+			        </thead>
+			        <tbody data-bind="foreach: Standings">
+						<tr data-bind="attr: { 'id': StandingsId }">
+							<td style="word-wrap:break-word; width:10px;" data-bind="text: PositionFormatted"></td>
+							<td class="standingsTable-left" style="word-wrap:break-word; width:60px;" data-bind="html: TeamNameDiffusionHtml"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MJ, text: GamesPlayed"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_V, text: Wins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Vpr, text: WinsOvertime"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Vfu, text: WinsShootout"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_D, text: Losses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Dpr, text: LossesOvertime"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Dfu, text: LossesShootout"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: ShowNumberForfeits, text: NumberForfeits"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_V_2Sets0, text: Wins_2Sets0"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_V_2Sets1, text: Wins_2Sets1"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_D_2Sets0, text: Losses_0Sets2"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_D_2Sets1, text: Losses_1Sets2"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_V_3Sets0, text: Wins_3Sets0"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_V_3Sets1, text: Wins_3Sets1"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_V_3Sets2, text: Wins_3Sets2"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_D_3Sets0, text: Losses_0Sets3"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_D_3Sets1, text: Losses_1Sets3"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_D_3Sets2, text: Losses_2Sets3"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_N, text: Draws"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_SG, text: SetWins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_SP, text: SetLosses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DG, text: HalfWins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DP, text: HalfLosses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DN, text: HalfDraws"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PP, text: PointsFor"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PC, text: PointsAgaints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_BP, text: GoalsFor"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_BC, text: GoalsAgaints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MOY, text: AverageFormatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MOYPTS, text: AveragePtsFormatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DIFF1, text: Diff1"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DIFF2, text: Diff2Formatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PlusMinus, text: PlusMinus"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PTS1, text: LeaguePoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PES, text: EthicsPoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PB, text: BonusPoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PTS, text: TotalPoints"></td>
+						</tr>
+			        </tbody>
+		        </table>
+		        <table id="cousinStandingsTableTitle1" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%" data-bind="visible: ShowCousinStandings1">
+			        <thead>
+				        <tr>
+					        <th class="title standingsTable-left"><span data-bind="text: CousinStandingsName1"></span></th>
+					        <th class="title2 standingsTable-right"><span data-bind="html: CousinStandingsLeagueId1"></span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="cousinStandingsTable1" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%" data-bind="visible: ShowCousinStandings1">
+			        <thead>
+						<tr style="border-bottom: 1px solid">
+							<th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Pos</th>
+							<th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Équipe</th>
+							<th class="header" data-bind="visible: Show_MJ, css: { headerOtherRegions: Region() < 15 }">MJ</th>
+							<th class="header" data-bind="visible: Show_V, css: { headerOtherRegions: Region() < 15 }">V</th>
+							<th class="header" data-bind="visible: Show_Vpr, css: { headerOtherRegions: Region() < 15 }">Vpr</th>
+							<th class="header" data-bind="visible: Show_Vfu, css: { headerOtherRegions: Region() < 15 }">Vfu</th>
+							<th class="header" data-bind="visible: Show_D, css: { headerOtherRegions: Region() < 15 }">D</th>
+							<th class="header" data-bind="visible: Show_Dpr, css: { headerOtherRegions: Region() < 15 }">Dpr</th>
+							<th class="header" data-bind="visible: Show_Dfu, css: { headerOtherRegions: Region() < 15 }">Dfu</th>
+							<th class="header" data-bind="visible: ShowForfeits, css: { headerOtherRegions: Region() < 15 }">Forf</th>
+							<th class="header" data-bind="visible: Show_N, css: { headerOtherRegions: Region() < 15 }">N</th>
+							<th class="header" data-bind="visible: Show_SG, css: { headerOtherRegions: Region() < 15 }">SG</th>
+							<th class="header" data-bind="visible: Show_SP, css: { headerOtherRegions: Region() < 15 }">SP</th>
+							<th class="header" data-bind="visible: Show_DG, css: { headerOtherRegions: Region() < 15 }">DG</th>
+							<th class="header" data-bind="visible: Show_DP, css: { headerOtherRegions: Region() < 15 }">DP</th>
+							<th class="header" data-bind="visible: Show_DN, css: { headerOtherRegions: Region() < 15 }">DN</th>
+							<th class="header" data-bind="visible: Show_PP, css: { headerOtherRegions: Region() < 15 }">PP</th>
+							<th class="header" data-bind="visible: Show_PC, css: { headerOtherRegions: Region() < 15 }">PC</th>
+							<th class="header" data-bind="visible: Show_BP, css: { headerOtherRegions: Region() < 15 }">BP</th>
+							<th class="header" data-bind="visible: Show_BC, css: { headerOtherRegions: Region() < 15 }">BC</th>
+							<th class="header" data-bind="visible: Show_MOY, css: { headerOtherRegions: Region() < 15 }">MOY</th>
+							<th class="header" data-bind="visible: Show_MOYPTS, css: { headerOtherRegions: Region() < 15 }">MOY PTS</th>
+							<th class="header" data-bind="visible: Show_DIFF1, css: { headerOtherRegions: Region() < 15 }">Diff.</th>
+							<th class="header" data-bind="visible: Show_DIFF2, css: { headerOtherRegions: Region() < 15 }">Diff.</th>
+							<th class="header" data-bind="visible: Show_PlusMinus, css: { headerOtherRegions: Region() < 15 }">±</th>
+							<th class="header" data-bind="visible: Show_PTS1, css: { headerOtherRegions: Region() < 15 }">PTS</th>
+							<th class="header" data-bind="visible: Show_PES, css: { headerOtherRegions: Region() < 15 }">PTS Eth</th>
+							<th class="header" data-bind="visible: Show_PB, css: { headerOtherRegions: Region() < 15 }">Bonis</th>
+							<th class="header" data-bind="visible: Show_PTS, css: { headerOtherRegions: Region() < 15 }">PTS tot</th>
+						</tr>
+			        </thead>
+			        <tbody data-bind="foreach: CousinStandings1">
+						<tr data-bind="attr: { 'id': StandingsId }">
+							<td style="word-wrap:break-word; width:10px;" data-bind="text: PositionFormatted"></td>
+							<td class="standingsTable-left" style="word-wrap:break-word; width:60px;" data-bind="html: TeamNameDiffusionHtml"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MJ, text: GamesPlayed"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_V, text: Wins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Vpr, text: WinsOvertime"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Vfu, text: WinsShootout"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_D, text: Losses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Dpr, text: LossesOvertime"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Dfu, text: LossesShootout"></td>
+							<td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowNumberForfeits, text: NumberForfeits"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_N, text: Draws"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_SG, text: SetWins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_SP, text: SetLosses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DG, text: HalfWins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DP, text: HalfLosses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DN, text: HalfDraws"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PP, text: PointsFor"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PC, text: PointsAgaints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_BP, text: GoalsFor"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_BC, text: GoalsAgaints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MOY, text: AverageFormatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MOYPTS, text: AveragePtsFormatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DIFF1, text: Diff1"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DIFF2, text: Diff2Formatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PlusMinus, text: PlusMinus"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PTS1, text: LeaguePoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PES, text: EthicsPoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PB, text: BonusPoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PTS, text: TotalPoints"></td>
+						</tr>
+			        </tbody>
+		        </table>
+		        <table id="cousinStandingsTableTitle2" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%" data-bind="visible: ShowCousinStandings2">
+			        <thead>
+				        <tr>
+					        <th class="title standingsTable-left"><span data-bind="text: CousinStandingsName2"></span></th>
+					        <th class="title2 standingsTable-right"><span data-bind="html: CousinStandingsLeagueId2"></span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="cousinStandingsTable2" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%" data-bind="visible: ShowCousinStandings2">
+			        <thead>
+						<tr style="border-bottom: 1px solid">
+							<th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Pos</th>
+							<th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Équipe</th>
+							<th class="header" data-bind="visible: Show_MJ, css: { headerOtherRegions: Region() < 15 }">MJ</th>
+							<th class="header" data-bind="visible: Show_V, css: { headerOtherRegions: Region() < 15 }">V</th>
+							<th class="header" data-bind="visible: Show_Vpr, css: { headerOtherRegions: Region() < 15 }">Vpr</th>
+							<th class="header" data-bind="visible: Show_Vfu, css: { headerOtherRegions: Region() < 15 }">Vfu</th>
+							<th class="header" data-bind="visible: Show_D, css: { headerOtherRegions: Region() < 15 }">D</th>
+							<th class="header" data-bind="visible: Show_Dpr, css: { headerOtherRegions: Region() < 15 }">Dpr</th>
+							<th class="header" data-bind="visible: Show_Dfu, css: { headerOtherRegions: Region() < 15 }">Dfu</th>
+							<th class="header" data-bind="visible: ShowForfeits, css: { headerOtherRegions: Region() < 15 }">Forf</th>
+							<th class="header" data-bind="visible: Show_N, css: { headerOtherRegions: Region() < 15 }">N</th>
+							<th class="header" data-bind="visible: Show_SG, css: { headerOtherRegions: Region() < 15 }">SG</th>
+							<th class="header" data-bind="visible: Show_SP, css: { headerOtherRegions: Region() < 15 }">SP</th>
+							<th class="header" data-bind="visible: Show_DG, css: { headerOtherRegions: Region() < 15 }">DG</th>
+							<th class="header" data-bind="visible: Show_DP, css: { headerOtherRegions: Region() < 15 }">DP</th>
+							<th class="header" data-bind="visible: Show_DN, css: { headerOtherRegions: Region() < 15 }">DN</th>
+							<th class="header" data-bind="visible: Show_PP, css: { headerOtherRegions: Region() < 15 }">PP</th>
+							<th class="header" data-bind="visible: Show_PC, css: { headerOtherRegions: Region() < 15 }">PC</th>
+							<th class="header" data-bind="visible: Show_BP, css: { headerOtherRegions: Region() < 15 }">BP</th>
+							<th class="header" data-bind="visible: Show_BC, css: { headerOtherRegions: Region() < 15 }">BC</th>
+							<th class="header" data-bind="visible: Show_MOY, css: { headerOtherRegions: Region() < 15 }">MOY</th>
+							<th class="header" data-bind="visible: Show_MOYPTS, css: { headerOtherRegions: Region() < 15 }">MOY PTS</th>
+							<th class="header" data-bind="visible: Show_DIFF1, css: { headerOtherRegions: Region() < 15 }">Diff.</th>
+							<th class="header" data-bind="visible: Show_DIFF2, css: { headerOtherRegions: Region() < 15 }">Diff.</th>
+							<th class="header" data-bind="visible: Show_PlusMinus, css: { headerOtherRegions: Region() < 15 }">±</th>
+							<th class="header" data-bind="visible: Show_PTS1, css: { headerOtherRegions: Region() < 15 }">PTS</th>
+							<th class="header" data-bind="visible: Show_PES, css: { headerOtherRegions: Region() < 15 }">PTS Eth</th>
+							<th class="header" data-bind="visible: Show_PB, css: { headerOtherRegions: Region() < 15 }">Bonis</th>
+							<th class="header" data-bind="visible: Show_PTS, css: { headerOtherRegions: Region() < 15 }">PTS tot</th>
+						</tr>
+			        </thead>
+			        <tbody data-bind="foreach: CousinStandings2">
+						<tr data-bind="attr: { 'id': StandingsId }">
+							<td style="word-wrap:break-word; width:10px;" data-bind="text: PositionFormatted"></td>
+							<td class="standingsTable-left" style="word-wrap:break-word; width:60px;" data-bind="html: TeamNameDiffusionHtml"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MJ, text: GamesPlayed"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_V, text: Wins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Vpr, text: WinsOvertime"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Vfu, text: WinsShootout"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_D, text: Losses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Dpr, text: LossesOvertime"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Dfu, text: LossesShootout"></td>
+							<td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowNumberForfeits, text: NumberForfeits"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_N, text: Draws"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_SG, text: SetWins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_SP, text: SetLosses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DG, text: HalfWins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DP, text: HalfLosses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DN, text: HalfDraws"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PP, text: PointsFor"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PC, text: PointsAgaints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_BP, text: GoalsFor"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_BC, text: GoalsAgaints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MOY, text: AverageFormatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MOYPTS, text: AveragePtsFormatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DIFF1, text: Diff1"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DIFF2, text: Diff2Formatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PlusMinus, text: PlusMinus"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PTS1, text: LeaguePoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PES, text: EthicsPoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PB, text: BonusPoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PTS, text: TotalPoints"></td>
+						</tr>
+			        </tbody>
+		        </table>
+		        <table id="cousinStandingsTableTitle3" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%" data-bind="visible: ShowCousinStandings3">
+			        <thead>
+				        <tr>
+					        <th class="title standingsTable-left"><span data-bind="text: CousinStandingsName3"></span></th>
+					        <th class="title2 standingsTable-right"><span data-bind="html: CousinStandingsLeagueId3"></span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="cousinStandingsTable3" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="width:100%" data-bind="visible: ShowCousinStandings3">
+			        <thead>
+						<tr style="border-bottom: 1px solid">
+							<th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Pos</th>
+							<th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Équipe</th>
+							<th class="header" data-bind="visible: Show_MJ, css: { headerOtherRegions: Region() < 15 }">MJ</th>
+							<th class="header" data-bind="visible: Show_V, css: { headerOtherRegions: Region() < 15 }">V</th>
+							<th class="header" data-bind="visible: Show_Vpr, css: { headerOtherRegions: Region() < 15 }">Vpr</th>
+							<th class="header" data-bind="visible: Show_Vfu, css: { headerOtherRegions: Region() < 15 }">Vfu</th>
+							<th class="header" data-bind="visible: Show_D, css: { headerOtherRegions: Region() < 15 }">D</th>
+							<th class="header" data-bind="visible: Show_Dpr, css: { headerOtherRegions: Region() < 15 }">Dpr</th>
+							<th class="header" data-bind="visible: Show_Dfu, css: { headerOtherRegions: Region() < 15 }">Dfu</th>
+							<th class="header" data-bind="visible: ShowForfeits, css: { headerOtherRegions: Region() < 15 }">Forf</th>
+							<th class="header" data-bind="visible: Show_N, css: { headerOtherRegions: Region() < 15 }">N</th>
+							<th class="header" data-bind="visible: Show_SG, css: { headerOtherRegions: Region() < 15 }">SG</th>
+							<th class="header" data-bind="visible: Show_SP, css: { headerOtherRegions: Region() < 15 }">SP</th>
+							<th class="header" data-bind="visible: Show_DG, css: { headerOtherRegions: Region() < 15 }">DG</th>
+							<th class="header" data-bind="visible: Show_DP, css: { headerOtherRegions: Region() < 15 }">DP</th>
+							<th class="header" data-bind="visible: Show_DN, css: { headerOtherRegions: Region() < 15 }">DN</th>
+							<th class="header" data-bind="visible: Show_PP, css: { headerOtherRegions: Region() < 15 }">PP</th>
+							<th class="header" data-bind="visible: Show_PC, css: { headerOtherRegions: Region() < 15 }">PC</th>
+							<th class="header" data-bind="visible: Show_BP, css: { headerOtherRegions: Region() < 15 }">BP</th>
+							<th class="header" data-bind="visible: Show_BC, css: { headerOtherRegions: Region() < 15 }">BC</th>
+							<th class="header" data-bind="visible: Show_MOY, css: { headerOtherRegions: Region() < 15 }">MOY</th>
+							<th class="header" data-bind="visible: Show_MOYPTS, css: { headerOtherRegions: Region() < 15 }">MOY PTS</th>
+							<th class="header" data-bind="visible: Show_DIFF1, css: { headerOtherRegions: Region() < 15 }">Diff.</th>
+							<th class="header" data-bind="visible: Show_DIFF2, css: { headerOtherRegions: Region() < 15 }">Diff.</th>
+							<th class="header" data-bind="visible: Show_PlusMinus, css: { headerOtherRegions: Region() < 15 }">±</th>
+							<th class="header" data-bind="visible: Show_PTS1, css: { headerOtherRegions: Region() < 15 }">PTS</th>
+							<th class="header" data-bind="visible: Show_PES, css: { headerOtherRegions: Region() < 15 }">PTS Eth</th>
+							<th class="header" data-bind="visible: Show_PB, css: { headerOtherRegions: Region() < 15 }">Bonis</th>
+							<th class="header" data-bind="visible: Show_PTS, css: { headerOtherRegions: Region() < 15 }">PTS tot</th>
+						</tr>
+			        </thead>
+			        <tbody data-bind="foreach: CousinStandings3">
+						<tr data-bind="attr: { 'id': StandingsId }">
+							<td style="word-wrap:break-word; width:10px;" data-bind="text: PositionFormatted"></td>
+							<td class="standingsTable-left" style="word-wrap:break-word; width:60px;" data-bind="html: TeamNameDiffusionHtml"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MJ, text: GamesPlayed"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_V, text: Wins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Vpr, text: WinsOvertime"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Vfu, text: WinsShootout"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_D, text: Losses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Dpr, text: LossesOvertime"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_Dfu, text: LossesShootout"></td>
+							<td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowNumberForfeits, text: NumberForfeits"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_N, text: Draws"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_SG, text: SetWins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_SP, text: SetLosses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DG, text: HalfWins"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DP, text: HalfLosses"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DN, text: HalfDraws"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PP, text: PointsFor"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PC, text: PointsAgaints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_BP, text: GoalsFor"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_BC, text: GoalsAgaints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MOY, text: AverageFormatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_MOYPTS, text: AveragePtsFormatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DIFF1, text: Diff1"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_DIFF2, text: Diff2Formatted"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PlusMinus, text: PlusMinus"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PTS1, text: LeaguePoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PES, text: EthicsPoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PB, text: BonusPoints"></td>
+							<td style="word-wrap:break-word; width:10px;" data-bind="visible: Standings_Show_PTS, text: TotalPoints"></td>
+						</tr>
+			        </tbody>
+		        </table>
+                <table id="standingsVolleyballTable" class="table table-condensed table-striped table-bordered table-hover standingsTable" style="margin-bottom: 15px;" data-bind="visible: ShowVolleyballStandings">
+                    <thead>
+                        <tr>
+                            <th colspan="20" class="title standingsTable-left"><span data-bind="text: StandingsName"></span></th>
+					        <th class="title2 standingsTable-right">&nbsp;<a class="title2" target="_blank" href="https://diffusion.rseq.ca/Default.aspx?Type=League&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f">Imprimer »</a></th>
+                        </tr>
+                        <tr>
+                            <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;</th>
+                            <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Équipe</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament1, css: { headerOtherRegions: Region() < 15 }">1</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament2, css: { headerOtherRegions: Region() < 15 }">2</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament3, css: { headerOtherRegions: Region() < 15 }">3</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament4, css: { headerOtherRegions: Region() < 15 }">4</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament5, css: { headerOtherRegions: Region() < 15 }">5</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament6, css: { headerOtherRegions: Region() < 15 }">6</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament7, css: { headerOtherRegions: Region() < 15 }">7</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament8, css: { headerOtherRegions: Region() < 15 }">8</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament9, css: { headerOtherRegions: Region() < 15 }">9</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament10, css: { headerOtherRegions: Region() < 15 }">10</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament11, css: { headerOtherRegions: Region() < 15 }">11</th>
+                            <th class="header" data-bind="visible: ShowVolleyballTournament12, css: { headerOtherRegions: Region() < 15 }">12</th>
+                            <th class="header">Total</th>
+                        </tr>
+                    </thead>
+                    <tbody data-bind="foreach: StandingsVolleyball">
+                        <tr data-bind="attr: { 'id': StandingsVolleyballId }">
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: PositionFormatted"></td>
+                            <td class="standingsTable-left" style="word-wrap:break-word; width:60px;" data-bind="text: TeamName"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament1, text: Tournament1Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament2, text: Tournament2Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament3, text: Tournament3Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament4, text: Tournament4Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament5, text: Tournament5Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament6, text: Tournament6Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament7, text: Tournament7Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament8, text: Tournament8Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament9, text: Tournament9Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament10, text: Tournament10Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament11, text: Tournament11Formatted"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowTournament12, text: Tournament12Formatted"></td>
+                            <td style="word-wrap:break-word; width:30px;" data-bind="text: TotalPointsFormatted"></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+		        <table style="width:100%" data-bind="visible: ShowPreSeasonCalendar">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="preSeasonCalendarTableTitle" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowPreSeasonCalendar">
+			        <thead>
+				        <tr>
+					        <th class="title calendarTable-left"><span data-bind="text: PreSeasonCalendarName"></span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="preSeasonCalendarTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowPreSeasonCalendar">
+			        <thead>
+				        <tr style="border-bottom: 1px solid">
+					        <th data-bind="visible: ShowPreSeasonCalendarDescriptionColumn, css: { headerOtherRegions: Region() < 15 }"">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Visiteur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Résultat</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Receveur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2" >Endroit</th>
+					        <th data-bind="visible: ShowMediaBroadcastTVInSchedulePre, css: { headerOtherRegions: Region() < 15 }"">TV</th>
+					        <th data-bind="visible: ShowMediaBroadcastRadioInSchedulePre, css: { headerOtherRegions: Region() < 15 }"">Radio</th>
+					        <th data-bind="visible: ShowMediaBroadcastWebInSchedulePre, css: { headerOtherRegions: Region() < 15 }"">Web</th>
+				        </tr>
+			        </thead>
+			        <tbody data-bind="foreach: PreSeasonGames">
+				        <tr data-bind="attr: { 'id': GameId }">
+					        <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowDescription, text: Description"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="visible: !ShowDocumentURL_RseqProv(), text: No"></td>
+                            <td style="word-wrap:normal;     width:60px;" data-bind="visible: ShowDocumentURL_RseqProv"><a data-bind="    attr: { href: DocumentURL }, html: NoFormattedHtml" target="_blank" href="" /></td>
+					        <td style="word-wrap:break-word; width:20px;" data-bind="text: GameDayOfWeek, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameDateFormatted, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameTimeFormatted, style: { color: IsTimeModified() ? 'red' : 'black' }"></td>
+					        <td class = "calendarTable-right" style="word-wrap:break-word; width:100px;" data-bind="text: VisitingTeamName"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="html: GameResultFormattedHtml"></td>
+					        <td class="calendarTable-left" style="word-wrap:break-word; width:100px;" data-bind="text: HomeTeamName"></td>
+					        <td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+					        <td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: GameLocationFormatted, style: { color: IsLocationModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastTVInSchedule, html: BroadcastTVFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastRadioInSchedule, html: BroadcastRadioFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastWebInSchedule, html: BroadcastWebFormatted"></td>
+				        </tr>
+			        </tbody>
+		        </table>	
+		        <table style="width:100%" data-bind="visible: ShowAllStarsCalendar">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="allStarsGamesTableTitle" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowAllStarsCalendar">
+			        <thead>
+				        <tr>
+					        <th class="title calendarTable-left"><span data-bind="text: AllStarsCalendarName"></span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="allStarsGamesTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowAllStarsCalendar">
+			        <thead>
+				        <tr style="border-bottom: 1px solid">
+					        <th data-bind="visible: ShowAllStarsCalendarDescriptionColumn, css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Visiteur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Résultat</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Receveur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2" >Endroit</th>
+                            <th data-bind="visible: ShowMediaBroadcastTVInScheduleAllStar, css: { headerOtherRegions: Region() < 15 }">TV</th>
+                            <th data-bind="visible: ShowMediaBroadcastRadioInScheduleAllStar, css: { headerOtherRegions: Region() < 15 }">Radio</th>
+                            <th data-bind="visible: ShowMediaBroadcastWebInScheduleAllStar, css: { headerOtherRegions: Region() < 15 }">Web</th>
+				        </tr>
+			        </thead>
+			        <tbody data-bind="foreach: AllStarGames">
+				        <tr data-bind="attr: { 'id': GameId }">
+					        <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowDescription, text: Description"></td>
+<!--					        <td style="word-wrap:break-word; width:60px;" data-bind="text: No"></td>-->
+                            <td style="word-wrap:break-word; width:60px;" data-bind="visible: !ShowDocumentURL_RseqProv(), text: No"></td>
+                            <td style="word-wrap:normal;     width:60px;" data-bind="visible: ShowDocumentURL_RseqProv"><a data-bind="    attr: { href: DocumentURL }, html: NoFormattedHtml" target="_blank" href="" /></td>
+					        <td style="word-wrap:break-word; width:20px;" data-bind="text: GameDayOfWeek, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameDateFormatted, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameTimeFormatted, style: { color: IsTimeModified() ? 'red' : 'black' }"></td>
+					        <td class = "calendarTable-right" style="word-wrap:break-word; width:100px;" data-bind="text: VisitingTeamName"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="html: GameResultFormattedHtml"></td>
+					        <td class="calendarTable-left" style="word-wrap:break-word; width:100px;" data-bind="text: HomeTeamName"></td>
+					        <td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+					        <td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: GameLocationFormatted, style: { color: IsLocationModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastTVInSchedule, html: BroadcastTVFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastRadioInSchedule, html: BroadcastRadioFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastWebInSchedule, html: BroadcastWebFormatted"></td>
+<!--					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowLiveStatsInSchedule, html: LiveStatsFormatted"></td>-->
+				        </tr>
+			        </tbody>
+		        </table>
+		        <table style="width:100%" data-bind="visible: ShowRegularSeasonCalendar">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="regularSeasonCalendarTableTitle" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowRegularSeasonCalendar">
+			        <thead>
+				        <tr>
+					        <th class="title calendarTable-left"><span data-bind="text: RegularSeasonCalendarName"></span></th>
+				        </tr>
+			        </thead>
+		        </table>
+                <div style="margin-top:10px" data-bind="visible: ShowRegularSeasonCalendar">
+                    <table id="regularSeasonCalendarTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowRegularSeasonCalendar">
+                        <thead>
+                            <tr style="border-bottom: 1px solid">
+                                <th class="header" data-bind="visible: ShowRegularSeasonCalendarDescriptionColumn, css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Visiteur</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Résultat</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Receveur</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2">Endroit</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }, visible: ShowMediaBroadcastTVInScheduleReg">TV</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }, visible: ShowMediaBroadcastRadioInScheduleReg">Radio</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }, visible: ShowMediaBroadcastWebInScheduleReg">Web</th>
+                            </tr>
+                        </thead>
+                        <tbody data-bind="foreach: RegularSeasonGames">
+							<tr data-bind="attr: { 'id': GameId }">
+								<td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowDescription, text: Description"></td>
+								<td style="word-wrap:break-word; width:60px;" data-bind="visible: !ShowDocumentURL_RseqProv(), text: No"></td>
+								<td style="word-wrap:normal;     width:60px;" data-bind="visible: ShowDocumentURL_RseqProv"><a data-bind="    attr: { href: DocumentURL }, html: NoFormattedHtml" target="_blank" href="" /></td>
+
+								<td style="word-wrap:break-word; width:20px;" data-bind="visible: !IsPartialResults(), text: GameDayOfWeek, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+								<td style="word-wrap:break-word; width:60px;" data-bind="visible: !IsPartialResults(), text: GameDateFormatted, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+								<td style="word-wrap:break-word; width:60px;" data-bind="visible: !IsPartialResults(), text: GameTimeFormatted, style: { color: IsTimeModified() ? 'red' : 'black' }"></td>
+								<td class="calendarTable-right" style="word-wrap:break-word; width:100px;" data-bind="visible: !IsPartialResults(), text: VisitingTeamName"></td>
+								<td style="word-wrap:break-word; width:60px;" data-bind="visible: !IsPartialResults(), html: GameResultFormattedHtml"></td>
+								<td class="calendarTable-left" style="word-wrap:break-word; width:100px;" data-bind="visible: !IsPartialResults(), text: HomeTeamName"></td>
+
+								<td style="word-wrap:break-word; width:400px;" colspan="6" data-bind="visible: IsPartialResults(), text: GameLiveScoresDisplay, style: { color: IsPartialResults() ? 'red' : 'black' }"></td>
+
+								<td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+								<td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: GameLocationFormatted, style: { color: IsLocationModified() ? 'red' : 'black' }"></td>
+								<td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastTVInSchedule, html: BroadcastTVFormatted"></td>
+								<td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastRadioInSchedule, html: BroadcastRadioFormatted"></td>
+								<td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastWebInSchedule, html: BroadcastWebFormatted"></td>
+							</tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div style="margin-top:10px" data-bind="visible: ShowGamesUsingWeekFormat">
+                    <table id="regularSeasonWeeksTable" class="table table-condensed table-bordered calendarTable">
+                        <thead>
+                            <tr>
+                                <th colspan="16" class="title calendarTable-left"><span data-bind="text: RegularSeasonCalendarName"></span></th>
+                            </tr>
+                        </thead>
+                        <tbody data-bind="foreach: LeagueWeeks">
+                            <tr data-bind="attr: { 'id': LeagueWeekId }" style="margin-bottom: 10px; border-bottom: none;">
+                                <td class="calendarTable-left" style="margin-bottom: 0px; border-bottom: none; padding-bottom: 0px; font-weight: bold; font-size: 11px; vertical-align: middle;"><span style="padding-left: 3px;" data-bind="text: WeekDescription" /></td>
+                            </tr>
+                            <tr style="border-top: none; margin-top: 5px; margin-bottom: 10px;">
+                                <td style="border-top: none;">
+                                    <table class="table table-condensed table-striped table-bordered table-hover calendarTable" style="margin-bottom: 2px;">
+                                        <thead>
+											<tr>
+												<th class="header" style="font-size: 11px; width: 10px; vertical-align: middle;">#</th>
+												<th class="header" style="font-size: 11px; vertical-align: middle;">&nbsp;&nbsp;&nbsp;</th>
+												<th class="header" style="font-size: 11px; vertical-align: middle;">Date</th>
+												<th class="header" style="font-size: 11px; vertical-align: middle;">Heure</th>
+												<th class="header" style="font-size: 11px; vertical-align: middle;">Visiteurs</th>
+												<th class="header" style="font-size: 11px; vertical-align: middle;">Résultats</th>
+												<th class="header" style="font-size: 11px; vertical-align: middle;">Receveurs</th>
+												<th class="header" data-bind="visible: $root.ShowEthicPoints" style="font-size: 11px; vertical-align: middle;">Éthique</th>
+												<th class="header" style="font-size: 11px; vertical-align: middle;" colspan="2">Endroit</th>
+												<th class="header" data-bind="visible: $root.ShowMediaBroadcastTVInScheduleReg" style="font-size: 11px; vertical-align: middle;">TV</th>
+												<th class="header" data-bind="visible: $root.ShowMediaBroadcastRadioInScheduleReg" style="font-size: 11px; vertical-align: middle;">Radio</th>
+												<th class="header" data-bind="visible: $root.ShowMediaBroadcastWebInScheduleReg" style="font-size: 11px; vertical-align: middle;">Web</th>
+											</tr>
+                                        </thead>
+                                        <tbody data-bind="foreach: WeeklyGames">
+											<tr data-bind="attr: { 'id': GameId }, style: { color: IsDeleted() ? 'pink' : GameIncludesEjections() ? 'red' : 'black' }">
+												<td style="word-wrap:break-word; width:10px; font-size: 11px; vertical-align: middle;" data-bind="visible: !ShowDocumentURL_RseqProv(), text: No"></td>
+												<td style="word-wrap:normal;     width:60px; font-size: 11px; vertical-align: middle;" data-bind="visible: ShowDocumentURL_RseqProv"><a data-bind="attr: { href: DocumentURL }, html: NoFormattedHtml" target="_blank" href="" /></td>
+
+												<td style="word-wrap:break-word; width:20px;" data-bind="visible: !IsPartialResults(), text: GameDayOfWeek, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+												<td style="word-wrap:break-word; width:60px;" data-bind="visible: !IsPartialResults(), text: GameDateFormatted, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+												<td style="word-wrap:break-word; width:60px;" data-bind="visible: !IsPartialResults(), text: GameTimeFormatted, style: { color: IsTimeModified() ? 'red' : 'black' }"></td>
+												<td class="calendarTable-right" style="word-wrap:break-word; width:100px;" data-bind="visible: !IsPartialResults(), text: VisitingTeamName"></td>
+												<td style="word-wrap:break-word; width:60px; font-size:11px; vertical-align: middle;" data-bind="visible: !IsPartialResults() && !ShowDocumentURL(), html: GameResultFormattedHtml"></td>
+												<td style="word-wrap:normal;     width:60px; font-size:11px; vertical-align: middle;" data-bind="visible: !IsPartialResults() && ShowDocumentURL"><a data-bind="attr: { href: DocumentURL }, html: GameResultFormatted" target="_blank" href="" /></td>
+												<td class="calendarTable-left" style="word-wrap:break-word; width:100px;" data-bind="visible: !IsPartialResults(), text: HomeTeamName"></td>
+
+												<td style="word-wrap:break-word; width:400px;" colspan="6" data-bind="visible: IsPartialResults(), text: GameLiveScoresDisplay, style: { color: IsPartialResults() ? 'red' : 'black' }"></td>
+
+												<td style="word-wrap:break-word; width:60px; font-size: 11px; vertical-align: middle;" data-bind="visible: ShowEthicPoints, text: GameEthicPointsFormatted"></td>
+												<td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+												<td class="gamesTable-left" style="border-left-style: none; word-wrap:break-word; width:100px; font-size: 11px; vertical-align: middle; text-align: left;" data-bind="text: GameLocationFormatted, style: { color: GameIncludesEjections() ? 'red' : IsLocationModified() ? 'red' : 'black' }"></td>
+												<td style="word-wrap:break-word; width:100px; font-size: 11px; vertical-align: middle;" data-bind="visible: ShowMediaBroadcastTVInSchedule, html: BroadcastTVFormatted"></td>
+												<td style="word-wrap:break-word; width:100px; font-size: 11px; vertical-align: middle;" data-bind="visible: ShowMediaBroadcastRadioInSchedule, html: BroadcastRadioFormatted"></td>
+												<td style="word-wrap:break-word; width:100px; font-size: 11px; vertical-align: middle;" data-bind="visible: ShowMediaBroadcastWebInSchedule, html: BroadcastWebFormatted"></td>
+											</tr>
+                                        </tbody>
+                                    </table>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+		        <table style="width:100%" data-bind="visible: ShowVolleyballTournements">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+                <table id="volleyballTournementsTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" data-bind="visible: ShowVolleyballTournements">
+                    <thead>
+                        <tr>
+                            <th colspan="9" class="title calendarTable-left "><span data-bind="text: VolleyballTournementsCalendarName"></span></th>
+                        </tr>
+                        <tr>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Section</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2" >Endroit</th>
+                        </tr>
+                    </thead>
+                    <tbody data-bind="foreach: VolleyballTournements">
+                        <tr data-bind="attr: { 'id': LeagueVolleyballTournementSectionId }">
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: No"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="html: TournementNameDiffusionHtml"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: TournementDayOfWeek"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: TournementDateFormatted"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: TournementTimeFormatted"></td>
+                            <td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+                            <td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: TournementLocationFormatted"></td>
+                        </tr>
+                    </tbody>
+                </table>
+		        <table style="width:100%" data-bind="visible: ShowVolleyballChampD2PreliminaryRoundStandings">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+                <table id="volleyballChampD2PreliminaryRoundStandingsTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" data-bind="visible: ShowVolleyballChampD2PreliminaryRoundStandings">
+                    <thead>
+                        <tr>
+                            <th colspan="9" class="title calendarTable-left "><span data-bind="text: VolleyballChampD2PreliminaryRoundStandingsName"></span></th>
+                        </tr>
+                        <tr>
+                            <th>Position</th>
+                            <th class="calendarTable-left">Équipe</th>
+                            <th>SJ</th>
+                            <th>SG</th>
+                            <th>SP</th>
+                            <th>PP</th>
+                            <th>PC</th>
+                            <th>±</th>
+                            <th>PTS</th>
+                        </tr>
+                    </thead>
+                    <tbody data-bind="foreach: ChampionshipD2SectionStandings">
+                        <tr data-bind="attr: { 'id': LeagueDivision2ChampionshipSectionStandingsId }">
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: SectionNamePosition"></td>
+                            <td class="calendarTable-left" style="word-wrap:break-word; width:60px;" data-bind="text: TeamName"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: SetPlayed"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: SetWins"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: SetLosses"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: PointsFor"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: PointsAgaints"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: PlusMinus"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: LeaguePoints"></td>
+                        </tr>
+                    </tbody>
+                </table>
+		        <table style="width:100%" data-bind="visible: ShowPostSeasonCalendar">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="postSeasonCalendarTableTitle" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowPostSeasonCalendar">
+			        <thead>
+				        <tr>
+					        <th class="title calendarTable-left"><span data-bind="text: PostSeasonCalendarName"></span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="postSeasonCalendarTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowPostSeasonCalendar">
+			        <thead>
+				        <tr style="border-bottom: 1px solid">
+					        <th data-bind="visible: ShowPostSeasonCalendarDescriptionColumn, css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Visiteur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Résultat</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Receveur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2" >Endroit</th>
+					        <th data-bind="visible: ShowMediaBroadcastTVInSchedulePost, css: { headerOtherRegions: Region() < 15 }">TV</th>
+					        <th data-bind="visible: ShowMediaBroadcastRadioInSchedulePost, css: { headerOtherRegions: Region() < 15 }">Radio</th>
+					        <th data-bind="visible: ShowMediaBroadcastWebInSchedulePost, css: { headerOtherRegions: Region() < 15 }">Web</th>
+				        </tr>
+			        </thead>
+			        <tbody data-bind="foreach: PostSeasonGames">
+				        <tr data-bind="attr: { 'id': GameId }">
+					        <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowDescription, text: Description"></td>
+<!--					        <td style="word-wrap:break-word; width:60px;" data-bind="text: No"></td>-->
+                            <td style="word-wrap:break-word; width:60px;" data-bind="visible: !ShowDocumentURL_RseqProv(), text: No"></td>
+                            <td style="word-wrap:normal;     width:60px;" data-bind="visible: ShowDocumentURL_RseqProv"><a data-bind="    attr: { href: DocumentURL }, html: NoFormattedHtml" target="_blank" href="" /></td>
+					        <td style="word-wrap:break-word; width:20px;" data-bind="text: GameDayOfWeek, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameDateFormatted, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameTimeFormatted, style: { color: IsTimeModified() ? 'red' : 'black' }"></td>
+					        <td class = "calendarTable-right" style="word-wrap:break-word; width:100px;" data-bind="text: VisitingTeamName"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="html: GameResultFormattedHtml"></td>
+					        <td class="calendarTable-left" style="word-wrap:break-word; width:100px;" data-bind="text: HomeTeamName"></td>
+					        <td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+					        <td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: GameLocationFormatted, style: { color: IsLocationModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastTVInSchedule, html: BroadcastTVFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastRadioInSchedule, html: BroadcastRadioFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastWebInSchedule, html: BroadcastWebFormatted"></td>
+				        </tr>
+			        </tbody>
+		        </table>
+		        <table style="width:100%" data-bind="visible: ShowVolleyballPostSeasonTournements">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+                <table id="volleyballPostSeasonTournementsTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" data-bind="visible: ShowVolleyballPostSeasonTournements">
+                    <thead>
+                        <tr>
+                            <th colspan="9" class="title calendarTable-left "><span data-bind="text: VolleyballPostSeasonTournementsCalendarName"></span></th>
+                        </tr>
+                        <tr>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Section</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2" >Endroit</th>
+                        </tr>
+                    </thead>
+                    <tbody data-bind="foreach: VolleyballPostSeasonTournements">
+                        <tr data-bind="attr: { 'id': LeagueVolleyballTournementSectionId }">
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: No"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="html: TournementNameDiffusionHtml"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: TournementDayOfWeek"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: TournementDateFormatted"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: TournementTimeFormatted"></td>
+                            <td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+                            <td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: TournementLocationFormatted"></td>
+                        </tr>
+                    </tbody>
+                </table>
+		        <table style="width:100%" data-bind="visible: ShowConferenceChampionshipCalendar">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="conferenceChampionshipSeasonCalendarTableTitle" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowConferenceChampionshipCalendar">
+			        <thead>
+				        <tr>
+					        <th class="title calendarTable-left"><span data-bind="text: ConferenceChampionshipCalendarName"></span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="conferenceChampionshipSeasonCalendarTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowConferenceChampionshipCalendar">
+			        <thead>
+				        <tr style="border-bottom: 1px solid">
+					        <th data-bind="visible: ShowConferenceChampionshipCalendarDescriptionColumn, css: { headerOtherRegions: Region() < 15 }"">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Visiteur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Résultat</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Receveur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2" >Endroit</th>
+					        <th data-bind="visible: ShowMediaBroadcastTVInScheduleChamp, css: { headerOtherRegions: Region() < 15 }"">TV</th>
+					        <th data-bind="visible: ShowMediaBroadcastRadioInScheduleChamp, css: { headerOtherRegions: Region() < 15 }"">Radio</th>
+					        <th data-bind="visible: ShowMediaBroadcastWebInScheduleChamp, css: { headerOtherRegions: Region() < 15 }"">Web</th>
+				        </tr>
+			        </thead>
+			        <tbody data-bind="foreach: ConferenceChampionshipGames">
+				        <tr data-bind="attr: { 'id': GameId }">
+					        <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowDescription, text: Description"></td>
+<!--					        <td style="word-wrap:break-word; width:60px;" data-bind="text: No"></td>-->
+                            <td style="word-wrap:break-word; width:60px;" data-bind="visible: !ShowDocumentURL_RseqProv(), text: No"></td>
+                            <td style="word-wrap:normal;     width:60px;" data-bind="visible: ShowDocumentURL_RseqProv"><a data-bind="    attr: { href: DocumentURL }, html: NoFormattedHtml" target="_blank" href="" /></td>
+					        <td style="word-wrap:break-word; width:20px;" data-bind="text: GameDayOfWeek, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameDateFormatted, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameTimeFormatted, style: { color: IsTimeModified() ? 'red' : 'black' }"></td>
+					        <td class = "calendarTable-right" style="word-wrap:break-word; width:100px;" data-bind="text: VisitingTeamName"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="html: GameResultFormattedHtml"></td>
+					        <td class="calendarTable-left" style="word-wrap:break-word; width:100px;" data-bind="text: HomeTeamName"></td>
+					        <td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+					        <td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: GameLocationFormatted, style: { color: IsLocationModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastTVInSchedule, html: BroadcastTVFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastRadioInSchedule, html: BroadcastRadioFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastWebInSchedule, html: BroadcastWebFormatted"></td>
+				        </tr>
+			        </tbody>
+		        </table>
+		        <table style="width:100%" data-bind="visible: ShowVolleyballConferenceChampionshipTournements">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+                <table id="volleyballConferenceChampionshipTournementsTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" data-bind="visible: ShowVolleyballConferenceChampionshipTournements">
+                    <thead>
+                        <tr>
+                            <th colspan="9" class="title calendarTable-left "><span data-bind="text: VolleyballConferenceChampionshipTournementsCalendarName"></span></th>
+                        </tr>
+                        <tr>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Section</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2" >Endroit</th>
+                        </tr>
+                    </thead>
+                    <tbody data-bind="foreach: VolleyballConferenceChampionshipTournements">
+                        <tr data-bind="attr: { 'id': LeagueVolleyballTournementSectionId }">
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: No"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="html: TournementNameDiffusionHtml"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: TournementDayOfWeek"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: TournementDateFormatted"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: TournementTimeFormatted"></td>
+                            <td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+                            <td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: TournementLocationFormatted"></td>
+                        </tr>
+                    </tbody>
+                </table>
+		        <table style="width:100%" data-bind="visible: ShowChampionshipCalendar">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="championshipSeasonCalendarTableTitle" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowChampionshipCalendar">
+			        <thead>
+				        <tr>
+					        <th class="title calendarTable-left"><span data-bind="text: ChampionshipCalendarName"></span></th>
+				        </tr>
+			        </thead>
+		        </table>
+		        <table id="championshipSeasonCalendarTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" style="width:100%" data-bind="visible: ShowChampionshipCalendar">
+			        <thead>
+				        <tr style="border-bottom: 1px solid">
+					        <th data-bind="visible: ShowChampionshipCalendarDescriptionColumn, css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Visiteur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Résultat</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }">Receveur</th>
+					        <th data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2" >Endroit</th>
+					        <th data-bind="visible: ShowMediaBroadcastTVInScheduleChamp, css: { headerOtherRegions: Region() < 15 }">TV</th>
+					        <th data-bind="visible: ShowMediaBroadcastRadioInScheduleChamp, css: { headerOtherRegions: Region() < 15 }">Radio</th>
+					        <th data-bind="visible: ShowMediaBroadcastWebInScheduleChamp, css: { headerOtherRegions: Region() < 15 }">Web</th>
+				        </tr>
+			        </thead>
+			        <tbody data-bind="foreach: ChampionshipGames">
+				        <tr data-bind="attr: { 'id': GameId }">
+					        <td style="word-wrap:break-word; width:20px;" data-bind="visible: ShowDescription, text: Description"></td>
+<!--					        <td style="word-wrap:break-word; width:60px;" data-bind="text: No"></td>-->
+                            <td style="word-wrap:break-word; width:60px;" data-bind="visible: !ShowDocumentURL_RseqProv(), text: No"></td>
+                            <td style="word-wrap:normal;     width:60px;" data-bind="visible: ShowDocumentURL_RseqProv"><a data-bind="    attr: { href: DocumentURL }, html: NoFormattedHtml" target="_blank" href="" /></td>
+					        <td style="word-wrap:break-word; width:20px;" data-bind="text: GameDayOfWeek, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameDateFormatted, style: { color: IsDateModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="text: GameTimeFormatted, style: { color: IsTimeModified() ? 'red' : 'black' }"></td>
+					        <td class = "calendarTable-right" style="word-wrap:break-word; width:100px;" data-bind="text: VisitingTeamName"></td>
+					        <td style="word-wrap:break-word; width:60px;" data-bind="html: GameResultFormattedHtml"></td>
+					        <td class="calendarTable-left" style="word-wrap:break-word; width:100px;" data-bind="text: HomeTeamName"></td>
+					        <td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+					        <td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: GameLocationFormatted, style: { color: IsLocationModified() ? 'red' : 'black' }"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastTVInSchedule, html: BroadcastTVFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastRadioInSchedule, html: BroadcastRadioFormatted"></td>
+					        <td style="word-wrap:break-word; width:100px;" data-bind="visible: ShowMediaBroadcastWebInSchedule, html: BroadcastWebFormatted"></td>
+				        </tr>
+			        </tbody>
+		        </table>
+		        <table style="width:100%" data-bind="visible: ShowVolleyballChampionshipTournements">
+			        <thead>
+				        <tr>
+					        <th><span>&nbsp;</span></th>
+				        </tr>
+			        </thead>
+		        </table>
+                <table id="volleyballChampionshipTournementsTable" class="table table-condensed table-striped table-bordered table-hover calendarTable" data-bind="visible: ShowVolleyballChampionshipTournements">
+                    <thead>
+                        <tr>
+                            <th colspan="9" class="title calendarTable-left "><span data-bind="text: VolleyballChampionshipTournementsCalendarName"></span></th>
+                        </tr>
+                        <tr>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">#</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Section</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">&nbsp;&nbsp;&nbsp;</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }">Heure</th>
+                            <th data-bind="css: { headerOtherRegions: Region() < 15 }" colspan="2" >Endroit</th>
+                        </tr>
+                    </thead>
+                    <tbody data-bind="foreach: VolleyballChampionshipTournements">
+                        <tr data-bind="attr: { 'id': LeagueVolleyballTournementSectionId }">
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: No"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="html: TournementNameDiffusionHtml"></td>
+                            <td style="word-wrap:break-word; width:20px;" data-bind="text: TournementDayOfWeek"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: TournementDateFormatted"></td>
+                            <td style="word-wrap:break-word; width:60px;" data-bind="text: TournementTimeFormatted"></td>
+                            <td style="word-wrap:break-word; width:12px; border-right:none;"><a class="mapLink" target="_blank" data-bind="visible: ShowMapUrl, attr: { href: MapUrl }"><img src='https://diffusion.rseq.ca/Images/googleMapsIcon2.png'></a></td>
+                            <td class="calendarTable-left" style="border-left-style: none; word-wrap:break-word; width:100px;" data-bind="text: TournementLocationFormatted"></td>
+                        </tr>
+                    </tbody>
+                </table>
+		        <div data-bind="visible: ShowCrossCountryStats">
+                    <table id="leagueCrossCountryStatsTable" class="table table-condensed table-striped table-bordered table-hover standingsTable">
+                        <thead>
+                            <tr>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Position</th>
+                                <th class="standingsTable-left header" data-bind="css: { headerOtherRegions: Region() < 15 }">Équipe</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Dossard</th>
+                                <th class="standingsTable-left header" data-bind="css: { headerOtherRegions: Region() < 15 }">Athlète</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Temps</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Pas terminé</th>
+                                <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Disqualifié</th>
+                            </tr>
+                        </thead>
+                        <tbody data-bind="foreach: LeagueCrossCountryStats">
+                            <tr data-bind="attr: { 'id': AthleteId }">
+                                <td class="standingsTable-center" style="word-wrap:break-word; width:50px;" data-bind="text: CrossCountryRacePositionFormatted"></td>
+                                <td class="standingsTable-left" style="word-wrap:break-word; width:50px;" data-bind="text: TeamName"></td>
+                                <td class="standingsTable-center" style="word-wrap:break-word; width:50px;" data-bind="text: CrossCountryBibNumberFormatted"></td>
+                                <td class="standingsTable-left" style="word-wrap:break-word; width:50px;" data-bind="text: FullName"></td>
+                                <td class="standingsTable-center" style="word-wrap:break-word; width:70px;" data-bind="text: CrossCountryActualPerformanceFormatted"></td>
+                                <td class="standingsTable-center"><input type="checkbox" style="width:20px;" data-bind="checked: CrossCountryDidNotFinish" disabled></td>
+                                <td class="standingsTable-center"><input type="checkbox" style="width:20px;" data-bind="checked: CrossCountryDisqualified" disabled></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div data-bind="visible: ShowSwimmingParams">
+			        <table id="leagueSwimmingStatsTable" class="table table-condensed table-striped table-bordered table-hover standingsTable">
+				        <thead>
+					        <tr>
+						        <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Date</th>
+						        <th class="standingsTable-left header" data-bind="css: { headerOtherRegions: Region() < 15 }" >Événement</th>
+						        <th class="standingsTable-left header" data-bind="css: { headerOtherRegions: Region() < 15 }">Épreuve</th>
+						        <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }" >Rang</th>
+						        <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Athlète</th>
+						        <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Équipe</th>
+						        <th class="header" data-bind="css: { headerOtherRegions: Region() < 15 }">Temps</th>
+					        </tr>
+				        </thead>
+				        <tbody data-bind="foreach: SwimmingPerformanceHistory">
+					        <tr data-bind="attr: { 'id': AthleteId }">
+                                <td class="standingsTable-center" data-bind="text: GenericMeetDateFormatted"></td>
+                                <td class="standingsTable-left" data-bind="text: GenericMeetName"></td>
+                                <td class="standingsTable-left" data-bind="text: SwimmingEventType"></td>
+                                <td data-bind="text: SwimmingRacePositionFormatted"></td>
+                                <td class="standingsTable-left" data-bind="text: AthleteFullName"></td>
+                                <td data-bind="text: SchoolCode"></td>
+                                <td style="text-align:right; padding-right: 20px;" data-bind="text: SwimmingActualPerformanceFormatted"></td>
+					        </tr>
+				        </tbody>
+                    </table>
+                </div>
+                <table style="width:100%" data-bind="visible: ShowLeagueDraw">
+                    <thead>
+                        <tr>
+                            <th><span>&nbsp;</span></th>
+                        </tr>
+                    </thead>
+                </table>
+                <table class="table table-condensed table-striped table-bordered table-hover calendarTable" data-bind="visible: ShowLeagueDraw">
+                    <thead>
+                        <tr>
+                            <th class="title calendarTable-left "><span>Consultez le visuel du championnat</span></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="calendarTable-left" style="word-wrap:break-word; line-height: 30px;" data-bind="html: LeagueDrawHtml"></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+
+
+
+
+                <footer class="footer">
+                    <table style="width:100%">
+                        <tr>
+                            <td style="text-align:left"><span>©2013-<span data-bind="text: TrademarkYear"></span> - Réseau du sport étudiant du Québec - RSEQ - <a href="https://rseq.ca/" target="_blank">rseq.ca</a> Tous droits réservés | <a href="https://rseq.ca/legal/" target="_blank">Légal</a></span></span></td>
+                            <td style="text-align:right"><span>Collaboration spéciale <a href="https://www.sampi.ca/" target="_blank">www.sampi.ca</a></span></td>
+                        </tr>
+                    </table>
+                </footer>
+            </form>
+        </div>
+    </body>
+    <script>
+        window.onload = function () {
+            $.getJSON("https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f", function (result) {
+                if (result !== null) {
+                    // bind data
+                    var _model = ko.mapping.fromJS(result);
+                    ko.applyBindings(_model);
+                    $("#tieBreakingDecision").val(_model.TieBreakingDecision());
+                    var e = document.getElementById('globalForm');
+                    e.style.display = 'block';
+                }
+            });
+        }
+    </script>
+</html> 
+
+

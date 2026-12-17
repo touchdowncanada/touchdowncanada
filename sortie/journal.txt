@@ -178,3 +178,41 @@
   "error": "<HTTPError 403: 'Forbidden'>"
  }
 ]
+[
+ {
+  "name": "s1-league-d1.json",
+  "url": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f",
+  "final": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f",
+  "status": 200,
+  "type": "application/json; charset=utf-8",
+  "bytes": 2377490,
+  "s": 0.5
+ },
+ {
+  "name": "diff-league-d1.html",
+  "url": "https://diffusion.rseq.ca/Default.aspx?Type=League&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f",
+  "final": "https://diffusion.rseq.ca/Default?Type=League&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 100322,
+  "s": 0.4
+ },
+ {
+  "name": "rsequ-index.html",
+  "url": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/index.html",
+  "final": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/index.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 79341,
+  "s": 0.1
+ },
+ {
+  "name": "rsequ-match.html",
+  "url": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/match.html",
+  "final": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/match.html",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 67312,
+  "s": 0.1
+ }
+]

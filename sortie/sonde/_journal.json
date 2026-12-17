@@ -1,80 +1,38 @@
 [
  {
-  "name": "s1-game.json",
-  "url": "https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=451edf4e-1884-4e77-93d0-1a8df5a5cea7",
-  "final": "https://s1.rseq.ca/api/GameApi/GetGameDiffusion/?gameId=451edf4e-1884-4e77-93d0-1a8df5a5cea7",
+  "name": "s1-league-d1.json",
+  "url": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f",
+  "final": "https://s1.rseq.ca/api/LeagueApi/GetLeagueDiffusion/?leagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f",
   "status": 200,
   "type": "application/json; charset=utf-8",
-  "bytes": 780310,
-  "s": 1.7
+  "bytes": 2377490,
+  "s": 0.5
  },
  {
-  "name": "s1-app.js",
-  "url": "https://s1.rseq.ca/bundles/app?v=K-b_mMk79NTGM8ehWGcu5GBbcse_gYcsVCFjo8aBHQc1",
-  "final": "https://s1.rseq.ca/bundles/app?v=K-b_mMk79NTGM8ehWGcu5GBbcse_gYcsVCFjo8aBHQc1",
+  "name": "diff-league-d1.html",
+  "url": "https://diffusion.rseq.ca/Default.aspx?Type=League&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f",
+  "final": "https://diffusion.rseq.ca/Default?Type=League&LeagueId=357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f",
   "status": 200,
-  "type": "text/javascript; charset=utf-8",
-  "bytes": 1968515,
-  "s": 2.5
+  "type": "text/html; charset=utf-8",
+  "bytes": 100322,
+  "s": 0.4
  },
  {
-  "name": "s1-robots.txt",
-  "url": "https://s1.rseq.ca/robots.txt",
-  "error": "<HTTPError 404: 'Not Found'>"
- },
- {
-  "name": "rsequ-compilation.js",
-  "url": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/compilation.js",
-  "final": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/compilation.js",
+  "name": "rsequ-index.html",
+  "url": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/index.html",
+  "final": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/index.html",
   "status": 200,
-  "type": "application/javascript; charset=utf-8",
-  "bytes": 47872,
+  "type": "text/html; charset=utf-8",
+  "bytes": 79341,
   "s": 0.1
  },
  {
-  "name": "rsequ-commun.js",
-  "url": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/commun.js",
-  "final": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/commun.js",
-  "status": 200,
-  "type": "application/javascript; charset=utf-8",
-  "bytes": 19995,
-  "s": 0.2
- },
- {
-  "name": "rsequ-robots.txt",
-  "url": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/robots.txt",
-  "error": "<HTTPError 404: 'Not Found'>"
- },
- {
-  "name": "sidearm-box-8947.html",
-  "url": "https://bearsandpandas.ca/sports/football/stats/2026/university-of-british-columbia/boxscore/8947",
-  "final": "https://bearsandpandas.ca/sports/football/stats/2026/university-of-british-columbia/boxscore/8947",
+  "name": "rsequ-match.html",
+  "url": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/match.html",
+  "final": "https://rseq-stats-universitaire-football-stats-2026.vercel.app/match.html",
   "status": 200,
   "type": "text/html; charset=utf-8",
-  "bytes": 1224132,
-  "s": 1.7
- },
- {
-  "name": "sidearm-robots.txt",
-  "url": "https://bearsandpandas.ca/robots.txt",
-  "final": "https://bearsandpandas.ca/robots.txt",
-  "status": 200,
-  "type": "text/plain; charset=utf-8",
-  "bytes": 6001,
-  "s": 0.2
- },
- {
-  "name": "windsor-schedule.html",
-  "url": "https://golancers.ca/sports/football/schedule/2026",
-  "final": "https://golancers.ca/sports/football/schedule/2026",
-  "status": 200,
-  "type": "text/html; charset=utf-8",
-  "bytes": 574419,
-  "s": 2.3
- },
- {
-  "name": "usp-robots.txt",
-  "url": "https://en.usports.ca/robots.txt",
-  "error": "<HTTPError 403: 'Forbidden'>"
+  "bytes": 67312,
+  "s": 0.1
  }
 ]
