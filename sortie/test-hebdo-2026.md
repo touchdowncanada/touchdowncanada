@@ -1,4 +1,4 @@
-# Test du programme hebdomadaire — saison 2026 rejouée (375 s)
+# Test du programme hebdomadaire — saison 2026 rejouée (379 s)
 
 ## Matchs
 - site 2026 : 273 ; reconstruits : 273 ; communs : 269
@@ -9,38 +9,38 @@
   - U-OUA-2026-09-26-waterloo-guelph hs: site=47 nous=44
 
 ## Joueurs
-- site : 4599 ; reconstruits : 4637 ; nouveaux identifiants : 38
+- site : 4599 ; reconstruits : 4678 ; nouveaux identifiants : 79
 - C autres : 14
 - C identiques : 688
 - C plaqués totaux (règle ½) ou matchs joués seulement : 1431
 - U autres : 344
 - U identiques : 1767
 - U plaqués totaux (règle ½) ou matchs joués seulement : 355
-  - york-tarique-moodie: site={'gp': 7, 'd_solo': 5, 'd_ast': 8, 'd_tot': 9, 'd_tfl': 0.5} nous={'gp': 7, 'd_solo': 6, 'd_tot': 10, 'd_tfl': 1.5, 'd_ast': 8}
-  - laurier-zidain-allen: site={'gp': 6, 'ru_a': 2, 'ru_y': 41, 'ru_td': 1, 'ru_lg': 21, 'd_solo': 7, 'd_ast': 5, 'd_tot': 9.5, 'd_tfl': 2, 'pts': 6} nous={'gp': 7, 'd_ast': 6, 'd_tot': 11, 'd_solo': 8, 'd_tfl': 2, 'ru_a': 2, 'ru_y': 41, 'ru_td': 1, 'ru_lg': 21, 'pts': 6}
-  - calgary-sam-opanubi: site={'gp': 5, 'd_solo': 2, 'd_tot': 2} nous={'gp': 2, 'd_solo': 2, 'd_ast': 1, 'd_tot': 2.5}
-  - mcmaster-ryan-broome: site={'gp': 9, 'd_solo': 22, 'd_ast': 12, 'd_tot': 34, 'd_tfl': 9, 'd_sk': 8, 'd_ff': 2, 'd_fr': 1} nous={'gp': 9, 'd_solo': 21, 'd_tot': 27, 'd_tfl': 8, 'd_sk': 7, 'd_ff': 2, 'd_ast': 12, 'd_fr': 1}
-  - montreal-g-mulenda-st-pierre: site={'gp': 8, 'ru_a': 43, 'ru_y': 160, 'ru_td': 2, 'ru_lg': 15, 're_n': 1, 'd_solo': 2, 'd_tot': 2, 'kr_n': 1, 'kr_y': 23, 'pts': 12} nous={'gp': 9, 'ru_a': 48, 'ru_y': 210, 'ru_lg': 33, 're_n': 1, 'd_solo': 2, 'd_tot': 2, 'ru_td': 2, 'kr_n': 1, 'kr_y': 23, 'pts': 12}
-  - ottawa-justice-greco: site={'gp': 6, 'd_solo': 2, 'd_ast': 5, 'd_tot': 4.5, 'kr_n': 1, 'kr_y': 1} nous={'gp': 6, 'd_ast': 4, 'd_tot': 4, 'kr_n': 1, 'kr_y': 1, 'd_solo': 2}
+  - carleton-nash-macdonald: site={'gp': 4, 're_n': 19, 're_y': 352, 're_lg': 56} nous={'gp': 4, 're_n': 18, 're_y': 349, 're_lg': 56}
+  - carleton-brody-burke: site={'gp': 3, 'd_solo': 4, 'd_ast': 2, 'd_tot': 5, 'd_pd': 2, 'd_ff': 1} nous={'gp': 4, 'd_ast': 4, 'd_tot': 7, 'd_solo': 5, 'd_pd': 2, 'd_ff': 1}
+  - calgary-max-williston: site={'gp': 8, 're_n': 2, 're_y': 12, 're_lg': 7, 'd_solo': 2, 'd_tot': 2} nous={'gp': 4, 're_n': 2, 're_y': 12, 're_lg': 7, 'd_solo': 3, 'd_tot': 3}
+  - carleton-jordan-williams: site={'gp': 1, 'd_ast': 1, 'd_tot': 0.5} nous={'gp': 2, 'd_ast': 1, 'd_tot': 1.5, 'd_solo': 1}
+  - montreal-l-d-bertet: site={'gp': 2, 'ru_a': 11, 'ru_y': 84, 'ru_lg': 16, 're_n': 4, 're_y': 37, 're_lg': 20, 'd_solo': 1, 'd_tot': 1, 'kr_n': 1, 'kr_y': 23} nous={}
+  - bishops-c-chemali: site={'gp': 1, 'd_solo': 1, 'd_tot': 1} nous={}
+  - ottawa-connor-johnston: site={'gp': 6, 'd_solo': 2, 'd_ast': 6, 'd_tot': 5, 'd_tfl': 1.5, 'd_sk': 1, 'd_pd': 1} nous={'gp': 7, 'd_solo': 2, 'd_tot': 6.5, 'd_ast': 9, 'd_pd': 1, 'd_tfl': 0.5}
+  - saskatchewan-carlos-teklu: site={'gp': 8, 'd_solo': 9, 'd_ast': 9, 'd_tot': 13.5, 'd_tfl': 1, 'd_sk': 1} nous={'gp': 7, 'd_solo': 9, 'd_ast': 9, 'd_tot': 13.5, 'd_tfl': 1, 'd_sk': 1, 'd_fr': 1}
+  - calgary-ira-hozack: site={'gp': 8, 'd_solo': 2, 'd_tot': 2, 'k_fgm': 2, 'k_fga': 3, 'k_lg': 34, 'k_patm': 4, 'k_pata': 4, 'p_n': 61, 'p_y': 2429, 'p_lg': 58, 'ko_n': 6, 'ko_y': 343, 'pts': 10} nous={'gp': 8, 'd_solo': 2, 'd_tot': 2, 'p_n': 62, 'p_y': 2462, 'p_lg': 58, 'k_fga': 2, 'k_fgm': 2, 'k_lg': 34, 'ko_n': 6, 'ko_y': 343, 'k_pata': 4, 'k_patm': 4, 'pts': 10}
+  - montreal-sammy-joe-sudah: site={'gp': 5, 'd_solo': 5, 'd_ast': 7, 'd_tot': 8.5} nous={'gp': 7, 'd_solo': 8, 'd_ast': 10, 'd_tot': 13, 'd_tfl': 1}
+  - queens-benjamin-falkowsky: site={'gp': 9, 're_n': 27, 're_y': 470, 're_td': 3, 're_lg': 58, 'd_solo': 1, 'd_tot': 1, 'pr_n': 14, 'pr_y': 122, 'pts': 18} nous={'gp': 6, 're_n': 16, 're_y': 287, 're_td': 2, 're_lg': 58, 'pr_n': 12, 'pr_y': 112, 'd_solo': 1, 'd_tot': 1, 'pts': 12}
+  - ottawa-haiden-weir: site={'gp': 1, 'd_solo': 2, 'd_tot': 2} nous={'gp': 1, 'd_solo': 3, 'd_tot': 3}
   - laurier-bobby-tsilogianis: site={'gp': 3, 'd_solo': 2, 'd_ast': 2, 'd_tot': 3} nous={'gp': 4, 'd_solo': 4, 'd_tot': 5, 'd_ast': 2}
-  - ottawa-s-camara: site={'gp': 8, 'ru_a': 138, 'ru_y': 828, 'ru_td': 4, 'ru_lg': 61, 're_n': 22, 're_y': 251, 're_lg': 45, 'pts': 24} nous={'gp': 9, 'ru_a': 152, 'ru_y': 894, 'ru_lg': 61, 're_n': 26, 're_y': 247, 're_lg': 27, 'ru_td': 4, 'pts': 24}
-  - carleton-stavros-lianos: site={'gp': 8, 're_n': 17, 're_y': 206, 're_lg': 24} nous={'gp': 7, 're_n': 17, 're_y': 219, 're_lg': 24, 'd_fr': 1}
-  - laurier-samuel-levasseur: site={'gp': 2, 'd_solo': 2, 'd_tot': 2} nous={'gp': 3, 'd_solo': 3, 'd_tot': 4, 'd_ast': 2}
-  - laval-christopher-st-hilaire: site={'gp': 10, 'd_solo': 20, 'd_ast': 20, 'd_tot': 30, 'd_tfl': 1, 'd_sk': 0.5} nous={'gp': 8, 'd_solo': 15, 'd_ast': 14, 'd_tot': 22, 'd_tfl': 1}
-  - laval-thomas-allain: site={} nous={'gp': 4, 'd_ast': 3, 'd_tot': 6.5, 'd_solo': 5, 'd_tfl': 1.5, 'd_sk': 0.5}
-  - montreal-raphael-aube: site={'gp': 10, 'd_solo': 30, 'd_ast': 23, 'd_tot': 41.5, 'd_tfl': 2, 'd_sk': 1, 'd_int': 2, 'd_td': 1, 'pts': 6} nous={'gp': 12, 'd_solo': 39, 'd_ast': 27, 'd_tot': 52.5, 'd_int': 2, 'd_td': 1, 'd_tfl': 2.5, 'd_sk': 1, 'pts': 6}
-  - laurier-ryan-hughes: site={'gp': 8, 'pa_a': 1, 're_n': 65, 're_y': 903, 're_td': 6, 're_lg': 73, 'd_solo': 2, 'd_tot': 2, 'pts': 36} nous={'gp': 9, 're_n': 74, 're_y': 995, 're_lg': 73, 're_td': 8, 'd_solo': 2, 'd_tot': 2, 'pa_a': 1, 'pts': 48}
-  - bishops-guillaume-brousseau: site={'gp': 7, 'd_solo': 2, 'd_tot': 2, 'k_fgm': 3, 'k_fga': 7, 'k_lg': 36, 'k_patm': 3, 'k_pata': 4, 'k_s': 1, 'p_n': 41, 'p_y': 1483, 'p_lg': 62, 'pts': 12} nous={'gp': 7, 'p_n': 41, 'p_y': 1483, 'p_lg': 62, 'k_fga': 7, 'k_fgm': 3, 'k_lg': 36, 'k_pata': 4, 'k_patm': 3, 'd_solo': 2, 'd_tot': 2, 'k_s': 1, 'pts': 13}
-  - laurier-ross-emokpae: site={'gp': 6, 're_n': 1, 're_y': 25, 're_lg': 25, 'd_solo': 10, 'd_ast': 1, 'd_tot': 10.5, 'kr_n': 1, 'kr_y': 5} nous={'gp': 7, 're_n': 1, 're_y': 25, 're_lg': 25, 'kr_n': 1, 'kr_y': 5, 'd_solo': 12, 'd_tot': 12.5, 'd_ast': 1}
-  - montreal-b-mcdougall: site={'gp': 9, 'd_solo': 14, 'd_ast': 11, 'd_tot': 19.5, 'd_tfl': 6, 'd_sk': 2, 'd_fr': 1} nous={'gp': 11, 'd_solo': 19, 'd_tot': 24.5, 'd_tfl': 9, 'd_ast': 11, 'd_fr': 1, 'd_sk': 4}
-  - laval-f-a-bouchard: site={'gp': 2, 'd_solo': 3, 'd_ast': 3, 'd_tot': 4.5} nous={}
-  - carleton-raheem-lindsay: site={'gp': 7, 'd_solo': 12, 'd_ast': 12, 'd_tot': 18, 'd_tfl': 2.5, 'd_sk': 1.5} nous={'gp': 6, 'd_solo': 12, 'd_ast': 8, 'd_tot': 16, 'd_tfl': 2.5, 'd_sk': 1.5}
-  - laurier-isaiah-obiorah: site={'gp': 8, 'd_solo': 17, 'd_ast': 19, 'd_tot': 26.5, 'd_tfl': 2.5, 'd_sk': 1, 'd_pd': 1, 'd_ff': 1, 'd_fr': 1} nous={'gp': 9, 'd_solo': 18, 'd_tot': 28, 'd_pd': 1, 'd_ast': 20, 'd_tfl': 2.5, 'd_fr': 1, 'd_sk': 1, 'd_ff': 1}
+  - montreal-nelson-kameni: site={'gp': 9, 'd_solo': 12, 'd_ast': 6, 'd_tot': 15, 'd_int': 1} nous={'gp': 11, 'd_solo': 19, 'd_tot': 24, 'd_ast': 10, 'd_int': 1, 'd_pd': 2}
+  - waterloo-benjamin-yong: site={} nous={'gp': 1, 're_n': 1, 're_y': 10, 're_lg': 10}
+  - laurier-paul-loggale: site={'gp': 6, 'd_solo': 9, 'd_ast': 6, 'd_tot': 12, 'd_int': 1} nous={'gp': 7, 'd_solo': 13, 'd_tot': 16, 'd_ast': 6, 'd_int': 1, 'd_pd': 1}
+  - carleton-ralph-michel: site={'gp': 2, 'd_solo': 2, 'd_ast': 2, 'd_tot': 3} nous={'gp': 1, 'd_solo': 2, 'd_ast': 1, 'd_tot': 2.5}
+  - carleton-matthew-morin: site={'gp': 8, 'ru_a': 44, 'ru_y': 189, 'ru_td': 1, 'ru_lg': 16, 're_n': 14, 're_y': 72, 're_lg': 31, 'kr_n': 18, 'kr_y': 308, 'pts': 6} nous={'gp': 7, 'ru_a': 36, 'ru_y': 148, 'ru_lg': 11, 're_n': 11, 're_lg': 37, 'kr_n': 14, 'kr_y': 219, 're_y': 59, 'ru_td': 1, 'pts': 6}
+  - concordia-a-klindzic-dovial: site={'gp': 9, 'd_solo': 1, 'd_tot': 1, 'k_fgm': 6, 'k_fga': 10, 'k_lg': 34, 'k_patm': 5, 'k_pata': 5, 'k_s': 1, 'p_n': 54, 'p_y': 1855, 'p_lg': 53, 'pts': 23} nous={'gp': 9, 'p_n': 54, 'p_y': 1855, 'p_lg': 53, 'ko_n': 7, 'ko_y': 351, 'k_fga': 10, 'k_fgm': 6, 'k_lg': 34, 'k_pata': 5, 'k_patm': 5, 'd_solo': 1, 'd_tot': 1, 'k_s': 1, 'pts': 24}
   - carleton-z-georges: site={'gp': 8, 'pa_c': 13, 'pa_a': 25, 'pa_y': 189, 'pa_td': 1, 'pa_lg': 56, 'ru_a': 12, 'ru_y': 21, 'ru_td': 4, 'ru_lg': 8, 'pts': 24} nous={'gp': 7, 'pa_c': 12, 'pa_a': 24, 'pa_y': 133, 'pa_lg': 50, 'ru_a': 10, 'ru_y': 18, 'ru_lg': 8, 'ru_td': 3, 'd_ff': 1, 'pts': 18}
-  - windsor-alijah-metz: site={'gp': 8, 'd_solo': 7, 'd_ast': 12, 'd_tot': 13, 'd_tfl': 3.5, 'd_sk': 3.5, 'd_pd': 1} nous={'gp': 10, 'd_solo': 11, 'd_ast': 17, 'd_tot': 19.5, 'd_tfl': 5.5, 'd_sk': 4.5, 'd_pd': 2}
-  - windsor-sean-adams: site={'gp': 6, 'd_solo': 8, 'd_ast': 4, 'd_tot': 10, 'd_tfl': 0.5, 'd_pd': 2, 'd_fr': 1} nous={'gp': 8, 'd_solo': 11, 'd_ast': 10, 'd_tot': 16, 'd_tfl': 1, 'd_pd': 3, 'd_fr': 1}
-  - laurier-lewcas-rayner: site={'gp': 8, 'ru_a': 26, 'ru_y': 153, 'ru_td': 3, 'ru_lg': 33, 're_n': 2, 're_y': 6, 're_lg': 3, 'd_solo': 4, 'd_ast': 2, 'd_tot': 5, 'd_tfl': 1, 'kr_n': 5, 'kr_y': 55, 'pts': 18} nous={'gp': 9, 'd_solo': 6, 'd_ast': 2, 'd_tot': 7, 'kr_n': 5, 'kr_y': 55, 're_n': 2, 're_y': 6, 're_lg': 3, 'ru_a': 26, 'ru_y': 153, 'ru_td': 3, 'ru_lg': 33, 'd_tfl': 1, 'pts': 18}
-  - c-drummondville-william-guerin-lopez: site={'ru_a': 2, 'ru_y': 3, 'ru_td': 1, 're_n': 4, 're_y': 79, 're_td': 1, 'pts': 12} nous={'gp': 4, 're_n': 5, 're_y': 110, 're_td': 2, 'ru_a': 2, 'ru_y': 3, 'ru_td': 1, 'pts': 18}
+  - manitoba-alex-klenk: site={'gp': 9, 'd_solo': 25, 'd_ast': 9, 'd_tot': 34, 'd_tfl': 0.5, 'd_pd': 4, 'd_ff': 1, 'd_fr': 1} nous={'gp': 9, 'd_solo': 25, 'd_ast': 9, 'd_tot': 29.5, 'd_int': 1, 'd_pd': 4, 'd_tfl': 0.5, 'd_fr': 1, 'd_ff': 1}
+  - laurier-javein-smith: site={'gp': 8, 'd_solo': 22, 'd_ast': 15, 'd_tot': 29.5, 'd_tfl': 2, 'd_int': 1, 'd_pd': 8, 'd_fr': 1} nous={'gp': 9, 'd_solo': 24, 'd_ast': 15, 'd_tot': 31.5, 'd_pd': 9, 'd_tfl': 2, 'd_fr': 1, 'd_int': 2}
+  - ottawa-kwabena-gyimah: site={'gp': 7, 'd_solo': 5, 'd_ast': 11, 'd_tot': 10.5, 'd_tfl': 1.5} nous={'gp': 7, 'd_solo': 6, 'd_tot': 10, 'd_ast': 8, 'd_int': 1, 'd_tfl': 1}
+  - carleton-kaydin-clive: site={'gp': 4, 'd_ast': 5, 'd_tot': 2.5} nous={'gp': 3, 'd_ast': 4, 'd_tot': 2}
+  - york-raiden-mastin: site={'gp': 5, 'd_solo': 29, 'd_ast': 12, 'd_tot': 35, 'd_tfl': 2, 'd_sk': 1.5, 'd_pd': 3, 'd_ff': 1, 'd_fr': 1, 'pts': 6} nous={'gp': 5, 'd_solo': 29, 'd_tot': 35, 'd_pd': 3, 'd_ast': 12, 'd_tfl': 2, 'd_sk': 1.5, 'd_ff': 1, 'd_fr': 1}
 
 ## Classements
 - C-D1 : identique (RSEQ (officiel))
@@ -74,6 +74,6 @@
 ## Anomalies relevées
 - U : U-OUA-2026-09-26-waterloo-guelph : les sites des deux équipes ne donnent pas le même pointage final (25-44 contre 22-47) — à vérifier
 - C : 14 joueur(s) dont nos additions diffèrent des totaux officiels du RSEQ (souvent un retard du RSEQ) :
-  - C-D3-SO c-victoriaville-liam-collard (Liam Collard) : nous {'pa_c': 68, 'pa_a': 129, 'pa_y': 886, 'pa_td': 9, 'pa_int': 7, 'ru_a': 33, 'ru_y': 151, 'ru_td': 2, 're_n': 3, 're_y': -9} / RSEQ {'pa_c': 68, 'pa_a': 129, 'pa_y': 886, 'pa_td': 9, 'pa_int': 7, 'ru_a': 33, 'ru_y': 151, 'ru_td': 2}
-  - C-D3-SO c-victoriaville-felix-trudeau (Félix Trudeau) : nous {'re_n': 3, 're_y': 30, 'pr_n': 19, 'pr_y': 89, 'kr_n': 1} / RSEQ {'re_n': 1, 're_y': 14, 'pr_n': 19, 'pr_y': 89, 'kr_n': 1}
-  - C-D3-SO c-
+  - C-D3-SO c-drummondville-ritchi-pharel-njeumeni-tchegue (Ritchi Pharel Njeumeni Tchegue) : nous {'d_solo': 9, 'd_tot': 9.5, 'd_tfl': 1, 'd_ast': 1} / RSEQ {'d_solo': 7, 'd_ast': 1, 'd_tot': 7.5, 'd_tfl': 1}
+  - C-D3-SO c-drummondville-william-guerin-lopez (William Guérin-Lopez) : nous {'re_n': 5, 're_y': 110, 're_td': 2, 'ru_a': 2, 'ru_y': 3, 'ru_td': 1} / RSEQ {'ru_a': 2, 'ru_y': 3, 'ru_td': 1, 're_n': 4, 're_y': 79, 're_td': 1}
+  - C-D3-SO c-victoriaville-liam-collard (Liam Collard) : nous
