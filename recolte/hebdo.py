@@ -407,6 +407,13 @@ def main():
     if not conf:
         print(f'Pas de configuration pour {saison} : rien à faire.')
         return
+    # Saison affichée sur le site : 2026 reste en ligne telle quelle jusqu'au passage à 2027 (août 2027)
+    if conf.get('archive') and not a.sec:
+        print(f'Saison {saison} archivée : le site garde ses données telles quelles, rien à récolter.')
+        return
+    if conf.get('publier_a_partir_de') and auj.isoformat() < conf['publier_a_partir_de'] and not a.sec:
+        print(f'Saison {saison} : récolte et publication à partir du {conf["publier_a_partir_de"]} seulement.')
+        return
     chemin_etat = os.path.join(RACINE, 'recolte', 'etat', f'{saison}.json')
     etat = lire_json(chemin_etat, {'matchs': {}, 'feuilles': {}, 'athletes': {}, 'publie': {}})
     base = lire_json(os.path.join(RACINE, 'saisons', f'{saison}.json')) or lire_json(os.path.join(RACINE, 'data.json'))
