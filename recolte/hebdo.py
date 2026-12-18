@@ -350,7 +350,13 @@ def construire(conf, etat, base):
             r['pos'] = i + 1
         if rows:
             stand[lg] = {'rows': rows, 'src': 'calculé (résultats)'}
-    return {**base, 'meta': {**base.get('meta', {}), 'season': conf['saison'],
+    an = conf['saison']
+    sources = {'rseq-c': 'RSEQ — diffusion officielle (s1.rseq.ca), collégial D1/D2/D3',
+               'rseq-u': f'RSEQ — compilation officielle des feuilles de match universitaires {an} (saison + séries)',
+               'sidearm': f'Site officiel de l’équipe — statistiques cumulatives {an}',
+               'roster': 'Alignement officiel (aucune statistique enregistrée)'}
+    meta = base.get('meta', {})
+    return {**base, 'meta': {**meta, 'season': an, 'sources': {**sources, **meta.get('sources', {})},
                              'built': dt.datetime.now().strftime('%Y-%m-%d %H:%M')},
             'players': joueurs, 'games': games, 'standings': stand, 'box': box}
 
@@ -416,7 +422,13 @@ def main():
         return
     chemin_etat = os.path.join(RACINE, 'recolte', 'etat', f'{saison}.json')
     etat = lire_json(chemin_etat, {'matchs': {}, 'feuilles': {}, 'athletes': {}, 'publie': {}})
-    base = lire_json(os.path.join(RACINE, 'saisons', f'{saison}.json')) or lire_json(os.path.join(RACINE, 'data.json'))
+    # première récolte d'une nouvelle saison : la saison affichée jusque-là est d'abord archivée (saisons/<année>.json)
+    actuel = lire_json(os.path.join(RACINE, 'data.json')) or {}
+    an = actuel.get('meta', {}).get('season')
+    if an and an != saison and not a.sec and not os.path.exists(os.path.join(RACINE, 'saisons', f'{an}.json')):
+        ecrire_json(os.path.join(RACINE, 'saisons', f'{an}.json'), actuel, compact=True)
+        print(f'Saison {an} archivée dans saisons/{an}.json')
+    base = lire_json(os.path.join(RACINE, 'saisons', f'{saison}.json')) or actuel
     if base.get('meta', {}).get('season') != saison:
         base = {k: base[k] for k in ('leagues', 'teams', 'status') if k in base}
         base['players'] = []
