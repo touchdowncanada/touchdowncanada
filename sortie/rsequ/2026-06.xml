@@ -1,0 +1,1169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<fbgame source="PrestoSports" version="7.22.0" generated="09/12/2026" platformId="stats2.0"> 
+  <venue gameid="" visid="MTL" visname="Montreal" homeid="CON" homename="Concordia" date="2026-09-12" location="Concordia Stadium" stadium="" start="07:00 PM EDT" end="9:53 PM" duration="02:53" delay="" attend="873" schednote="" leaguegame="Y" neutralgame="N" postseason="N"> 
+    <officials ref="Charles Lampron" ump="Jason Leclerc" line="" lj="Pascal Drolet" bj="Rich Lachance" fj="M-A Genest" sj="Alexandre Bibeau" sc="" cj=""></officials>  
+    <rules qtrs="4" mins="15" downs="3" yds="10" kospot="45" kotbspot="20" tbspot="20" patspot="5" safspot="35" td="6" fg="3" pat="1" patx="2" saf="2" defpat="0" rouge="1" field="110" toh="3" sackrush="Y" fgaplay="Y" netpunttb="Y"></rules> 
+  </venue>  
+  <status complete="Y" running="F"></status>  
+  <team vh="V" code="CA022" id="MTL" name="Montreal" record="1-0" conf-record="1-0" abb="MTL"> 
+    <linescore prds="4" line="16,18,7,10" score="51"> 
+      <lineprd prd="1" score="16"></lineprd>  
+      <lineprd prd="2" score="18"></lineprd>  
+      <lineprd prd="3" score="7"></lineprd>  
+      <lineprd prd="4" score="10"></lineprd> 
+    </linescore>  
+    <totals totoff_plays="59" totoff_yards="558" totoff_avg="9.5"> 
+      <firstdowns no="29" rush="13" pass="11" penalty="5"></firstdowns>  
+      <penalties no="9" yds="90"></penalties>  
+      <conversions thirdconv="1" thirdatt="2" fourthconv="0" fourthatt="0"></conversions>  
+      <fumbles no="1" lost="1"></fumbles>  
+      <misc top="30:43" ona="0" onm="0" yds="0"></misc>  
+      <redzone att="0" scores="0" points="0" tdrush="0" tdpass="0" fgmade="1" endfga="0" enddowns="0" endint="0" endfumb="0" endhalf="0" endgame="0"></redzone>  
+      <rush att="31" td="5" long="19" loss="0" yds="176" gain="176"></rush>  
+      <pass att="28" td="1" long="58" yds="382" comp="20" sacks="0" sackyds="0" int="0"></pass>  
+      <rcv long="50" no="19" td="1" yds="324"></rcv>  
+      <punt avg="36.0" blkd="0" fc="0" inside20="1" long="40" no="3" plus50="0" tb="0" yds="108"></punt>  
+      <ko no="7" ob="0" tb="0" yds="415"></ko>  
+      <fg att="3" blkd="0" long="31" made="2"></fg>  
+      <pat kickatt="6" kickmade="6" rushmade="0"></pat>  
+      <defense brup="1" fr="0" fryds="0" int="2" intyds="59" tacka="18" tackua="29" tot_tack="47" tfla="2"></defense>  
+      <kr long="23" no="4" td="0" yds="61"></kr>  
+      <pr long="21" no="7" td="0" yds="58"></pr>  
+      <ir long="59" no="2" td="0" yds="59"></ir>  
+      <scoring td="6" fg="2" patkick="6"></scoring> 
+    </totals>  
+    <player uni="0" name="Alessio Carmosino" checkname="CARMOSINO,ALESSIO" shortname="Alessio Carmosino" gp="1" code="0" playerId="b4jd1tpgjgysh3xu"> 
+      <defense int="1" intyds="0"></defense>  
+      <ir long="0" no="1" td="0" yds="0"></ir> 
+    </player>  
+    <player uni="1" name="Enrique Jaimes Leclair" checkname="LECLAIR,ENRIQUE JAIMES" shortname="Enrique Jaimes Leclair" gp="1" code="1" playerId="4q70p0uud9hh33s6"> 
+      <rcv long="50" no="8" td="0" yds="152"></rcv> 
+    </player>  
+    <player uni="3" name="Mamadou Ba" checkname="BA,MAMADOU" shortname="Mamadou Ba" gp="1" code="3" playerId="o4ew7itvrl0crhrb"> 
+      <rcv long="49" no="1" td="1" yds="49"></rcv>  
+      <scoring td="1"></scoring> 
+    </player>  
+    <player uni="5" name="Mikael Koloma" checkname="KOLOMA,MIKAEL" shortname="Mikael Koloma" gp="1" code="5" playerId="20vg29phl3wt3uni"> 
+      <rcv long="8" no="1" td="0" yds="8"></rcv> 
+    </player>  
+    <player uni="6" name="Samuel Lapierre" checkname="LAPIERRE,SAMUEL" shortname="Samuel Lapierre" gp="1" code="6" playerId="befteu83651gsd0j"> 
+      <defense tacka="0" tackua="3" tot_tack="3"></defense> 
+    </player>  
+    <player uni="7" name="Benjamin Blaise" checkname="BLAISE,BENJAMIN" shortname="Benjamin Blaise" gp="1" code="7" playerId="ck5ess2f7vpw6ne1"> 
+      <defense tacka="2" tackua="2" tot_tack="4" tfla="1" tflua="0" tflyds="0"></defense> 
+    </player>  
+    <player uni="8" name="Elijah Cramaix" checkname="CRAMAIX,ELIJAH" shortname="Elijah Cramaix" gp="1" code="8" playerId="jo8g0h855qsxiz57"> 
+      <defense int="1" intyds="59" tacka="0" tackua="3" tot_tack="3"></defense>  
+      <ir long="59" no="1" td="0" yds="59"></ir> 
+    </player>  
+    <player uni="9" name="Jalany Theodore" checkname="THEODORE,JALANY" shortname="Jalany Theodore" gp="1" code="9" playerId="r6pr3zt1lcqskgav"> 
+      <defense tacka="1" tackua="0" tot_tack="1"></defense> 
+    </player>  
+    <player uni="10" name="Esteban Bedoya" checkname="BEDOYA,ESTEBAN" shortname="Esteban Bedoya" gp="1" code="10" playerId="qf48d2qtqmpmq7ks"> 
+      <rush att="1" td="0" long="6" loss="0" yds="6" gain="6"></rush>  
+      <pass att="7" td="0" long="20" yds="55" comp="5" sacks="0" sackyds="0" int="0"></pass> 
+    </player>  
+    <player uni="12" name="Pepe Gonzalez" checkname="GONZALEZ,PEPE" shortname="Pepe Gonzalez" gp="1" code="12" playerId="ws08vprete0yuotr"> 
+      <rush att="2" td="1" long="19" loss="0" yds="23" gain="23"></rush>  
+      <pass att="21" td="1" long="58" yds="327" comp="15" sacks="0" sackyds="0" int="0"></pass>  
+      <scoring td="1"></scoring> 
+    </player>  
+    <player uni="13" name="Jean-Gabriel Mecteau" checkname="MECTEAU,JEAN-GABRIEL" shortname="Jean-Gabriel Mecteau" gp="1" code="13" playerId="ojhwdr8h3metbnx5"> 
+      <defense tacka="1" tackua="3" tot_tack="4"></defense> 
+    </player>  
+    <player uni="15" name="Iraghi Muganda" checkname="MUGANDA,IRAGHI" shortname="Iraghi Muganda" gp="1" code="15" playerId="pue9lr5w4tdib1lp"> 
+      <rcv long="31" no="3" td="0" yds="42"></rcv> 
+    </player>  
+    <player uni="18" name="Nelson Kameni" checkname="KAMENI,NELSON" shortname="Nelson Kameni" gp="1" code="18" playerId="yln6p67dphkphx8p"> 
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="19" name="Jayden Theodore" checkname="THEODORE,JAYDEN" shortname="Jayden Theodore" gp="1" code="19" playerId="3pafl7yfht3fua64"> 
+      <rcv long="5" no="1" td="0" yds="5"></rcv>  
+      <defense tacka="1" tackua="0" tot_tack="1"></defense> 
+    </player>  
+    <player uni="20" name="Raphael Aube" checkname="AUBE,RAPHAEL" shortname="Raphael Aube" gp="1" code="20" playerId="ye77fq3fphrtdm1k"> 
+      <defense tacka="1" tackua="2" tot_tack="3"></defense> 
+    </player>  
+    <player uni="21" name="Nicolas Roy" checkname="ROY,NICOLAS" shortname="Nicolas Roy" gp="1" code="21" playerId="nrnui2d31yt31aw3"> 
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="22" name="Redval Keita" checkname="KEITA,REDVAL" shortname="Redval Keita" gp="1" code="22" playerId="p3knfw2mawyoufbt"> 
+      <rush att="1" td="0" long="15" loss="0" yds="15" gain="15"></rush>  
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="23" name="Remi Lambert" checkname="LAMBERT,REMI" shortname="Remi Lambert" gp="1" code="23" playerId="493kn0z7tn25d176"> 
+      <rush att="2" td="0" long="8" loss="0" yds="8" gain="8"></rush>  
+      <rcv long="0" no="1" td="0" yds="-3"></rcv> 
+    </player>  
+    <player uni="24" name="Felix Deslauriers" checkname="DESLAURIERS,FELIX" shortname="Felix Deslauriers" gp="1" code="24" playerId="mak42h1n9rrtbm2g"> 
+      <defense brup="1" tacka="2" tackua="0" tot_tack="2"></defense> 
+    </player>  
+    <player uni="25" name="Mathis Berube" checkname="BERUBE,MATHIS" shortname="Mathis Berube" gp="1" code="25" playerId="2dwdjn22uzur2qzb"> 
+      <defense tacka="1" tackua="3" tot_tack="4"></defense> 
+    </player>  
+    <player uni="26" name="Mathys Leboeuf" checkname="LEBOEUF,MATHYS" shortname="Mathys Leboeuf" gp="1" code="26" playerId="9pkkyznisymh4nn2"> 
+      <defense tacka="1" tackua="0" tot_tack="1"></defense> 
+    </player>  
+    <player uni="27" name="Jamyson Goudreau" checkname="GOUDREAU,JAMYSON" shortname="Jamyson Goudreau" gp="1" code="27" playerId="hi0zmsbr9qp0n8bc"> 
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="28" name="Tom Graffin" checkname="GRAFFIN,TOM" shortname="Tom Graffin" gp="1" code="28" playerId="6nzqwkinip5kgbwa"> 
+      <defense tacka="1" tackua="0" tot_tack="1"></defense> 
+    </player>  
+    <player uni="30" name="Gregory Mulenda-St-Pierre" checkname="MULENDA-ST-PIERRE,GREGORY" shortname="Gregory Mulenda-St-Pierre" gp="1" code="30" playerId="r59pf2h0884p7r8l"> 
+      <rush att="9" td="1" long="5" loss="0" yds="32" gain="32"></rush>  
+      <kr long="23" no="1" td="0" yds="23"></kr>  
+      <scoring td="1"></scoring> 
+    </player>  
+    <player uni="31" name="Alexandre Normandin" checkname="NORMANDIN,ALEXANDRE" shortname="Alexandre Normandin" gp="1" code="31" playerId="asrpyen0kf6hfhdd"> 
+      <rush att="1" td="0" long="3" loss="0" yds="3" gain="3"></rush> 
+    </player>  
+    <player uni="34" name="Merton Theagene" checkname="THEAGENE,MERTON" shortname="Merton Theagene" gp="1" code="34" playerId="896flufd1tlwj9ah"> 
+      <rush att="10" td="0" long="17" loss="0" yds="76" gain="76"></rush>  
+      <kr long="15" no="3" td="0" yds="38"></kr> 
+    </player>  
+    <player uni="39" name="Edouard Loignon" checkname="LOIGNON,EDOUARD" shortname="Edouard Loignon" gp="1" code="39" playerId="bxpcau8fm3amb29j"> 
+      <defense tacka="2" tackua="1" tot_tack="3"></defense> 
+    </player>  
+    <player uni="44" name="Mathieu Barsalou" checkname="BARSALOU,MATHIEU" shortname="Mathieu Barsalou" gp="1" code="44" playerId="rcskrhil9tgum5q3"> 
+      <rush att="3" td="3" long="1" loss="0" yds="3" gain="3"></rush>  
+      <scoring td="3"></scoring> 
+    </player>  
+    <player uni="47" name="Sebastien Garrigues" checkname="GARRIGUES,SEBASTIEN" shortname="Sebastien Garrigues" gp="1" code="47" playerId="60eageen7vj23pwr"> 
+      <punt avg="36.0" blkd="0" fc="0" inside20="1" long="40" no="3" plus50="0" tb="0" yds="108"></punt> 
+    </player>  
+    <player uni="48" name="Etienne Jacques" checkname="JACQUES,ETIENNE" shortname="Etienne Jacques" gp="1" code="48" playerId="812xvcguyd5apego"> 
+      <ko no="7" ob="0" tb="0" yds="415"></ko>  
+      <fg att="3" blkd="0" long="31" made="2"></fg>  
+      <pat kickatt="6" kickmade="6" passatt="0" passmade="0" rcvmade="0" retfatt="0" retfmade="0" retkatt="0" retkmade="0" rushatt="0" rushmade="0"></pat>  
+      <scoring fg="2" patkick="6"></scoring> 
+    </player>  
+    <player uni="49" name="Mukendi Jhonathan Mutombo" checkname="MUTOMBO,MUKENDI JHONATHAN" shortname="Mukendi Jhonathan Mutombo" gp="1" code="49" playerId="eszgwqj602uito1m"> 
+      <defense tacka="1" tackua="1" tot_tack="2" tfla="1" tflua="0" tflyds="0"></defense> 
+    </player>  
+    <player uni="52" name="Gabriel Perron" checkname="PERRON,GABRIEL" shortname="Gabriel Perron" gp="1" code="52" playerId="mprda0ccfx5h1k9q"> 
+      <defense tacka="0" tackua="2" tot_tack="2"></defense> 
+    </player>  
+    <player uni="84" name="Ralph Canal-Charles" checkname="CANAL-CHARLES,RALPH" shortname="Ralph Canal-Charles" gp="1" code="84" playerId="se2uh7s6k5mt41kn"> 
+      <rcv long="14" no="1" td="0" yds="14"></rcv> 
+    </player>  
+    <player uni="85" name="Remy Dumas" checkname="DUMAS,REMY" shortname="Remy Dumas" gp="1" code="85" playerId="wym0nk4btmlqr873"> 
+      <rush att="1" td="0" long="19" loss="0" yds="19" gain="19"></rush>  
+      <rcv long="21" no="2" td="0" yds="41"></rcv>  
+      <pr long="21" no="1" td="0" yds="21"></pr> 
+    </player>  
+    <player uni="86" name="Frederic Dodd" checkname="DODD,FREDERIC" shortname="Frederic Dodd" gp="1" code="86" playerId="5u2eqinyxpg6ve14"> 
+      <rcv long="16" no="1" td="0" yds="16"></rcv>  
+      <pr long="14" no="6" td="0" yds="37"></pr>  
+      <fumbles no="1" lost="1"></fumbles> 
+    </player>  
+    <player uni="92" name="Christophe Martin" checkname="MARTIN,CHRISTOPHE" shortname="Christophe Martin" gp="1" code="92" playerId="fs666or59bgmr4kl"> 
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="93" name="Racim-Kais Bachammar" checkname="BACHAMMAR,RACIM-KAIS" shortname="Racim-Kais Bachammar" gp="1" code="93" playerId="3qy39mkb7pcipy86"> 
+      <defense tacka="1" tackua="2" tot_tack="3"></defense> 
+    </player>  
+    <player uni="95" name="Ibrahim Konate" checkname="KONATE,IBRAHIM" shortname="Ibrahim Konate" gp="1" code="95" playerId="3un24rb03cweldhg"> 
+      <defense tacka="1" tackua="1" tot_tack="2"></defense> 
+    </player>  
+    <player uni="97" name="Benjamin McDougall" checkname="MCDOUGALL,BENJAMIN" shortname="Benjamin McDougall" gp="1" code="97" playerId="1ka54i5gi3pi7a2e"> 
+      <defense tacka="2" tackua="1" tot_tack="3"></defense> 
+    </player>  
+    <player uni="TM" name="Team" checkname="TEAM" shortname="Team" gp="1" code="198" playerId="TM-b33069d9-9f84-45a0-b477-1c447b0e892b"> 
+      <rush att="1" td="0" long="0" loss="0" yds="-9" gain="-9"></rush> 
+    </player> 
+  </team>  
+  <team vh="H" code="CA009" id="CON" name="Concordia" record="0-1" conf-record="0-1" abb="CON"> 
+    <linescore prds="4" line="0,2,7,13" score="22"> 
+      <lineprd prd="1" score="0"></lineprd>  
+      <lineprd prd="2" score="2"></lineprd>  
+      <lineprd prd="3" score="7"></lineprd>  
+      <lineprd prd="4" score="13"></lineprd> 
+    </linescore>  
+    <totals totoff_plays="50" totoff_yards="316" totoff_avg="6.3"> 
+      <firstdowns no="19" rush="6" pass="9" penalty="4"></firstdowns>  
+      <penalties no="9" yds="88"></penalties>  
+      <conversions thirdconv="0" thirdatt="1" fourthconv="0" fourthatt="0"></conversions>  
+      <fumbles no="1" lost="0"></fumbles>  
+      <misc top="29:17" ona="0" onm="0" yds="0"></misc>  
+      <redzone att="0" scores="0" points="0" tdrush="0" tdpass="0" fgmade="0" endfga="0" enddowns="0" endint="0" endfumb="0" endhalf="0" endgame="0"></redzone>  
+      <rush att="24" td="2" long="13" loss="0" yds="81" gain="81"></rush>  
+      <pass att="26" td="1" long="50" yds="235" comp="13" sacks="0" sackyds="0" int="2"></pass>  
+      <rcv long="50" no="13" td="1" yds="235"></rcv>  
+      <punt avg="36.7" blkd="0" fc="0" inside20="1" long="43" no="6" plus50="0" tb="0" yds="220"></punt>  
+      <ko no="4" ob="0" tb="0" yds="194"></ko>  
+      <fg att="1" blkd="0" long="0" made="0"></fg>  
+      <pat kickatt="2" kickmade="2" rushmade="0"></pat>  
+      <defense brup="1" fr="2" fryds="0" tacka="6" tackua="45" tot_tack="51" tfla="1" tflua="2"></defense>  
+      <kr long="36" no="7" td="0" yds="140"></kr>  
+      <pr long="12" no="3" td="0" yds="12"></pr>  
+      <scoring td="3" patkick="2"></scoring> 
+    </totals>  
+    <player uni="1" name="Glenn Valentine" checkname="VALENTINE,GLENN" shortname="Glenn Valentine" gp="1" code="1" playerId="l76sm81l994iaedk"> 
+      <rush att="1" td="0" long="7" loss="0" yds="7" gain="7"></rush>  
+      <pass att="15" td="0" long="24" yds="57" comp="6" sacks="0" sackyds="0" int="2"></pass> 
+    </player>  
+    <player uni="2" name="Ely Rivest" checkname="RIVEST,ELY" shortname="Ely Rivest" gp="1" code="2" playerId="nn5n22diqg1wu9ug"> 
+      <rcv long="50" no="4" td="0" yds="119"></rcv>  
+      <defense tacka="0" tackua="1" tot_tack="1" tfla="0" tflua="1" tflyds="0"></defense> 
+    </player>  
+    <player uni="3" name="Nelson Tawah" checkname="TAWAH,NELSON" shortname="Nelson Tawah" gp="1" code="3" playerId="z1mu4qkhhowhk336"> 
+      <defense tacka="0" tackua="3" tot_tack="3"></defense> 
+    </player>  
+    <player uni="4" name="Gianni Casati" checkname="CASATI,GIANNI" shortname="Gianni Casati" gp="1" code="4" playerId="qk56bspd4szo65sh"> 
+      <rush att="1" td="1" long="1" loss="0" yds="1" gain="1"></rush>  
+      <scoring td="1"></scoring> 
+    </player>  
+    <player uni="5" name="Mamadi Kaba" checkname="KABA,MAMADI" shortname="Mamadi Kaba" gp="1" code="5" playerId="zwpfiv3m79fytrog"> 
+      <rcv long="16" no="1" td="0" yds="16"></rcv>  
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="6" name="Jean Sebastien Lamothe" checkname="LAMOTHE,JEAN SEBASTIEN" shortname="Jean Sebastien Lamothe" gp="1" code="6" playerId="qu4drggbdslrpvko"> 
+      <defense tacka="0" tackua="2" tot_tack="2"></defense> 
+    </player>  
+    <player uni="7" name="Alexis Leclair" checkname="LECLAIR,ALEXIS" shortname="Alexis Leclair" gp="1" code="7" playerId="8qaltqttics5wbiu"></player>  
+    <player uni="8" name="Jonathan Mambila" checkname="MAMBILA,JONATHAN" shortname="Jonathan Mambila" gp="1" code="8" playerId="9vppz0y3v5j2d3dr"> 
+      <defense tacka="0" tackua="2" tot_tack="2"></defense> 
+    </player>  
+    <player uni="9" name="Isaac Pepin" checkname="PEPIN,ISAAC" shortname="Isaac Pepin" gp="1" code="9" playerId="azb1uplkdinokzyn"> 
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="10" name="William Chamberland" checkname="CHAMBERLAND,WILLIAM" shortname="William Chamberland" gp="1" code="10" playerId="zlaqogqe1izyfee8"> 
+      <rush att="3" td="0" long="6" loss="0" yds="9" gain="9"></rush>  
+      <rcv long="4" no="1" td="0" yds="4"></rcv> 
+    </player>  
+    <player uni="13" name="Carter Soles" checkname="SOLES,CARTER" shortname="Carter Soles" gp="1" code="13" playerId="dszgoi7kita8iid4"> 
+      <defense tacka="0" tackua="3" tot_tack="3"></defense> 
+    </player>  
+    <player uni="15" name="Joseph Mendel" checkname="MENDEL,JOSEPH" shortname="Joseph Mendel" gp="1" code="15" playerId="0avf5pw8mkonoqvd"> 
+      <defense tacka="0" tackua="6" tot_tack="6" tfla="0" tflua="1" tflyds="0"></defense> 
+    </player>  
+    <player uni="16" name="Charles Boulianne" checkname="BOULIANNE,CHARLES" shortname="Charles Boulianne" gp="1" code="16" playerId="2umbykct55jjb1cf"> 
+      <rush att="1" td="0" long="11" loss="0" yds="11" gain="11"></rush>  
+      <pass att="11" td="1" long="50" yds="178" comp="7" sacks="0" sackyds="0" int="0"></pass> 
+    </player>  
+    <player uni="18" name="Thomas Perrault" checkname="PERRAULT,THOMAS" shortname="Thomas Perrault" gp="1" code="18" playerId="32yrsqj8zy921dua"> 
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="19" name="Cheikh Hane" checkname="HANE,CHEIKH" shortname="Cheikh Hane" gp="1" code="19" playerId="c9jwywyqakqrx4dq"> 
+      <fg att="1" blkd="0" long="0" made="0"></fg>  
+      <pat kickatt="2" kickmade="2" passatt="0" passmade="0" rcvmade="0" retfatt="0" retfmade="0" retkatt="0" retkmade="0" rushatt="0" rushmade="0"></pat>  
+      <scoring patkick="2"></scoring> 
+    </player>  
+    <player uni="20" name="Xavier Girard" checkname="GIRARD,XAVIER" shortname="Xavier Girard" gp="1" code="20" playerId="hdrmo585lq634xjh"> 
+      <rush att="6" td="0" long="13" loss="0" yds="30" gain="30"></rush>  
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="21" name="Paul Kenzy" checkname="KENZY,PAUL" shortname="Paul Kenzy" gp="1" code="21" playerId="5fwoz2wjlxfk4fwb"> 
+      <defense tacka="1" tackua="3" tot_tack="4"></defense> 
+    </player>  
+    <player uni="22" name="Darius Simmons" checkname="SIMMONS,DARIUS" shortname="Darius Simmons" gp="1" code="22" playerId="mnrpem49y2e89s0i"> 
+      <rcv long="34" no="5" td="1" yds="73"></rcv>  
+      <scoring td="1"></scoring> 
+    </player>  
+    <player uni="23" name="Coslens Clairveaux" checkname="CLAIRVEAUX,COSLENS" shortname="Coslens Clairveaux" gp="1" code="23" playerId="wrcwog7ksbqycv5y"> 
+      <defense tacka="0" tackua="5" tot_tack="5"></defense> 
+    </player>  
+    <player uni="25" name="Samuel Roy" checkname="ROY,SAMUEL" shortname="Samuel Roy" gp="1" code="25" playerId="vj8gjlelwhfkcjdm"> 
+      <rush att="2" td="1" long="3" loss="0" yds="6" gain="6"></rush>  
+      <rcv long="12" no="2" td="0" yds="23"></rcv>  
+      <defense tacka="0" tackua="3" tot_tack="3"></defense>  
+      <kr long="36" no="7" td="0" yds="140"></kr>  
+      <scoring td="1"></scoring> 
+    </player>  
+    <player uni="26" name="Bradly Parent" checkname="PARENT,BRADLY" shortname="Bradly Parent" gp="1" code="26" playerId="smu4siu978v0iqly"> 
+      <rush att="9" td="0" long="7" loss="0" yds="36" gain="36"></rush>  
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="27" name="David Ihaza" checkname="IHAZA,DAVID" shortname="David Ihaza" gp="1" code="27" playerId="rk9kr17xc03472hd"> 
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="28" name="Daniel Lomboto" checkname="LOMBOTO,DANIEL" shortname="Daniel Lomboto" gp="1" code="28" playerId="iysntbhvrqa0qqey"> 
+      <defense fr="1" fryds="0"></defense>  
+      <pr long="12" no="2" td="0" yds="12"></pr>  
+      <fumbles no="1" lost="0"></fumbles> 
+    </player>  
+    <player uni="30" name="Elias Soltani" checkname="SOLTANI,ELIAS" shortname="Elias Soltani" gp="1" code="30" playerId="rwmf2hbfg9a19kxw"> 
+      <defense tacka="1" tackua="2" tot_tack="3"></defense> 
+    </player>  
+    <player uni="32" name="Mathis Tremblay" checkname="TREMBLAY,MATHIS" shortname="Mathis Tremblay" gp="1" code="32" playerId="o896se18bblbvdjo"> 
+      <defense tacka="1" tackua="1" tot_tack="2"></defense> 
+    </player>  
+    <player uni="36" name="Alseny Keta" checkname="KETA,ALSENY" shortname="Alseny Keta" gp="1" code="36" playerId="yv7k2c9rm0quapdd"> 
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="44" name="Ethan Alexandre" checkname="ALEXANDRE,ETHAN" shortname="Ethan Alexandre" gp="1" code="44" playerId="6dsarzoq1xlpggf1"> 
+      <pr long="0" no="1" td="0" yds="0"></pr> 
+    </player>  
+    <player uni="46" name="Adrian KLINDZIC-DOVIAL" checkname="KLINDZIC-DOVIAL,ADRIAN" shortname="Adrian KLINDZIC-DOVIAL" gp="1" code="46" playerId="h6ofoemlz8njh394"> 
+      <punt avg="36.7" blkd="0" fc="0" inside20="1" long="43" no="6" plus50="0" tb="0" yds="220"></punt>  
+      <ko no="3" ob="0" tb="0" yds="159"></ko> 
+    </player>  
+    <player uni="52" name="Samuel Morrisette" checkname="MORRISETTE,SAMUEL" shortname="Samuel Morrisette" gp="1" code="52" playerId="ka1503rhh2a3z6vx"> 
+      <defense fr="1" fryds="0"></defense> 
+    </player>  
+    <player uni="53" name="Gabriel Morrisette" checkname="MORRISETTE,GABRIEL" shortname="Gabriel Morrisette" gp="1" code="53" playerId="pk2wpk0574tb87se"> 
+      <defense brup="1" tacka="0" tackua="3" tot_tack="3"></defense> 
+    </player>  
+    <player uni="56" name="Michael Aoun" checkname="AOUN,MICHAEL" shortname="Michael Aoun" gp="1" code="56" playerId="m9vfy3gbw3ete0ep"> 
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="81" name="Philippe St Laurent" checkname="LAURENT,PHILIPPE ST" shortname="Philippe St Laurent" gp="1" code="81" playerId="vpgl7wtik5cy1kd7"> 
+      <ko no="1" ob="0" tb="0" yds="35"></ko>  
+      <defense tacka="0" tackua="1" tot_tack="1"></defense> 
+    </player>  
+    <player uni="88" name="Cedrick St-Laurent" checkname="ST-LAURENT,CEDRICK" shortname="Cedrick St-Laurent" gp="1" code="88" playerId="3xyvn0w11idft2mx"></player>  
+    <player uni="94" name="Jacob Belair" checkname="BELAIR,JACOB" shortname="Jacob Belair" gp="1" code="94" playerId="39o8acu0f892t12x"> 
+      <defense tacka="1" tackua="1" tot_tack="2"></defense> 
+    </player>  
+    <player uni="96" name="Sebastien Beauvil" checkname="BEAUVIL,SEBASTIEN" shortname="Sebastien Beauvil" gp="1" code="96" playerId="inan26ssweg9mg3e"> 
+      <defense tacka="1" tackua="0" tot_tack="1"></defense> 
+    </player>  
+    <player uni="99" name="Emilio Vidali" checkname="VIDALI,EMILIO" shortname="Emilio Vidali" gp="1" code="99" playerId="ft49mmy6eas6nej6"> 
+      <defense tacka="1" tackua="1" tot_tack="2" tfla="1" tflua="0" tflyds="0"></defense> 
+    </player>  
+    <player uni="TM" name="Team" checkname="TEAM" shortname="Team" gp="1" code="198" playerId="TM-80ecc130-1691-4dd3-abe0-9c77360a562f"> 
+      <rush att="1" td="0" long="0" loss="0" yds="-19" gain="-19"></rush> 
+    </player> 
+  </team>  
+  <scores> 
+    <score how="rush" patby="Etienne Jacques" qtr="1" team="MTL" scorer="Pepe Gonzalez" vh="V" type="TD" clock="09:49" driveindex="2" hscore="0" vscore="6" yds="4" top="2:22" plays="4" drive="57" patres="GOOD" pattype="KICK" patpts="1"></score>  
+    <score how="safety" qtr="1" team="MTL" scorer="Team" vh="V" type="SAF" clock="08:29" driveindex="3" hscore="0" vscore="9" yds="0" top="1:10" plays="3" drive="55"></score>  
+    <score how="pass target" patby="Etienne Jacques" qtr="1" team="MTL" scorer="Mamadou Ba" vh="V" type="TD" clock="06:27" driveindex="4" hscore="0" vscore="15" yds="49" patres="GOOD" pattype="KICK" patpts="1"></score>  
+    <score how="rush" patby="Etienne Jacques" qtr="2" team="MTL" scorer="Mathieu Barsalou" vh="V" type="TD" clock="11:30" driveindex="9" hscore="0" vscore="22" yds="1" top="1:45" plays="4" drive="41" patres="GOOD" pattype="KICK" patpts="1"></score>  
+    <score how="field goal" qtr="2" team="MTL" scorer="Etienne Jacques" vh="V" type="FG" clock="06:18" driveindex="11" hscore="0" vscore="26" yds="29" top="3:05" plays="7" drive="55"></score>  
+    <score how="safety" qtr="2" team="CON" scorer="Team" vh="H" type="SAF" clock="03:32" driveindex="13" hscore="2" vscore="26" yds="0"></score>  
+    <score how="field goal" qtr="2" team="MTL" scorer="Etienne Jacques" vh="V" type="1PT" clock="02:31" driveindex="15" hscore="2" vscore="27" yds="31" plays="6" drive="35"></score>  
+    <score how="rush" patby="Etienne Jacques" qtr="2" team="MTL" scorer="Mathieu Barsalou" vh="V" type="TD" clock="00:29" driveindex="17" hscore="2" vscore="33" yds="1" top="0:34" plays="4" drive="59" patres="GOOD" pattype="KICK" patpts="1"></score>  
+    <score how="rush" patby="Etienne Jacques" qtr="3" team="MTL" scorer="Mathieu Barsalou" vh="V" type="TD" clock="11:49" driveindex="19" hscore="2" vscore="40" yds="1" top="3:17" plays="6" drive="87" patres="GOOD" pattype="KICK" patpts="1"></score>  
+    <score how="rush" patby="Cheikh Hane" qtr="3" team="CON" scorer="Samuel Roy" vh="H" type="TD" clock="05:17" driveindex="20" hscore="8" vscore="41" yds="3" top="6:44" plays="9" drive="85" patres="GOOD" pattype="KICK" patpts="1"></score>  
+    <score how="rush" patby="Cheikh Hane" qtr="4" team="CON" scorer="Gianni Casati" vh="H" type="TD" clock="11:39" driveindex="24" hscore="15" vscore="41" yds="1" top="1:10" plays="2" drive="51" patres="GOOD" pattype="KICK" patpts="1"></score>  
+    <score how="rush" patby="Etienne Jacques" qtr="4" team="MTL" scorer="Gregory Mulenda-St-Pierre" vh="V" type="TD" clock="05:45" driveindex="25" hscore="16" vscore="47" yds="5" top="5:57" plays="9" drive="85" patres="GOOD" pattype="KICK" patpts="1"></score>  
+    <score how="pass target" patby="Charles Boulianne" qtr="4" team="CON" scorer="Darius Simmons" vh="H" type="TD" clock="03:12" driveindex="26" hscore="22" vscore="48" yds="34" top="2:28" plays="5" drive="71" patres="FAIL" pattype="PASS" patpts="2"></score>  
+    <score how="field goal" qtr="4" team="MTL" scorer="Etienne Jacques" vh="V" type="FG" clock="00:00" driveindex="27" hscore="22" vscore="51" yds="22"></score> 
+  </scores>  
+  <fgas></fgas>  
+  <drives> 
+    <drive driveindex="1" vh="H" yards="37" top="02:59" end="Turnover,1,12:01,53" end_how="Turnover" end_qtr="1" end_time="12:01" end_spot="MTL53" start=",1,15:00,90" start_how="" start_qtr="1" start_time="15:00" start_spot="CON20" plays="4" team="CON"></drive>  
+    <drive driveindex="2" vh="V" yards="57" top="02:22" end="Touchdown,1,09:39,110" end_how="Touchdown" end_qtr="1" end_time="09:39" end_spot="CON00" start="Turnover,1,12:01,53" start_how="Turnover" start_qtr="1" start_time="12:01" start_spot="MTL53" plays="4" team="MTL"></drive>  
+    <drive driveindex="3" vh="H" yards="55" top="01:10" end="Safety,1,08:29,35" end_how="Safety" end_qtr="1" end_time="08:29" end_spot="MTL35" start="FieldGoal,1,09:39,90" start_how="FieldGoal" start_qtr="1" start_time="09:39" start_spot="CON20" plays="3" team="CON"></drive>  
+    <drive driveindex="4" vh="V" yards="0" top="02:09" end="Touchdown,1,06:20,110" end_how="Touchdown" end_qtr="1" end_time="06:20" end_spot="CON00" start="Turnover,1,08:29,110" start_how="Turnover" start_qtr="1" start_time="08:29" start_spot="CON00" plays="3" team="MTL"></drive>  
+    <drive driveindex="5" vh="H" yards="46" top="01:28" end="Punt,1,04:52,34" end_how="Punt" end_qtr="1" end_time="04:52" end_spot="MTL34" start="Touchdown,1,06:20,80" start_how="Touchdown" start_qtr="1" start_time="06:20" start_spot="CON30" plays="3" team="CON"></drive>  
+    <drive driveindex="6" vh="H" yards="32" top="00:00" end="Turnover,1,04:52,2" end_how="Turnover" end_qtr="1" end_time="04:52" end_spot="MTL02" start="Punt,1,04:52,34" start_how="Punt" start_qtr="1" start_time="04:52" start_spot="MTL34" plays="3" team="CON"></drive>  
+    <drive driveindex="7" vh="V" yards="78" top="04:28" end="Turnover,1,00:24,80" end_how="Turnover" end_qtr="1" end_time="00:24" end_spot="CON30" start="Turnover,1,04:52,2" start_how="Turnover" start_qtr="1" start_time="04:52" start_spot="MTL02" plays="6" team="MTL"></drive>  
+    <drive driveindex="8" vh="H" yards="11" top="02:15" end="Turnover,2,13:09,69" end_how="Turnover" end_qtr="2" end_time="13:09" end_spot="CON41" start="Turnover,1,00:24,80" start_how="Turnover" start_qtr="1" start_time="00:24" start_spot="CON30" plays="5" team="CON"></drive>  
+    <drive driveindex="9" vh="V" yards="41" top="01:45" end="Touchdown,2,11:24,110" end_how="Touchdown" end_qtr="2" end_time="11:24" end_spot="CON00" start="Turnover,2,13:09,69" start_how="Turnover" start_qtr="2" start_time="13:09" start_spot="CON41" plays="4" team="MTL"></drive>  
+    <drive driveindex="10" vh="H" yards="53" top="02:01" end="Turnover,2,09:23,33" end_how="Turnover" end_qtr="2" end_time="09:23" end_spot="MTL33" start="Touchdown,2,11:24,86" start_how="Touchdown" start_qtr="2" start_time="11:24" start_spot="CON24" plays="3" team="CON"></drive>  
+    <drive driveindex="11" vh="V" yards="55" top="03:05" end="FieldGoal,2,06:18,88" end_how="FieldGoal" end_qtr="2" end_time="06:18" end_spot="CON22" start="Turnover,2,09:23,33" start_how="Turnover" start_qtr="2" start_time="09:23" start_spot="MTL33" plays="7" team="MTL"></drive>  
+    <drive driveindex="12" vh="H" yards="51" top="01:29" end="Turnover,2,04:49,24" end_how="Turnover" end_qtr="2" end_time="04:49" end_spot="MTL24" start="FieldGoal,2,06:18,75" start_how="FieldGoal" start_qtr="2" start_time="06:18" start_spot="CON35" plays="2" team="CON"></drive>  
+    <drive driveindex="13" vh="V" yards="-24" top="01:17" end="Turnover,2,03:32,0" end_how="Turnover" end_qtr="2" end_time="03:32" end_spot="MTL00" start="Turnover,2,04:49,24" start_how="Turnover" start_qtr="2" start_time="04:49" start_spot="MTL24" plays="5" team="MTL"></drive>  
+    <drive driveindex="14" vh="H" yards="-40" top="01:01" end="Punt,2,02:31,40" end_how="Punt" end_qtr="2" end_time="02:31" end_spot="MTL40" start="Turnover,2,03:32,0" start_how="Turnover" start_qtr="2" start_time="03:32" start_spot="MTL00" plays="2" team="CON"></drive>  
+    <drive driveindex="15" vh="V" yards="35" top="00:00" end="Turnover,2,02:31,75" end_how="Turnover" end_qtr="2" end_time="02:31" end_spot="CON35" start="Punt,2,02:31,40" start_how="Punt" start_qtr="2" start_time="02:31" start_spot="MTL40" plays="6" team="MTL"></drive>  
+    <drive driveindex="16" vh="H" yards="24" top="01:37" end="Turnover,2,00:54,51" end_how="Turnover" end_qtr="2" end_time="00:54" end_spot="MTL51" start="Turnover,2,02:31,75" start_how="Turnover" start_qtr="2" start_time="02:31" start_spot="CON35" plays="2" team="CON"></drive>  
+    <drive driveindex="17" vh="V" yards="59" top="00:34" end="Touchdown,2,00:20,110" end_how="Touchdown" end_qtr="2" end_time="00:20" end_spot="CON00" start="Turnover,2,00:54,51" start_how="Turnover" start_qtr="2" start_time="00:54" start_spot="MTL51" plays="4" team="MTL"></drive>  
+    <drive driveindex="18" vh="H" yards="23" top="00:20" end="Halftime,3,15:00,65" end_how="Halftime" end_qtr="3" end_time="15:00" end_spot="CON45" start="Touchdown,2,00:20,88" start_how="Touchdown" start_qtr="2" start_time="00:20" start_spot="CON22" plays="2" team="CON"></drive>  
+    <drive driveindex="19" vh="V" yards="87" top="03:17" end="Touchdown,3,11:43,110" end_how="Touchdown" end_qtr="3" end_time="11:43" end_spot="CON00" start="Halftime,3,15:00,23" start_how="Halftime" start_qtr="3" start_time="15:00" start_spot="MTL23" plays="6" team="MTL"></drive>  
+    <drive driveindex="20" vh="H" yards="85" top="06:44" end="Touchdown,3,04:59,0" end_how="Touchdown" end_qtr="3" end_time="04:59" end_spot="MTL00" start="Touchdown,3,11:43,85" start_how="Touchdown" start_qtr="3" start_time="11:43" start_spot="CON25" plays="9" team="CON"></drive>  
+    <drive driveindex="21" vh="V" yards="48" top="01:09" end="Turnover,3,03:50,89" end_how="Turnover" end_qtr="3" end_time="03:50" end_spot="CON21" start="Touchdown,3,04:59,41" start_how="Touchdown" start_qtr="3" start_time="04:59" start_spot="MTL41" plays="3" team="MTL"></drive>  
+    <drive driveindex="22" vh="H" yards="61" top="04:35" end="Punt,4,14:15,28" end_how="Punt" end_qtr="4" end_time="14:15" end_spot="MTL28" start="Turnover,3,03:50,89" start_how="Turnover" start_qtr="3" start_time="03:50" start_spot="CON21" plays="9" team="CON"></drive>  
+    <drive driveindex="23" vh="V" yards="23" top="01:31" end="Punt,4,12:44,51" end_how="Punt" end_qtr="4" end_time="12:44" end_spot="MTL51" start="Punt,4,14:15,28" start_how="Punt" start_qtr="4" start_time="14:15" start_spot="MTL28" plays="3" team="MTL"></drive>  
+    <drive driveindex="24" vh="H" yards="51" top="01:10" end="Touchdown,4,11:34,0" end_how="Touchdown" end_qtr="4" end_time="11:34" end_spot="MTL00" start="Punt,4,12:44,51" start_how="Punt" start_qtr="4" start_time="12:44" start_spot="MTL51" plays="2" team="CON"></drive>  
+    <drive driveindex="25" vh="V" yards="85" top="05:57" end="Touchdown,4,05:37,110" end_how="Touchdown" end_qtr="4" end_time="05:37" end_spot="CON00" start="Touchdown,4,11:34,25" start_how="Touchdown" start_qtr="4" start_time="11:34" start_spot="MTL25" plays="9" team="MTL"></drive>  
+    <drive driveindex="26" vh="H" yards="71" top="02:28" end="Touchdown,4,03:09,0" end_how="Touchdown" end_qtr="4" end_time="03:09" end_spot="MTL00" start="Touchdown,4,05:37,71" start_how="Touchdown" start_qtr="4" start_time="05:37" start_spot="CON39" plays="5" team="CON"></drive>  
+    <drive driveindex="27" vh="V" yards="42" top="03:09" end="FieldGoal,4,00:00,95" end_how="FieldGoal" end_qtr="4" end_time="00:00" end_spot="CON15" start="Touchdown,4,03:09,53" start_how="Touchdown" start_qtr="4" start_time="03:09" start_spot="MTL53" plays="8" team="MTL"></drive> 
+  </drives>  
+  <plays format="summary"> 
+    <qtr number="1" text="1st"> 
+      <play context="V,1,10,V45" spot="MTL45" down="1" togo="10" hasball="MTL" text="MTL ball on MTL45, clock 15:00." newcontext="V,1,10,V45" clock="15:00" playid="0,1,0"></play>  
+      <play context="V,1,10,V45" spot="MTL45" down="1" togo="10" hasball="MTL" text="Etienne Jacques kickoff 62 yards to the CON03, Samuel Roy return 17 yards to the CON20 (Redval Keita), clock 14:54." newcontext="H,1,10,H20" type="K" clock="14:54" playid="0,2,1"> 
+        <p_ko gain="62" vh="V" name="Etienne Jacques"></p_ko>  
+        <p_kr gain="17" vh="H" name="Samuel Roy"></p_kr>  
+        <p_tk vh="V" name="Redval Keita"></p_tk> 
+      </play>  
+      <drivestart driveindex="1,2" spot="H20" vh="H" clock="14:54" poss="H,H20,14:54"></drivestart>  
+      <play context="H,1,10,H20" spot="CON20" down="1" togo="10" hasball="CON" text="Bradly Parent rush for 4 yards to the CON24 (Christophe Martin), clock 14:54." newcontext="H,2,6,H24" type="R" clock="14:54" playid="1,1,2"> 
+        <p_ru gain="4" vh="H" name="Bradly Parent"></p_ru>  
+        <p_tk vh="V" name="Christophe Martin"></p_tk> 
+      </play>  
+      <play context="H,2,6,H24" spot="CON24" down="2" togo="6" hasball="CON" text="Glenn Valentine pass complete to Darius Simmons for 7 yards to the CON31 (Samuel Lapierre), clock 14:54." newcontext="H,1,10,H31" type="P" clock="14:54" playid="1,2,3"> 
+        <p_pa gain="7" rcv="22" vh="H" qb="Glenn Valentine" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Samuel Lapierre"></p_tk> 
+      </play>  
+      <play context="H,1,10,H31" spot="CON31" down="1" togo="10" hasball="CON" text="Bradly Parent rush for 7 yards to the CON38 (Mathis Berube; Mathys Leboeuf), clock 14:54." newcontext="H,2,3,H38" type="R" clock="14:54" playid="1,3,4"> 
+        <p_ru gain="7" vh="H" name="Bradly Parent"></p_ru>  
+        <p_tk vh="V" name="Mathis Berube"></p_tk>  
+        <p_tk vh="V" name="Mathys Leboeuf" assist="Y"></p_tk> 
+      </play>  
+      <play context="H,2,3,H38" spot="CON38" down="2" togo="3" hasball="CON" text="Bradly Parent rush for 2 yards to the CON40 (Racim-Kais Bachammar), clock 14:54." newcontext="H,3,1,H40" type="R" clock="14:54" playid="1,4,5"> 
+        <p_ru gain="2" vh="H" name="Bradly Parent"></p_ru>  
+        <p_tk vh="V" name="Racim-Kais Bachammar"></p_tk> 
+      </play>  
+      <play context="H,3,1,H40" spot="CON40" down="3" togo="1" hasball="CON" text="Timeout Concordia, clock 12:12." newcontext="H,3,1,H40" clock="12:12" playid="1,5,6"> 
+        <p_to vh="H" team="Concordia"></p_to> 
+      </play>  
+      <play context="H,3,1,H40" spot="CON40" down="3" togo="1" hasball="CON" text="Adrian KLINDZIC-DOVIAL punt 31 yards to the MTL39, Frederic Dodd return 9 yards to the MTL48 (Emilio Vidali), PENALTY CON ny 5 yards to the MTL53, clock 12:01." newcontext="V,1,10,V53" type="U" clock="12:01" playid="1,6,7"> 
+        <p_pu gain="31" vh="H" name="Adrian KLINDZIC-DOVIAL"></p_pu>  
+        <p_pr gain="9" vh="V" name="Frederic Dodd"></p_pr>  
+        <p_tk vh="H" name="Emilio Vidali"></p_tk>  
+        <p_pn code="NY" vh="H" result="ACCEPT" at="V48" yards="5" type="NY"></p_pn> 
+      </play>  
+      <drivesum driveindex="1" complete="Y" plays="4" yards="20" top="02:53"></drivesum>  
+      <drivestart driveindex="2,8" spot="V53" vh="V" clock="12:01" poss="V,V53,12:01"></drivestart>  
+      <play context="V,1,10,V53" spot="MTL53" down="1" togo="10" hasball="MTL" text="Merton Theagene rush for 3 yards to the CON54 (Nelson Tawah), clock 12:01." newcontext="V,2,7,H54" type="R" clock="12:01" playid="2,1,8"> 
+        <p_ru gain="3" vh="V" name="Merton Theagene"></p_ru>  
+        <p_tk vh="H" name="Nelson Tawah"></p_tk> 
+      </play>  
+      <play context="V,2,7,H54" spot="CON54" down="2" togo="7" hasball="MTL" text="Pepe Gonzalez pass complete to Enrique Jaimes Leclair for 50 yards to the CON04 (Jonathan Mambila), PENALTY CON offside defense declined, clock 12:01." newcontext="V,1,0,H04" type="P" clock="12:01" playid="2,2,9"> 
+        <p_pa gain="50" rcv="1" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Jonathan Mambila"></p_tk>  
+        <p_pn code="OD" vh="H" result="DECLINE" type="Offside Defense"></p_pn> 
+      </play>  
+      <play context="V,1,0,H04" spot="CON04" down="1" togo="0" hasball="MTL" text="Pepe Gonzalez pass incomplete (Gabriel Morrisette), clock 12:01." newcontext="V,2,0,H04" type="P" clock="12:01" playid="2,3,10"> 
+        <p_pa vh="V" qb="Pepe Gonzalez" result="INC"></p_pa>  
+        <p_bu vh="H" name="Gabriel Morrisette"></p_bu> 
+      </play>  
+      <play context="V,2,0,H04" spot="CON04" down="2" togo="0" hasball="MTL" text="Pepe Gonzalez rush for 4 yards to the CON00, TOUCHDOWN, clock 09:49." newcontext="V,1,0,H05" type="R" clock="09:49" score="Y" playid="2,4,11"> 
+        <p_ru gain="4" vh="V" name="Pepe Gonzalez"></p_ru> 
+      </play>  
+      <play context="V,1,0,H05" spot="CON05" down="1" togo="0" hasball="MTL" text="Etienne Jacques kick attempt good, clock 09:49." newcontext="V,1,0,V45" type="X" clock="09:49" score="Y" playid="2,5,12"> 
+        <p_pat vh="V" qb="Etienne Jacques" type="K" result="GOOD" score="Y" name="Etienne Jacques"></p_pat> 
+      </play>  
+      <score V="6" H="0"></score>  
+      <drivesum driveindex="2" complete="Y" plays="4" yards="57" top="02:12"></drivesum>  
+      <play context="V,1,10,V45" spot="MTL45" down="1" togo="10" hasball="MTL" text="Etienne Jacques kickoff 61 yards to the CON04, Samuel Roy return 16 yards to the CON20 (Mathis Berube), clock 09:39." newcontext="H,1,10,H20" type="K" clock="09:39" playid="2,6,13"> 
+        <p_ko gain="61" vh="V" name="Etienne Jacques"></p_ko>  
+        <p_kr gain="16" vh="H" name="Samuel Roy"></p_kr>  
+        <p_tk vh="V" name="Mathis Berube"></p_tk> 
+      </play>  
+      <drivestart driveindex="3,14" spot="H20" vh="H" clock="09:39" poss="H,H20,09:39"></drivestart>  
+      <play context="H,1,10,H20" spot="CON20" down="1" togo="10" hasball="CON" text="Glenn Valentine pass incomplete to Alexis Leclair, clock 09:39." newcontext="H,2,10,H20" type="P" clock="09:39" playid="3,1,14"> 
+        <p_pa rcv="7" vh="H" qb="Glenn Valentine" result="INC"></p_pa> 
+      </play>  
+      <play context="H,2,10,H20" spot="CON20" down="2" togo="10" hasball="CON" text="Timeout Concordia, clock 09:06." newcontext="H,2,10,H20" clock="09:06" playid="3,2,15"> 
+        <p_to vh="H" team="Concordia"></p_to> 
+      </play>  
+      <play context="H,2,10,H20" spot="CON20" down="2" togo="10" hasball="CON" text="Xavier Girard rush for loss of 1 yard to the CON19 (Mukendi Jhonathan Mutombo; Benjamin McDougall), clock 09:06." newcontext="H,3,11,H19" type="R" clock="09:06" playid="3,3,16"> 
+        <p_ru gain="-1" vh="H" name="Xavier Girard"></p_ru>  
+        <p_tk vh="V" name="Mukendi Jhonathan Mutombo"></p_tk>  
+        <p_tk vh="V" name="Benjamin McDougall" assist="Y"></p_tk> 
+      </play>  
+      <play context="H,3,11,H19" spot="CON19" down="3" togo="11" hasball="CON" text="TEAM rush for loss of 19 yards to the CON00 (TEAM), TEAM safety, MTL ball on MTL35, clock 08:29." newcontext="V,1,10,V35" type="R" clock="08:29" score="Y" playid="3,4,17"> 
+        <p_ru gain="-19" vh="H" name="TEAM"></p_ru>  
+        <p_tk vh="V" name="TEAM"></p_tk> 
+      </play>  
+      <score V="9" H="0"></score>  
+      <play context="V,1,10,V35" spot="MTL35" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez pass complete to Enrique Jaimes Leclair for 1 yard to the MTL36 (Joseph Mendel), clock 08:29." newcontext="V,2,9,V36" type="P" clock="08:29" playid="3,5,18"> 
+        <p_pa gain="1" rcv="1" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Joseph Mendel"></p_tk> 
+      </play>  
+      <play context="V,2,9,V36" spot="MTL36" down="2" togo="9" hasball="MTL" text="Pepe Gonzalez pass complete to Remy Dumas for 21 yards to the CON53, clock 08:29." newcontext="V,1,10,H53" type="P" clock="08:29" playid="3,6,19"> 
+        <p_pa gain="21" rcv="85" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa> 
+      </play>  
+      <play context="V,1,10,H53" spot="CON53" down="1" togo="10" hasball="MTL" text="Gregory Mulenda-St-Pierre rush for 4 yards to the CON49 (Carter Soles), clock 08:29." newcontext="V,2,6,H49" type="R" clock="08:29" playid="3,7,20"> 
+        <p_ru gain="4" vh="V" name="Gregory Mulenda-St-Pierre"></p_ru>  
+        <p_tk vh="H" name="Carter Soles"></p_tk> 
+      </play>  
+      <play context="V,2,6,H49" spot="CON49" down="2" togo="6" hasball="MTL" text="Pepe Gonzalez pass complete to Mamadou Ba for 49 yards to the CON00, TOUCHDOWN, clock 06:27." newcontext="V,1,0,H05" type="P" clock="06:27" score="Y" playid="3,8,21"> 
+        <p_pa gain="49" rcv="3" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa> 
+      </play>  
+      <play context="V,1,0,H05" spot="CON05" down="1" togo="0" hasball="MTL" text="Etienne Jacques kick attempt good, clock 06:27." newcontext="V,1,0,V45" type="X" clock="06:27" score="Y" playid="3,9,22"> 
+        <p_pat vh="V" qb="Etienne Jacques" type="K" result="GOOD" score="Y" name="Etienne Jacques"></p_pat> 
+      </play>  
+      <score V="15" H="0"></score>  
+      <drivesum driveindex="3" complete="Y" plays="7" yards="55" top="03:12"></drivesum>  
+      <play context="V,1,10,V45" spot="MTL45" down="1" togo="10" hasball="MTL" text="Etienne Jacques kickoff 58 yards to the CON07, Samuel Roy return 23 yards to the CON30 (Jean-Gabriel Mecteau), clock 06:20." newcontext="H,1,10,H30" type="K" clock="06:20" playid="3,10,23"> 
+        <p_ko gain="58" vh="V" name="Etienne Jacques"></p_ko>  
+        <p_kr gain="23" vh="H" name="Samuel Roy"></p_kr>  
+        <p_tk vh="V" name="Jean-Gabriel Mecteau"></p_tk> 
+      </play>  
+      <drivestart driveindex="4,24" spot="H30" vh="H" clock="06:20" poss="H,H30,06:20"></drivestart>  
+      <play context="H,1,10,H30" spot="CON30" down="1" togo="10" hasball="CON" text="Samuel Roy rush for 3 yards to the CON33 (Mukendi Jhonathan Mutombo), clock 06:20." newcontext="H,2,7,H33" type="R" clock="06:20" playid="4,1,24"> 
+        <p_ru gain="3" vh="H" name="Samuel Roy"></p_ru>  
+        <p_tk vh="V" name="Mukendi Jhonathan Mutombo"></p_tk> 
+      </play>  
+      <play context="H,2,7,H33" spot="CON33" down="2" togo="7" hasball="CON" text="Glenn Valentine pass incomplete to Ely Rivest, PENALTY CON holding declined, clock 06:20." newcontext="H,3,7,H33" type="P" clock="06:20" playid="4,2,25"> 
+        <p_pa rcv="2" vh="H" qb="Glenn Valentine" result="INC"></p_pa>  
+        <p_pn code="HO" vh="H" result="DECLINE" type="Holding"></p_pn> 
+      </play>  
+      <play context="H,3,7,H33" spot="CON33" down="3" togo="7" hasball="CON" text="Adrian KLINDZIC-DOVIAL punt 42 yards to the MTL35, Frederic Dodd return 0 yards to the MTL35, fumble forced by TEAM, fumble by Frederic Dodd recovered by CON Samuel Morrisette at MTL34, clock 04:52." newcontext="H,1,10,V34" type="U" clock="04:52" turnover="F" playid="4,3,26"> 
+        <p_pu gain="42" vh="H" name="Adrian KLINDZIC-DOVIAL"></p_pu>  
+        <p_pr gain="0" vh="V" name="Frederic Dodd"></p_pr>  
+        <p_fumb at="V34" frname="Samuel Morrisette" frvh="H" name="Frederic Dodd" vh="V"></p_fumb>  
+        <p_tk ff="Y" vh="V" name="TEAM"></p_tk> 
+      </play>  
+      <drivesum driveindex="4" complete="Y" plays="2" yards="3" top="01:28"></drivesum>  
+      <drivestart driveindex="5,27" spot="V34" vh="H" clock="04:52" poss="H,V34,04:52"></drivestart>  
+      <play context="H,1,10,V34" spot="MTL34" down="1" togo="10" hasball="CON" text="Glenn Valentine pass complete to Darius Simmons for 5 yards to the MTL29 (Mathis Berube), clock 04:52." newcontext="H,2,5,V29" type="P" clock="04:52" playid="6,1,27"> 
+        <p_pa gain="5" rcv="22" vh="H" qb="Glenn Valentine" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Mathis Berube"></p_tk> 
+      </play>  
+      <play context="H,2,5,V29" spot="MTL29" down="2" togo="5" hasball="CON" text="Glenn Valentine pass incomplete to Ely Rivest, clock 04:52." newcontext="H,3,5,V29" type="P" clock="04:52" playid="6,2,28"> 
+        <p_pa rcv="2" vh="H" qb="Glenn Valentine" result="INC"></p_pa> 
+      </play>  
+      <play context="H,3,5,V29" spot="MTL29" down="3" togo="5" hasball="CON" text="Cheikh Hane field goal attempt from 55 MISSED, kick to MTL-19, clock 04:52, Remy Dumas return 21 yards to the MTL02, clock 04:52." newcontext="V,1,10,V02" type="F" clock="04:52" playid="6,3,29"> 
+        <p_fg vh="H" name="Cheikh Hane" distance="55" result="RETURNED"></p_fg>  
+        <p_fr gain="21" vh="V" name="Remy Dumas"></p_fr> 
+      </play>  
+      <drivesum driveindex="6" complete="Y" plays="3" yards="5" top="00:00"></drivesum>  
+      <play context="V,1,10,V02" spot="MTL02" down="1" togo="10" hasball="MTL" text="MTL ball on MTL20, clock 04:52." newcontext="V,1,10,V20" clock="04:52" playid="6,4,30"></play>  
+      <play context="V,1,10,V20" spot="MTL20" down="1" togo="10" hasball="MTL" text="1st and 10, clock 04:52." newcontext="V,1,10,V20" clock="04:52" playid="6,5,31"></play>  
+      <play context="V,1,10,V20" spot="MTL20" down="1" togo="10" hasball="MTL" text="Merton Theagene rush for 9 yards to the MTL29 (Nelson Tawah), clock 04:52." newcontext="V,2,1,V29" type="R" clock="04:52" playid="6,6,32"> 
+        <p_ru gain="9" vh="V" name="Merton Theagene"></p_ru>  
+        <p_tk vh="H" name="Nelson Tawah"></p_tk> 
+      </play>  
+      <play context="V,2,1,V29" spot="MTL29" down="2" togo="1" hasball="MTL" text="Mathieu Barsalou rush for no gain to the MTL29 (Gabriel Morrisette), PENALTY CON offside 5 yards to the MTL34, NO PLAY, clock 04:52." newcontext="V,1,10,V34" type="R" clock="04:52" playid="6,7,33"> 
+        <p_pn code="OS" vh="H" result="ACCEPT" at="V29" yards="5" type="Offside"></p_pn> 
+      </play>  
+      <play context="V,1,10,V34" spot="MTL34" down="1" togo="10" hasball="MTL" text="Merton Theagene rush for 15 yards to the MTL49 (Carter Soles), clock 04:52." newcontext="V,1,10,V49" type="R" clock="04:52" playid="6,8,34"> 
+        <p_ru gain="15" vh="V" name="Merton Theagene"></p_ru>  
+        <p_tk vh="H" name="Carter Soles"></p_tk> 
+      </play>  
+      <play context="V,1,10,V49" spot="MTL49" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez rush for 19 yards to the CON42, PENALTY MTL unnecessary roughness 15 yards to the MTL53, clock 04:52." newcontext="V,1,10,V53" type="R" clock="04:52" playid="6,9,35"> 
+        <p_ru gain="19" vh="V" name="Pepe Gonzalez"></p_ru>  
+        <p_pn code="UNR" vh="V" result="ACCEPT" at="H42" yards="15" type="Unnecessary Roughness"></p_pn> 
+      </play>  
+      <play context="V,1,10,V53" spot="MTL53" down="1" togo="10" hasball="MTL" text="Merton Theagene rush for 7 yards to the CON50 (Michael Aoun), clock 04:52." newcontext="V,2,3,H50" type="R" clock="04:52" playid="6,10,36"> 
+        <p_ru gain="7" vh="V" name="Merton Theagene"></p_ru>  
+        <p_tk vh="H" name="Michael Aoun"></p_tk> 
+      </play>  
+      <play context="V,2,3,H50" spot="CON50" down="2" togo="3" hasball="MTL" text="Merton Theagene rush for no gain to the CON50 (Nelson Tawah), clock 04:52." newcontext="V,3,3,H50" type="R" clock="04:52" playid="6,11,37"> 
+        <p_ru gain="0" vh="V" name="Merton Theagene"></p_ru>  
+        <p_tk vh="H" name="Nelson Tawah"></p_tk> 
+      </play>  
+      <play context="V,3,3,H50" spot="CON50" down="3" togo="3" hasball="MTL" text="Sebastien Garrigues punt 30 yards to the CON20, Ethan Alexandre return 0 yards to the CON20, PENALTY MTL ny declined, PENALTY MTL hands to the face 10 yards to the CON30, clock 00:24." newcontext="H,1,10,H30" type="U" clock="00:24" playid="6,12,38"> 
+        <p_pu gain="30" vh="V" name="Sebastien Garrigues"></p_pu>  
+        <p_pr gain="0" vh="H" name="Ethan Alexandre"></p_pr>  
+        <p_pn code="NY" vh="V" result="DECLINE" type="NY"></p_pn>  
+        <p_pn code="HTF" vh="V" result="ACCEPT" at="H20" yards="10" type="Hands to the face"></p_pn> 
+      </play>  
+      <drivestart driveindex="7,39" spot="H30" vh="H" clock="00:24" poss="H,H30,00:24"></drivestart>  
+      <play context="H,1,10,H30" spot="CON30" down="1" togo="10" hasball="CON" text="Xavier Girard rush for 3 yards to the CON33 (Gabriel Perron), clock 00:24." newcontext="H,2,7,H33" type="R" clock="00:24" playid="7,1,39"> 
+        <p_ru gain="3" vh="H" name="Xavier Girard"></p_ru>  
+        <p_tk vh="V" name="Gabriel Perron"></p_tk> 
+      </play>  
+      <play context="H,2,7,H33" spot="CON33" down="2" togo="7" hasball="CON" text="Glenn Valentine pass incomplete to Darius Simmons, PENALTY MTL cr 10 yards to the CON43, clock 00:24." newcontext="H,1,10,H43" type="P" clock="00:24" playid="7,2,40"> 
+        <p_pa rcv="22" vh="H" qb="Glenn Valentine" result="INC"></p_pa>  
+        <p_pn code="CR" vh="V" result="ACCEPT" at="H33" yards="10" type="CR"></p_pn> 
+      </play>  
+      <play context="H,1,10,H43" spot="CON43" down="1" togo="10" hasball="CON" text="Glenn Valentine pass incomplete to William Chamberland, clock 00:24." newcontext="H,2,10,H43" type="P" clock="00:24" playid="7,3,41"> 
+        <p_pa rcv="10" vh="H" qb="Glenn Valentine" result="INC"></p_pa> 
+      </play>  
+      <endqtr></endqtr> 
+    </qtr>  
+    <qtr number="2" text="2nd"> 
+      <play context="H,2,10,H43" spot="CON43" down="2" togo="10" hasball="CON" text="Start of 2nd quarter, clock 15:00, CON ball on CON43, clock 15:00." newcontext="H,2,10,H43" type="#" clock="15:00" playid="7,4,42"></play>  
+      <play context="H,2,10,H43" spot="CON43" down="2" togo="10" hasball="CON" text="Glenn Valentine pass complete to Samuel Roy for 12 yards to the 55 yardline (Samuel Lapierre), PENALTY MTL illegal participation 10 yards to the MTL45, clock 15:00." newcontext="H,1,10,V45" type="P" clock="15:00" playid="7,5,43"> 
+        <p_pa gain="12" rcv="25" vh="H" qb="Glenn Valentine" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Samuel Lapierre"></p_tk>  
+        <p_pn code="PA" vh="V" result="ACCEPT" at="H55" yards="10" type="Illegal Participation"></p_pn> 
+      </play>  
+      <play context="H,1,10,V45" spot="MTL45" down="1" togo="10" hasball="CON" text="Xavier Girard rush for 5 yards to the MTL40 (Elijah Cramaix), clock 15:00." newcontext="H,2,5,V40" type="R" clock="15:00" playid="7,6,44"> 
+        <p_ru gain="5" vh="H" name="Xavier Girard"></p_ru>  
+        <p_tk vh="V" name="Elijah Cramaix"></p_tk> 
+      </play>  
+      <play context="H,2,5,V40" spot="MTL40" down="2" togo="5" hasball="CON" text="Glenn Valentine pass intercepted by Elijah Cramaix at the MTL10, Elijah Cramaix return 59 yards to the CON41 (Samuel Roy), PENALTY CON holding declined, clock 13:09." newcontext="V,1,10,H41" type="P" clock="13:09" turnover="I" playid="7,7,45"> 
+        <p_pa vh="H" qb="Glenn Valentine" result="INT"></p_pa>  
+        <p_ir at="H41" gain="59" vh="V" name="Elijah Cramaix"></p_ir>  
+        <p_tk vh="H" name="Samuel Roy"></p_tk>  
+        <p_pn code="HO" vh="H" result="DECLINE" type="Holding"></p_pn> 
+      </play>  
+      <drivesum driveindex="7" complete="Y" plays="6" yards="40" top="02:15"></drivesum>  
+      <drivestart driveindex="8,46" spot="H41" vh="V" clock="13:09" poss="V,H41,13:09"></drivestart>  
+      <play context="V,1,10,H41" spot="CON41" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez pass incomplete to Enrique Jaimes Leclair, clock 13:09." newcontext="V,2,10,H41" type="P" clock="13:09" playid="8,1,46"> 
+        <p_pa rcv="1" vh="V" qb="Pepe Gonzalez" result="INC"></p_pa> 
+      </play>  
+      <play context="V,2,10,H41" spot="CON41" down="2" togo="10" hasball="MTL" text="Pepe Gonzalez pass complete to Iraghi Muganda for 31 yards to the CON10 (Joseph Mendel), clock 13:09." newcontext="V,1,0,H10" type="P" clock="13:09" playid="8,2,47"> 
+        <p_pa gain="31" rcv="15" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Joseph Mendel"></p_tk> 
+      </play>  
+      <play context="V,1,0,H10" spot="CON10" down="1" togo="0" hasball="MTL" text="Pepe Gonzalez pass incomplete to Ralph Canal-Charles, PENALTY CON defense pass interference 9 yards to the CON01, NO PLAY, clock 13:09." newcontext="V,1,0,H01" type="P" clock="13:09" playid="8,3,48"> 
+        <p_pn code="DPI" vh="H" result="ACCEPT" at="H10" yards="9" type="Defense Pass Interference"></p_pn> 
+      </play>  
+      <play context="V,1,0,H01" spot="CON01" down="1" togo="0" hasball="MTL" text="Mathieu Barsalou rush for 1 yard to the CON00, TOUCHDOWN, clock 11:30." newcontext="V,1,0,H05" type="R" clock="11:30" score="Y" playid="8,4,49"> 
+        <p_ru gain="1" vh="V" name="Mathieu Barsalou"></p_ru> 
+      </play>  
+      <play context="V,1,0,H05" spot="CON05" down="1" togo="0" hasball="MTL" text="Etienne Jacques kick attempt good, clock 11:30." newcontext="V,1,0,V45" type="X" clock="11:30" score="Y" playid="8,5,50"> 
+        <p_pat vh="V" qb="Etienne Jacques" type="K" result="GOOD" score="Y" name="Etienne Jacques"></p_pat> 
+      </play>  
+      <score V="22" H="0"></score>  
+      <drivesum driveindex="8" complete="Y" plays="3" yards="41" top="01:39"></drivesum>  
+      <play context="V,1,10,V45" spot="MTL45" down="1" togo="10" hasball="MTL" text="Etienne Jacques kickoff 61 yards to the CON04, Samuel Roy return 20 yards to the CON24 (Benjamin Blaise), clock 11:24." newcontext="H,1,10,H24" type="K" clock="11:24" playid="8,6,51"> 
+        <p_ko gain="61" vh="V" name="Etienne Jacques"></p_ko>  
+        <p_kr gain="20" vh="H" name="Samuel Roy"></p_kr>  
+        <p_tk vh="V" name="Benjamin Blaise"></p_tk> 
+      </play>  
+      <drivestart driveindex="9,52" spot="H24" vh="H" clock="11:24" poss="H,H24,11:24"></drivestart>  
+      <play context="H,1,10,H24" spot="CON24" down="1" togo="10" hasball="CON" text="Glenn Valentine pass complete to Ely Rivest for 24 yards to the CON48, clock 11:24." newcontext="H,1,10,H48" type="P" clock="11:24" playid="9,1,52"> 
+        <p_pa gain="24" rcv="2" vh="H" qb="Glenn Valentine" result="COMP"></p_pa> 
+      </play>  
+      <play context="H,1,10,H48" spot="CON48" down="1" togo="10" hasball="CON" text="Glenn Valentine rush for 7 yards to the 55 yardline (Mathis Berube), clock 11:24." newcontext="H,2,3,H55" type="R" clock="11:24" playid="9,2,53"> 
+        <p_ru gain="7" vh="H" name="Glenn Valentine"></p_ru>  
+        <p_tk vh="V" name="Mathis Berube"></p_tk> 
+      </play>  
+      <play context="H,2,3,H55" spot="CON55" down="2" togo="3" hasball="CON" text="Timeout Montreal, clock 10:10." newcontext="H,2,3,H55" clock="10:10" playid="9,3,54"> 
+        <p_to vh="V" team="Montreal"></p_to> 
+      </play>  
+      <play context="H,2,3,H55" spot="CON55" down="2" togo="3" hasball="CON" text="Glenn Valentine pass incomplete to Cedrick St-Laurent, clock 10:10." newcontext="H,3,3,H55" type="P" clock="10:10" playid="9,4,55"> 
+        <p_pa rcv="88" vh="H" qb="Glenn Valentine" result="INC"></p_pa> 
+      </play>  
+      <play context="H,3,3,H55" spot="CON55" down="3" togo="3" hasball="CON" text="Adrian KLINDZIC-DOVIAL punt 32 yards to the MTL23, Frederic Dodd return 0 yards to the MTL23, PENALTY CON holding 10 yards to the MTL33, clock 09:23." newcontext="V,1,10,V33" type="U" clock="09:23" playid="9,5,56"> 
+        <p_pu gain="32" vh="H" name="Adrian KLINDZIC-DOVIAL"></p_pu>  
+        <p_pr gain="0" vh="V" name="Frederic Dodd"></p_pr>  
+        <p_pn code="HO" vh="H" result="ACCEPT" at="V23" yards="10" type="Holding"></p_pn> 
+      </play>  
+      <drivesum driveindex="9" complete="Y" plays="3" yards="31" top="02:01"></drivesum>  
+      <drivestart driveindex="10,57" spot="V33" vh="V" clock="09:23" poss="V,V33,09:23"></drivestart>  
+      <play context="V,1,10,V33" spot="MTL33" down="1" togo="10" hasball="MTL" text="Alexandre Normandin rush for 3 yards to the MTL36 (Mathis Tremblay), clock 09:23." newcontext="V,2,7,V36" type="R" clock="09:23" playid="10,1,57"> 
+        <p_ru gain="3" vh="V" name="Alexandre Normandin"></p_ru>  
+        <p_tk vh="H" name="Mathis Tremblay"></p_tk> 
+      </play>  
+      <play context="V,2,7,V36" spot="MTL36" down="2" togo="7" hasball="MTL" text="Pepe Gonzalez pass complete to Enrique Jaimes Leclair for 16 yards to the MTL52, PENALTY CON unnecessary roughness 15 yards to the CON43, clock 09:23." newcontext="V,1,10,H43" type="P" clock="09:23" playid="10,2,58"> 
+        <p_pa gain="16" rcv="1" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_pn code="UNR" vh="H" result="ACCEPT" at="V52" yards="15" type="Unnecessary Roughness"></p_pn> 
+      </play>  
+      <play context="V,1,10,H43" spot="CON43" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez pass complete to Iraghi Muganda for 7 yards to the CON36 (Carter Soles), clock 09:23." newcontext="V,2,3,H36" type="P" clock="09:23" playid="10,3,59"> 
+        <p_pa gain="7" rcv="15" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Carter Soles"></p_tk> 
+      </play>  
+      <play context="V,2,3,H36" spot="CON36" down="2" togo="3" hasball="MTL" text="Pepe Gonzalez pass complete to Enrique Jaimes Leclair for 7 yards to the CON29 (Coslens Clairveaux), clock 09:23." newcontext="V,1,10,H29" type="P" clock="09:23" playid="10,4,60"> 
+        <p_pa gain="7" rcv="1" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Coslens Clairveaux"></p_tk> 
+      </play>  
+      <play context="V,1,10,H29" spot="CON29" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez pass complete to Iraghi Muganda for 4 yards to the CON25 (Coslens Clairveaux), clock 09:23." newcontext="V,2,6,H25" type="P" clock="09:23" playid="10,5,61"> 
+        <p_pa gain="4" rcv="15" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Coslens Clairveaux"></p_tk> 
+      </play>  
+      <play context="V,2,6,H25" spot="CON25" down="2" togo="6" hasball="MTL" text="Pepe Gonzalez pass complete to Enrique Jaimes Leclair for 3 yards to the CON22 (Joseph Mendel), clock 09:23." newcontext="V,3,3,H22" type="P" clock="09:23" playid="10,6,62"> 
+        <p_pa gain="3" rcv="1" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Joseph Mendel"></p_tk> 
+      </play>  
+      <play context="V,3,3,H22" spot="CON22" down="3" togo="3" hasball="MTL" text="Etienne Jacques field goal attempt from 29 GOOD, CON ball on CON35, clock 06:18." newcontext="H,1,10,H35" type="F" clock="06:18" score="Y" playid="10,7,63"> 
+        <p_fg vh="V" name="Etienne Jacques" distance="29" result="GOOD" score="Y"></p_fg> 
+      </play>  
+      <score V="26" H="0"></score>  
+      <drivesum driveindex="10" complete="Y" plays="7" yards="55" top="03:05"></drivesum>  
+      <play context="H,1,10,H35" spot="CON35" down="1" togo="10" hasball="CON" text="William Chamberland rush for 2 yards to the CON37 (Racim-Kais Bachammar), clock 06:18." newcontext="H,2,8,H37" type="R" clock="06:18" playid="10,8,64"> 
+        <p_ru gain="2" vh="H" name="William Chamberland"></p_ru>  
+        <p_tk vh="V" name="Racim-Kais Bachammar"></p_tk> 
+      </play>  
+      <play context="H,2,8,H37" spot="CON37" down="2" togo="8" hasball="CON" text="Glenn Valentine pass complete to William Chamberland for 4 yards to the CON41 (Benjamin McDougall), clock 06:18." newcontext="H,3,4,H41" type="P" clock="06:18" playid="10,9,65"> 
+        <p_pa gain="4" rcv="10" vh="H" qb="Glenn Valentine" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Benjamin McDougall"></p_tk> 
+      </play>  
+      <play context="H,3,4,H41" spot="CON41" down="3" togo="4" hasball="CON" text="Adrian KLINDZIC-DOVIAL punt 41 yards to the MTL28, Frederic Dodd return 1 yards to the MTL29 (Philippe St Laurent), PENALTY CON ny 5 yards to the MTL24, PENALTY MTL holding 0 yards to the MTL24, clock 04:49." newcontext="V,1,10,V24" type="U" clock="04:49" playid="10,10,66"> 
+        <p_pu gain="41" vh="H" name="Adrian KLINDZIC-DOVIAL"></p_pu>  
+        <p_pr gain="1" vh="V" name="Frederic Dodd"></p_pr>  
+        <p_tk vh="H" name="Philippe St Laurent"></p_tk>  
+        <p_pn code="NY" vh="H" result="ACCEPT" at="V29" yards="5" type="NY"></p_pn>  
+        <p_pn code="HO" vh="V" result="ACCEPT" at="V24" yards="0" type="Holding"></p_pn> 
+      </play>  
+      <drivestart driveindex="11,67" spot="V24" vh="V" clock="04:49" poss="V,V24,04:49"></drivestart>  
+      <play context="V,1,10,V24" spot="MTL24" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez pass incomplete to Mathieu Barsalou, clock 04:49." newcontext="V,2,10,V24" type="P" clock="04:49" playid="11,1,67"> 
+        <p_pa rcv="44" vh="V" qb="Pepe Gonzalez" result="INC"></p_pa> 
+      </play>  
+      <play context="V,2,10,V24" spot="MTL24" down="2" togo="10" hasball="MTL" text="Pepe Gonzalez pass incomplete to Enrique Jaimes Leclair, clock 04:49." newcontext="V,3,10,V24" type="P" clock="04:49" playid="11,2,68"> 
+        <p_pa rcv="1" vh="V" qb="Pepe Gonzalez" result="INC"></p_pa> 
+      </play>  
+      <play context="V,3,10,V24" spot="MTL24" down="3" togo="10" hasball="MTL" text="Sebastien Garrigues punt 35 yards to the CON51, out-of-bounds, PENALTY MTL holding 10 yards to the MTL14, NO PLAY, clock 04:01." newcontext="V,3,20,V14" type="U" clock="04:01" ob="y" playid="11,3,69"> 
+        <p_pn code="HO" vh="V" result="ACCEPT" at="V24" yards="10" type="Holding"></p_pn> 
+      </play>  
+      <drivesum driveindex="11" complete="Y" plays="2" yards="-10" top="01:13"></drivesum>  
+      <drivestart driveindex="12,70" spot="V14" vh="V" clock="03:36" poss="V,V14,03:36"></drivestart>  
+      <play context="V,3,20,V14" spot="MTL14" down="3" togo="20" hasball="MTL" text="PENALTY MTL tc 5 yards to the MTL09, clock 03:36." newcontext="V,3,25,V09" type="E" clock="03:36" playid="13,1,70"> 
+        <p_pn code="TC" vh="V" result="ACCEPT" at="V14" yards="5" type="TC"></p_pn> 
+      </play>  
+      <play context="V,3,25,V09" spot="MTL09" down="3" togo="25" hasball="MTL" text="TEAM rush for loss of 9 yards to the MTL00 (TEAM), TEAM safety, CON ball on CON35, clock 03:32." newcontext="H,1,10,H35" type="R" clock="03:32" score="Y" playid="13,2,71"> 
+        <p_ru gain="-9" vh="V" name="TEAM"></p_ru>  
+        <p_tk vh="H" name="TEAM"></p_tk> 
+      </play>  
+      <score V="26" H="2"></score>  
+      <play context="H,1,10,H35" spot="CON35" down="1" togo="10" hasball="CON" text="Glenn Valentine pass incomplete to Cedrick St-Laurent, clock 03:32." newcontext="H,2,10,H35" type="P" clock="03:32" playid="13,3,72"> 
+        <p_pa rcv="88" vh="H" qb="Glenn Valentine" result="INC"></p_pa> 
+      </play>  
+      <play context="H,2,10,H35" spot="CON35" down="2" togo="10" hasball="CON" text="Glenn Valentine pass complete to Darius Simmons for 5 yards to the CON40 (Elijah Cramaix), clock 03:32." newcontext="H,3,5,H40" type="P" clock="03:32" playid="13,4,73"> 
+        <p_pa gain="5" rcv="22" vh="H" qb="Glenn Valentine" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Elijah Cramaix"></p_tk> 
+      </play>  
+      <play context="H,3,5,H40" spot="CON40" down="3" togo="5" hasball="CON" text="Adrian KLINDZIC-DOVIAL punt 43 yards to the MTL27, Frederic Dodd return 13 yards to the MTL40 (David Ihaza), clock 02:31." newcontext="V,1,10,V40" type="U" clock="02:31" playid="13,5,74"> 
+        <p_pu gain="43" vh="H" name="Adrian KLINDZIC-DOVIAL"></p_pu>  
+        <p_pr gain="13" vh="V" name="Frederic Dodd"></p_pr>  
+        <p_tk vh="H" name="David Ihaza"></p_tk> 
+      </play>  
+      <drivesum driveindex="13" complete="Y" plays="3" yards="-9" top="01:05"></drivesum>  
+      <drivestart driveindex="14,75" spot="V40" vh="V" clock="02:31" poss="V,V40,02:31"></drivestart>  
+      <play context="V,1,10,V40" spot="MTL40" down="1" togo="10" hasball="MTL" text="Merton Theagene rush for 5 yards to the MTL45 (Paul Kenzy), clock 02:31." newcontext="V,2,5,V45" type="R" clock="02:31" playid="14,1,75"> 
+        <p_ru gain="5" vh="V" name="Merton Theagene"></p_ru>  
+        <p_tk vh="H" name="Paul Kenzy"></p_tk> 
+      </play>  
+      <play context="V,2,5,V45" spot="MTL45" down="2" togo="5" hasball="MTL" text="Pepe Gonzalez pass complete to Enrique Jaimes Leclair for 24 yards to the CON41 (Jean Sebastien Lamothe), clock 02:31." newcontext="V,1,10,H41" type="P" clock="02:31" playid="14,2,76"> 
+        <p_pa gain="24" rcv="1" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Jean Sebastien Lamothe"></p_tk> 
+      </play>  
+      <play context="V,1,10,H41" spot="CON41" down="1" togo="10" hasball="MTL" text="Merton Theagene rush for 17 yards to the CON24, clock 02:31." newcontext="V,1,10,H24" type="R" clock="02:31" playid="14,3,77"> 
+        <p_ru gain="17" vh="V" name="Merton Theagene"></p_ru> 
+      </play>  
+      <play context="V,1,10,H24" spot="CON24" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez pass incomplete to Mamadou Ba, clock 02:31." newcontext="V,2,10,H24" type="P" clock="02:31" playid="14,4,78"> 
+        <p_pa rcv="3" vh="V" qb="Pepe Gonzalez" result="INC"></p_pa> 
+      </play>  
+      <play context="V,2,10,H24" spot="CON24" down="2" togo="10" hasball="MTL" text="Pepe Gonzalez pass incomplete to Mikael Koloma, clock 02:31." newcontext="V,3,10,H24" type="P" clock="02:31" playid="14,5,79"> 
+        <p_pa rcv="5" vh="V" qb="Pepe Gonzalez" result="INC"></p_pa> 
+      </play>  
+      <play context="V,3,10,H24" spot="CON24" down="3" togo="10" hasball="MTL" text="Etienne Jacques field goal attempt from 51 MISSED - short, spot at CON24, Etienne Jacques rouge, CON ball on CON35, clock 02:31." newcontext="H,1,10,H35" type="F" clock="02:31" score="Y" playid="14,6,80"> 
+        <p_fg vh="V" name="Etienne Jacques" distance="51" result="MISSED"></p_fg> 
+      </play>  
+      <score V="27" H="2"></score>  
+      <drivesum driveindex="14" complete="Y" plays="6" yards="46" top="00:00"></drivesum>  
+      <drivestart driveindex="15,81" spot="H35" vh="H" clock="02:31" poss="H,H35,02:31"></drivestart>  
+      <play context="H,1,10,H35" spot="CON35" down="1" togo="10" hasball="CON" text="Xavier Girard rush for 13 yards to the CON48 (Gabriel Perron), clock 02:31." newcontext="H,1,10,H48" type="R" clock="02:31" playid="15,1,81"> 
+        <p_ru gain="13" vh="H" name="Xavier Girard"></p_ru>  
+        <p_tk vh="V" name="Gabriel Perron"></p_tk> 
+      </play>  
+      <play context="H,1,10,H48" spot="CON48" down="1" togo="10" hasball="CON" text="Glenn Valentine pass intercepted by Alessio Carmosino at the MTL51, Alessio Carmosino return 0 yards to the MTL51 (Ely Rivest), clock 02:31." newcontext="V,1,10,V51" type="P" clock="02:31" turnover="I" playid="15,2,82"> 
+        <p_pa vh="H" qb="Glenn Valentine" result="INT"></p_pa>  
+        <p_ir at="V51" gain="0" vh="V" name="Alessio Carmosino"></p_ir>  
+        <p_tk vh="H" name="Ely Rivest"></p_tk> 
+      </play>  
+      <drivesum driveindex="15" complete="Y" plays="2" yards="13" top="01:37"></drivesum>  
+      <drivestart driveindex="16,83" spot="V51" vh="V" clock="00:54" poss="V,V51,00:54"></drivestart>  
+      <play context="V,1,10,V51" spot="MTL51" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez pass complete to Enrique Jaimes Leclair for 44 yards to the CON15 (Jean Sebastien Lamothe), clock 00:54." newcontext="V,1,10,H15" type="P" clock="00:54" playid="16,1,83"> 
+        <p_pa gain="44" rcv="1" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Jean Sebastien Lamothe"></p_tk> 
+      </play>  
+      <play context="V,1,10,H15" spot="CON15" down="1" togo="10" hasball="MTL" text="PENALTY MTL illegal procedure 5 yards to the CON20, clock 00:54." newcontext="V,1,15,H20" type="E" clock="00:54" playid="16,2,84"> 
+        <p_pn code="IP" vh="V" result="ACCEPT" at="H15" yards="5" type="Illegal Procedure"></p_pn> 
+      </play>  
+      <play context="V,1,15,H20" spot="CON20" down="1" togo="15" hasball="MTL" text="Pepe Gonzalez pass complete to Jayden Theodore for 5 yards to the CON15 (Coslens Clairveaux), PENALTY CON unnecessary roughness 14 yards to the CON01, clock 00:54." newcontext="V,1,0,H01" type="P" clock="00:54" playid="16,3,85"> 
+        <p_pa gain="5" rcv="19" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Coslens Clairveaux"></p_tk>  
+        <p_pn code="UNR" vh="H" result="ACCEPT" at="H15" yards="14" type="Unnecessary Roughness"></p_pn> 
+      </play>  
+      <play context="V,1,0,H01" spot="CON01" down="1" togo="0" hasball="MTL" text="Mathieu Barsalou rush for 1 yard to the CON00, TOUCHDOWN, clock 00:29." newcontext="V,1,0,H05" type="R" clock="00:29" score="Y" playid="16,4,86"> 
+        <p_ru gain="1" vh="V" name="Mathieu Barsalou"></p_ru> 
+      </play>  
+      <play context="V,1,0,H05" spot="CON05" down="1" togo="0" hasball="MTL" text="Etienne Jacques kick attempt good, clock 00:29." newcontext="V,1,0,V45" type="X" clock="00:29" score="Y" playid="16,5,87"> 
+        <p_pat vh="V" qb="Etienne Jacques" type="K" result="GOOD" score="Y" name="Etienne Jacques"></p_pat> 
+      </play>  
+      <score V="33" H="2"></score>  
+      <drivesum driveindex="16" complete="Y" plays="3" yards="59" top="00:25"></drivesum>  
+      <play context="V,1,10,V45" spot="MTL45" down="1" togo="10" hasball="MTL" text="Etienne Jacques kickoff 56 yards to the CON09, Samuel Roy return 13 yards to the CON22 (Jamyson Goudreau), clock 00:20." newcontext="H,1,10,H22" type="K" clock="00:20" playid="16,6,88"> 
+        <p_ko gain="56" vh="V" name="Etienne Jacques"></p_ko>  
+        <p_kr gain="13" vh="H" name="Samuel Roy"></p_kr>  
+        <p_tk vh="V" name="Jamyson Goudreau"></p_tk> 
+      </play>  
+      <drivestart driveindex="17,89" spot="H22" vh="H" clock="00:20" poss="H,H22,00:20"></drivestart>  
+      <play context="H,1,10,H22" spot="CON22" down="1" togo="10" hasball="CON" text="Xavier Girard rush for 7 yards to the CON29 (Jean-Gabriel Mecteau), clock 00:20." newcontext="H,2,3,H29" type="R" clock="00:20" playid="17,1,89"> 
+        <p_ru gain="7" vh="H" name="Xavier Girard"></p_ru>  
+        <p_tk vh="V" name="Jean-Gabriel Mecteau"></p_tk> 
+      </play>  
+      <play context="H,2,3,H29" spot="CON29" down="2" togo="3" hasball="CON" text="Glenn Valentine rush for loss of 1 yard to the CON28, clock 00:20." newcontext="H,3,4,H28" type="R" clock="00:20" playid="17,2,90"> 
+        <p_ru gain="-1" vh="H" name="Glenn Valentine"></p_ru> 
+      </play>  
+      <play context="H,3,4,H28" spot="CON28" down="3" togo="4" hasball="CON" text="clock 00:00." newcontext="H,3,4,H28" clock="00:00" playid="17,3,91"></play>  
+      <play context="H,3,4,H28" spot="CON28" down="3" togo="4" hasball="CON" text="CON ball on CON28, clock 00:00." newcontext="H,3,10,H28" clock="00:00" playid="17,4,92"></play>  
+      <play context="H,3,10,H28" spot="CON28" down="3" togo="10" hasball="CON" text="3rd and 4, clock 00:00." newcontext="H,3,4,H28" clock="00:00" playid="17,5,93"></play>  
+      <endqtr></endqtr> 
+    </qtr>  
+    <qtr number="3" text="3rd"> 
+      <play context="H,3,4,H28" spot="CON28" down="3" togo="4" hasball="CON" text="CON ball on CON45, Start of 3rd quarter, clock 15:00, CON ball on CON45, clock 15:00." newcontext="H,3,10,H45" type="#" clock="15:00" playid="17,6,94"></play>  
+      <drivesum driveindex="17" complete="Y" plays="2" yards="6" top="00:26"></drivesum>  
+      <play context="H,3,10,H45" spot="CON45" down="3" togo="10" hasball="CON" text="Adrian KLINDZIC-DOVIAL kickoff 55 yards to the MTL10, Merton Theagene return 13 yards to the MTL23 (Samuel Roy), clock 14:54." newcontext="V,1,10,V23" type="K" clock="14:54" playid="17,7,95"> 
+        <p_ko gain="55" vh="H" name="Adrian KLINDZIC-DOVIAL"></p_ko>  
+        <p_kr gain="13" vh="V" name="Merton Theagene"></p_kr>  
+        <p_tk vh="H" name="Samuel Roy"></p_tk> 
+      </play>  
+      <drivestart driveindex="18,96" spot="V23" vh="V" clock="14:54" poss="V,V23,14:54"></drivestart>  
+      <play context="V,1,10,V23" spot="MTL23" down="1" togo="10" hasball="MTL" text="Redval Keita rush for 15 yards to the MTL38 (Jacob Belair), clock 14:54." newcontext="V,1,10,V38" type="R" clock="14:54" playid="18,1,96"> 
+        <p_ru gain="15" vh="V" name="Redval Keita"></p_ru>  
+        <p_tk vh="H" name="Jacob Belair"></p_tk> 
+      </play>  
+      <play context="V,1,10,V38" spot="MTL38" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez pass complete to Enrique Jaimes Leclair for 7 yards to the MTL45, clock 14:54." newcontext="V,2,3,V45" type="P" clock="14:54" playid="18,2,97"> 
+        <p_pa gain="7" rcv="1" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa> 
+      </play>  
+      <play context="V,2,3,V45" spot="MTL45" down="2" togo="3" hasball="MTL" text="Gregory Mulenda-St-Pierre rush for 4 yards to the MTL49 (Paul Kenzy), clock 14:54." newcontext="V,1,10,V49" type="R" clock="14:54" playid="18,3,98"> 
+        <p_ru gain="4" vh="V" name="Gregory Mulenda-St-Pierre"></p_ru>  
+        <p_tk vh="H" name="Paul Kenzy"></p_tk> 
+      </play>  
+      <play context="V,1,10,V49" spot="MTL49" down="1" togo="10" hasball="MTL" text="Pepe Gonzalez pass complete for 58 yards to the CON03 (Joseph Mendel), clock 14:54." newcontext="V,1,0,H03" type="P" clock="14:54" playid="18,4,99"> 
+        <p_pa gain="58" vh="V" qb="Pepe Gonzalez" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Joseph Mendel"></p_tk> 
+      </play>  
+      <play context="V,1,0,H03" spot="CON03" down="1" togo="0" hasball="MTL" text="Gregory Mulenda-St-Pierre rush for 2 yards to the CON01 (Joseph Mendel), clock 14:54." newcontext="V,2,0,H01" type="R" clock="14:54" playid="18,5,100"> 
+        <p_ru gain="2" vh="V" name="Gregory Mulenda-St-Pierre"></p_ru>  
+        <p_tk vh="H" name="Joseph Mendel"></p_tk> 
+      </play>  
+      <play context="V,2,0,H01" spot="CON01" down="2" togo="0" hasball="MTL" text="Mathieu Barsalou rush for 1 yard to the CON00, TOUCHDOWN, clock 11:49." newcontext="V,1,0,H05" type="R" clock="11:49" score="Y" playid="18,6,101"> 
+        <p_ru gain="1" vh="V" name="Mathieu Barsalou"></p_ru> 
+      </play>  
+      <play context="V,1,0,H05" spot="CON05" down="1" togo="0" hasball="MTL" text="Etienne Jacques kick attempt good, clock 11:49." newcontext="V,1,0,V45" type="X" clock="11:49" score="Y" playid="18,7,102"> 
+        <p_pat vh="V" qb="Etienne Jacques" type="K" result="GOOD" score="Y" name="Etienne Jacques"></p_pat> 
+      </play>  
+      <score V="40" H="2"></score>  
+      <drivesum driveindex="18" complete="Y" plays="6" yards="87" top="03:05"></drivesum>  
+      <play context="V,1,10,V45" spot="MTL45" down="1" togo="10" hasball="MTL" text="Etienne Jacques kickoff 55 yards to the CON10, Samuel Roy return 15 yards to the CON25 (Benjamin Blaise; Felix Deslauriers), clock 11:43." newcontext="H,1,10,H25" type="K" clock="11:43" playid="18,8,103"> 
+        <p_ko gain="55" vh="V" name="Etienne Jacques"></p_ko>  
+        <p_kr gain="15" vh="H" name="Samuel Roy"></p_kr>  
+        <p_tk vh="V" name="Benjamin Blaise"></p_tk>  
+        <p_tk vh="V" name="Felix Deslauriers" assist="Y"></p_tk> 
+      </play>  
+      <drivestart driveindex="19,104" spot="H25" vh="H" clock="11:43" poss="H,H25,11:43"></drivestart>  
+      <play context="H,1,10,H25" spot="CON25" down="1" togo="10" hasball="CON" text="Bradly Parent rush for 7 yards to the CON32 (Samuel Lapierre), clock 11:43." newcontext="H,2,3,H32" type="R" clock="11:43" playid="19,1,104"> 
+        <p_ru gain="7" vh="H" name="Bradly Parent"></p_ru>  
+        <p_tk vh="V" name="Samuel Lapierre"></p_tk> 
+      </play>  
+      <play context="H,2,3,H32" spot="CON32" down="2" togo="3" hasball="CON" text="Bradly Parent rush for 6 yards to the CON38 (Raphael Aube), clock 11:43." newcontext="H,1,10,H38" type="R" clock="11:43" playid="19,2,105"> 
+        <p_ru gain="6" vh="H" name="Bradly Parent"></p_ru>  
+        <p_tk vh="V" name="Raphael Aube"></p_tk> 
+      </play>  
+      <play context="H,1,10,H38" spot="CON38" down="1" togo="10" hasball="CON" text="Bradly Parent rush for 7 yards to the CON45 (Jean-Gabriel Mecteau), clock 11:43." newcontext="H,2,3,H45" type="R" clock="11:43" playid="19,3,106"> 
+        <p_ru gain="7" vh="H" name="Bradly Parent"></p_ru>  
+        <p_tk vh="V" name="Jean-Gabriel Mecteau"></p_tk> 
+      </play>  
+      <play context="H,2,3,H45" spot="CON45" down="2" togo="3" hasball="CON" text="Bradly Parent rush for 3 yards to the CON48 (Jean-Gabriel Mecteau; Racim-Kais Bachammar), clock 11:43." newcontext="H,1,10,H48" type="R" clock="11:43" playid="19,4,107"> 
+        <p_ru gain="3" vh="H" name="Bradly Parent"></p_ru>  
+        <p_tk vh="V" name="Jean-Gabriel Mecteau"></p_tk>  
+        <p_tk vh="V" name="Racim-Kais Bachammar" assist="Y"></p_tk> 
+      </play>  
+      <play context="H,1,10,H48" spot="CON48" down="1" togo="10" hasball="CON" text="William Chamberland rush for 6 yards to the CON54 (Nicolas Roy), clock 11:43." newcontext="H,2,4,H54" type="R" clock="11:43" playid="19,5,108"> 
+        <p_ru gain="6" vh="H" name="William Chamberland"></p_ru>  
+        <p_tk vh="V" name="Nicolas Roy"></p_tk> 
+      </play>  
+      <play context="H,2,4,H54" spot="CON54" down="2" togo="4" hasball="CON" text="Charles Boulianne pass complete to Ely Rivest for 30 yards to the MTL26, clock 11:43." newcontext="H,1,10,V26" type="P" clock="11:43" playid="19,6,109"> 
+        <p_pa gain="30" rcv="2" vh="H" qb="Charles Boulianne" result="COMP"></p_pa> 
+      </play>  
+      <play context="H,1,10,V26" spot="MTL26" down="1" togo="10" hasball="CON" text="Charles Boulianne pass complete to Darius Simmons for 22 yards to the MTL04 (Elijah Cramaix), clock 11:43." newcontext="H,1,0,V04" type="P" clock="11:43" playid="19,7,110"> 
+        <p_pa gain="22" rcv="22" vh="H" qb="Charles Boulianne" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Elijah Cramaix"></p_tk> 
+      </play>  
+      <play context="H,1,0,V04" spot="MTL04" down="1" togo="0" hasball="CON" text="Bradly Parent rush for 1 yard to the MTL03 (Ibrahim Konate; Jayden Theodore), clock 11:43." newcontext="H,2,0,V03" type="R" clock="11:43" playid="19,8,111"> 
+        <p_ru gain="1" vh="H" name="Bradly Parent"></p_ru>  
+        <p_tk vh="V" name="Ibrahim Konate"></p_tk>  
+        <p_tk vh="V" name="Jayden Theodore" assist="Y"></p_tk> 
+      </play>  
+      <play context="H,2,0,V03" spot="MTL03" down="2" togo="0" hasball="CON" text="Samuel Roy rush for 3 yards to the MTL00, TOUCHDOWN, clock 05:17." newcontext="H,1,0,V05" type="R" clock="05:17" score="Y" playid="19,9,112"> 
+        <p_ru gain="3" vh="H" name="Samuel Roy"></p_ru> 
+      </play>  
+      <play context="H,1,0,V05" spot="MTL05" down="1" togo="0" hasball="CON" text="Cheikh Hane kick attempt good, clock 05:17." newcontext="H,1,0,H45" type="X" clock="05:17" score="Y" playid="19,10,113"> 
+        <p_pat vh="H" qb="Cheikh Hane" type="K" result="GOOD" score="Y" name="Cheikh Hane"></p_pat> 
+      </play>  
+      <score V="41" H="8"></score>  
+      <drivesum driveindex="19" complete="Y" plays="9" yards="85" top="06:26"></drivesum>  
+      <play context="H,1,10,H45" spot="CON45" down="1" togo="10" hasball="CON" text="Adrian KLINDZIC-DOVIAL kickoff 54 yards to the MTL11, Merton Theagene return 15 yards to the MTL26 (Samuel Roy), PENALTY CON unnecessary roughness 15 yards to the MTL41, clock 04:59." newcontext="V,1,10,V41" type="K" clock="04:59" playid="19,11,114"> 
+        <p_ko gain="54" vh="H" name="Adrian KLINDZIC-DOVIAL"></p_ko>  
+        <p_kr gain="15" vh="V" name="Merton Theagene"></p_kr>  
+        <p_tk vh="H" name="Samuel Roy"></p_tk>  
+        <p_pn code="UNR" vh="H" result="ACCEPT" at="V26" yards="15" type="Unnecessary Roughness"></p_pn> 
+      </play>  
+      <drivestart driveindex="20,115" spot="V41" vh="V" clock="04:59" poss="V,V41,04:59"></drivestart>  
+      <play context="V,1,10,V41" spot="MTL41" down="1" togo="10" hasball="MTL" text="Esteban Bedoya pass incomplete to Gregory Mulenda-St-Pierre, clock 04:59." newcontext="V,2,10,V41" type="P" clock="04:59" playid="20,1,115"> 
+        <p_pa rcv="30" vh="V" qb="Esteban Bedoya" result="INC"></p_pa> 
+      </play>  
+      <play context="V,2,10,V41" spot="MTL41" down="2" togo="10" hasball="MTL" text="Esteban Bedoya rush for 6 yards to the MTL47 (Thomas Perrault), clock 04:59." newcontext="V,3,4,V47" type="R" clock="04:59" playid="20,2,116"> 
+        <p_ru gain="6" vh="V" name="Esteban Bedoya"></p_ru>  
+        <p_tk vh="H" name="Thomas Perrault"></p_tk> 
+      </play>  
+      <play context="V,3,4,V47" spot="MTL47" down="3" togo="4" hasball="MTL" text="Sebastien Garrigues punt 40 yards to the CON23, Daniel Lomboto return 0 yards to the CON23, fumble forced by TEAM, fumble by Daniel Lomboto recovered by CON Daniel Lomboto at CON21, clock 03:50." newcontext="H,1,10,H21" type="U" clock="03:50" playid="20,3,117"> 
+        <p_pu gain="40" vh="V" name="Sebastien Garrigues"></p_pu>  
+        <p_pr gain="0" vh="H" name="Daniel Lomboto"></p_pr>  
+        <p_fumb at="H21" frname="Daniel Lomboto" frvh="H" name="Daniel Lomboto" vh="H"></p_fumb>  
+        <p_tk ff="Y" vh="V" name="TEAM"></p_tk> 
+      </play>  
+      <drivesum driveindex="20" complete="Y" plays="2" yards="6" top="01:09"></drivesum>  
+      <drivestart driveindex="21,118" spot="H21" vh="H" clock="03:50" poss="H,H21,03:50"></drivestart>  
+      <play context="H,1,10,H21" spot="CON21" down="1" togo="10" hasball="CON" text="Bradly Parent rush for loss of 1 yard to the CON20 (Benjamin Blaise; Benjamin McDougall), clock 03:50." newcontext="H,2,11,H20" type="R" clock="03:50" playid="21,1,118"> 
+        <p_ru gain="-1" vh="H" name="Bradly Parent"></p_ru>  
+        <p_tk vh="V" name="Benjamin Blaise"></p_tk>  
+        <p_tk vh="V" name="Benjamin McDougall" assist="Y"></p_tk> 
+      </play>  
+      <play context="H,2,11,H20" spot="CON20" down="2" togo="11" hasball="CON" text="Charles Boulianne pass complete to Ely Rivest for 15 yards to the CON35 (Nelson Kameni), clock 03:50." newcontext="H,1,10,H35" type="P" clock="03:50" playid="21,2,119"> 
+        <p_pa gain="15" rcv="2" vh="H" qb="Charles Boulianne" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Nelson Kameni"></p_tk> 
+      </play>  
+      <play context="H,1,10,H35" spot="CON35" down="1" togo="10" hasball="CON" text="Xavier Girard rush for 3 yards to the CON38 (Ibrahim Konate), clock 03:50." newcontext="H,2,7,H38" type="R" clock="03:50" playid="21,3,120"> 
+        <p_ru gain="3" vh="H" name="Xavier Girard"></p_ru>  
+        <p_tk vh="V" name="Ibrahim Konate"></p_tk> 
+      </play>  
+      <play context="H,2,7,H38" spot="CON38" down="2" togo="7" hasball="CON" text="Charles Boulianne pass incomplete to Ely Rivest, PENALTY MTL defense pass interference 15 yards to the CON53, NO PLAY, clock 03:50." newcontext="H,1,10,H53" type="P" clock="03:50" playid="21,4,121"> 
+        <p_pn code="DPI" vh="V" result="ACCEPT" at="H38" yards="15" type="Defense Pass Interference"></p_pn> 
+      </play>  
+      <play context="H,1,10,H53" spot="CON53" down="1" togo="10" hasball="CON" text="Charles Boulianne pass incomplete to Ely Rivest, clock 03:50." newcontext="H,2,10,H53" type="P" clock="03:50" playid="21,5,122"> 
+        <p_pa rcv="2" vh="H" qb="Charles Boulianne" result="INC"></p_pa> 
+      </play>  
+      <play context="H,2,10,H53" spot="CON53" down="2" togo="10" hasball="CON" text="Charles Boulianne rush for 11 yards to the MTL46, clock 03:50." newcontext="H,1,10,V46" type="R" clock="03:50" playid="21,6,123"> 
+        <p_ru gain="11" vh="H" name="Charles Boulianne"></p_ru> 
+      </play>  
+      <play context="H,1,10,V46" spot="MTL46" down="1" togo="10" hasball="CON" text="William Chamberland rush for 1 yard to the MTL45 (Raphael Aube), clock 03:50." newcontext="H,2,9,V45" type="R" clock="03:50" playid="21,7,124"> 
+        <p_ru gain="1" vh="H" name="William Chamberland"></p_ru>  
+        <p_tk vh="V" name="Raphael Aube"></p_tk> 
+      </play>  
+      <endqtr></endqtr> 
+    </qtr>  
+    <qtr number="4" text="4th"> 
+      <play context="H,2,9,V45" spot="MTL45" down="2" togo="9" hasball="CON" text="Start of 4th quarter, clock 15:00, CON ball on MTL45, clock 15:00." newcontext="H,2,10,V45" type="#" clock="15:00" playid="21,8,125"></play>  
+      <play context="H,2,10,V45" spot="MTL45" down="2" togo="10" hasball="CON" text="Charles Boulianne pass incomplete to Mamadi Kaba, clock 15:00." newcontext="H,3,10,V45" type="P" clock="15:00" playid="21,9,126"> 
+        <p_pa rcv="5" vh="H" qb="Charles Boulianne" result="INC"></p_pa> 
+      </play>  
+      <play context="H,3,10,V45" spot="MTL45" down="3" togo="10" hasball="CON" text="Adrian KLINDZIC-DOVIAL punt 31 yards to the MTL14, Frederic Dodd return 14 yards to the MTL28 (Alseny Keta), clock 14:15." newcontext="V,1,10,V28" type="U" clock="14:15" playid="21,10,127"> 
+        <p_pu gain="31" vh="H" name="Adrian KLINDZIC-DOVIAL"></p_pu>  
+        <p_pr gain="14" vh="V" name="Frederic Dodd"></p_pr>  
+        <p_tk vh="H" name="Alseny Keta"></p_tk> 
+      </play>  
+      <drivesum driveindex="21" complete="Y" plays="7" yards="44" top="04:35"></drivesum>  
+      <drivestart driveindex="22,128" spot="V28" vh="V" clock="14:15" poss="V,V28,14:15"></drivestart>  
+      <play context="V,1,10,V28" spot="MTL28" down="1" togo="10" hasball="MTL" text="Esteban Bedoya pass complete to Remi Lambert for loss of 3 yards to the MTL25 (Joseph Mendel), clock 14:15." newcontext="V,2,13,V25" type="P" clock="14:15" playid="22,1,128"> 
+        <p_pa gain="-3" rcv="23" vh="V" qb="Esteban Bedoya" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Joseph Mendel"></p_tk> 
+      </play>  
+      <play context="V,2,13,V25" spot="MTL25" down="2" togo="13" hasball="MTL" text="Esteban Bedoya pass incomplete to Mikael Koloma, clock 14:15." newcontext="V,3,13,V25" type="P" clock="14:15" playid="22,2,129"> 
+        <p_pa rcv="5" vh="V" qb="Esteban Bedoya" result="INC"></p_pa> 
+      </play>  
+      <play context="V,3,13,V25" spot="MTL25" down="3" togo="13" hasball="MTL" text="Sebastien Garrigues punt 38 yards to the CON47, Daniel Lomboto return 12 yards to the MTL51 (Tom Graffin; Raphael Aube), clock 12:44." newcontext="H,1,10,V51" type="U" clock="12:44" playid="22,3,130"> 
+        <p_pu gain="38" vh="V" name="Sebastien Garrigues"></p_pu>  
+        <p_pr gain="12" vh="H" name="Daniel Lomboto"></p_pr>  
+        <p_tk vh="V" name="Tom Graffin"></p_tk>  
+        <p_tk vh="V" name="Raphael Aube" assist="Y"></p_tk> 
+      </play>  
+      <drivesum driveindex="22" complete="Y" plays="2" yards="-3" top="01:31"></drivesum>  
+      <drivestart driveindex="23,131" spot="V51" vh="H" clock="12:44" poss="H,V51,12:44"></drivestart>  
+      <play context="H,1,10,V51" spot="MTL51" down="1" togo="10" hasball="CON" text="Charles Boulianne pass complete to Ely Rivest for 50 yards to the MTL01 (Felix Deslauriers; Edouard Loignon), clock 12:44." newcontext="H,1,0,V01" type="P" clock="12:44" playid="23,1,131"> 
+        <p_pa gain="50" rcv="2" vh="H" qb="Charles Boulianne" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Felix Deslauriers"></p_tk>  
+        <p_tk vh="V" name="Edouard Loignon" assist="Y"></p_tk> 
+      </play>  
+      <play context="H,1,0,V01" spot="MTL01" down="1" togo="0" hasball="CON" text="Gianni Casati rush for 1 yard to the MTL00, TOUCHDOWN, PENALTY MTL offside defense declined, clock 11:39." newcontext="H,1,0,V05" type="R" clock="11:39" score="Y" playid="23,2,132"> 
+        <p_ru gain="1" vh="H" name="Gianni Casati"></p_ru>  
+        <p_pn code="OD" vh="V" result="DECLINE" type="Offside Defense"></p_pn> 
+      </play>  
+      <play context="H,1,0,V05" spot="MTL05" down="1" togo="0" hasball="CON" text="Cheikh Hane kick attempt good, clock 11:39." newcontext="H,1,0,H45" type="X" clock="11:39" score="Y" playid="23,3,133"> 
+        <p_pat vh="H" qb="Cheikh Hane" type="K" result="GOOD" score="Y" name="Cheikh Hane"></p_pat> 
+      </play>  
+      <score V="41" H="15"></score>  
+      <drivesum driveindex="23" complete="Y" plays="2" yards="51" top="01:05"></drivesum>  
+      <play context="H,1,10,H45" spot="CON45" down="1" togo="10" hasball="CON" text="Adrian KLINDZIC-DOVIAL kickoff 50 yards to the MTL15, Merton Theagene return 10 yards to the MTL25 (Bradly Parent), clock 11:34." newcontext="V,1,10,V25" type="K" clock="11:34" playid="23,4,134"> 
+        <p_ko gain="50" vh="H" name="Adrian KLINDZIC-DOVIAL"></p_ko>  
+        <p_kr gain="10" vh="V" name="Merton Theagene"></p_kr>  
+        <p_tk vh="H" name="Bradly Parent"></p_tk> 
+      </play>  
+      <drivestart driveindex="24,135" spot="V25" vh="V" clock="11:34" poss="V,V25,11:34"></drivestart>  
+      <play context="V,1,10,V25" spot="MTL25" down="1" togo="10" hasball="MTL" text="Gregory Mulenda-St-Pierre rush for 5 yards to the MTL30 (Sebastien Beauvil; Elias Soltani), clock 11:34." newcontext="V,2,5,V30" type="R" clock="11:34" playid="24,1,135"> 
+        <p_ru gain="5" vh="V" name="Gregory Mulenda-St-Pierre"></p_ru>  
+        <p_tk vh="H" name="Sebastien Beauvil"></p_tk>  
+        <p_tk vh="H" name="Elias Soltani" assist="Y"></p_tk> 
+      </play>  
+      <play context="V,2,5,V30" spot="MTL30" down="2" togo="5" hasball="MTL" text="Esteban Bedoya pass complete to Remy Dumas for 20 yards to the MTL50 (Jonathan Mambila), clock 11:34." newcontext="V,1,10,V50" type="P" clock="11:34" playid="24,2,136"> 
+        <p_pa gain="20" rcv="85" vh="V" qb="Esteban Bedoya" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Jonathan Mambila"></p_tk> 
+      </play>  
+      <play context="V,1,10,V50" spot="MTL50" down="1" togo="10" hasball="MTL" text="Remy Dumas rush for 19 yards to the CON41 (Xavier Girard), clock 11:34." newcontext="V,1,10,H41" type="R" clock="11:34" playid="24,3,137"> 
+        <p_ru gain="19" vh="V" name="Remy Dumas"></p_ru>  
+        <p_tk vh="H" name="Xavier Girard"></p_tk> 
+      </play>  
+      <play context="V,1,10,H41" spot="CON41" down="1" togo="10" hasball="MTL" text="Remi Lambert rush for 8 yards to the CON33 (Gabriel Morrisette), clock 11:34." newcontext="V,2,2,H33" type="R" clock="11:34" playid="24,4,138"> 
+        <p_ru gain="8" vh="V" name="Remi Lambert"></p_ru>  
+        <p_tk vh="H" name="Gabriel Morrisette"></p_tk> 
+      </play>  
+      <play context="V,2,2,H33" spot="CON33" down="2" togo="2" hasball="MTL" text="Gregory Mulenda-St-Pierre rush for 4 yards to the CON29 (Mathis Tremblay; Jacob Belair), clock 11:34." newcontext="V,1,10,H29" type="R" clock="11:34" playid="24,5,139"> 
+        <p_ru gain="4" vh="V" name="Gregory Mulenda-St-Pierre"></p_ru>  
+        <p_tk vh="H" name="Mathis Tremblay"></p_tk>  
+        <p_tk vh="H" name="Jacob Belair" assist="Y"></p_tk> 
+      </play>  
+      <play context="V,1,10,H29" spot="CON29" down="1" togo="10" hasball="MTL" text="Esteban Bedoya pass complete to Frederic Dodd for 16 yards to the CON13, out-of-bounds, clock 11:34." newcontext="V,1,10,H13" type="P" clock="11:34" ob="y" playid="24,6,140"> 
+        <p_pa gain="16" rcv="86" vh="V" qb="Esteban Bedoya" result="COMP"></p_pa> 
+      </play>  
+      <play context="V,1,10,H13" spot="CON13" down="1" togo="10" hasball="MTL" text="Esteban Bedoya pass complete to Mikael Koloma for 8 yards to the CON05, out-of-bounds, clock 11:34." newcontext="V,2,2,H05" type="P" clock="11:34" ob="y" playid="24,7,141"> 
+        <p_pa gain="8" rcv="5" vh="V" qb="Esteban Bedoya" result="COMP"></p_pa> 
+      </play>  
+      <play context="V,2,2,H05" spot="CON05" down="2" togo="2" hasball="MTL" text="Remi Lambert rush for no gain to the CON05 (Gabriel Morrisette), clock 11:34." newcontext="V,3,2,H05" type="R" clock="11:34" playid="24,8,142"> 
+        <p_ru gain="0" vh="V" name="Remi Lambert"></p_ru>  
+        <p_tk vh="H" name="Gabriel Morrisette"></p_tk> 
+      </play>  
+      <play context="V,3,2,H05" spot="CON05" down="3" togo="2" hasball="MTL" text="Gregory Mulenda-St-Pierre rush for 5 yards to the CON00, TOUCHDOWN, clock 05:45." newcontext="V,1,2,H05" type="R" clock="05:45" score="Y" playid="24,9,143"> 
+        <p_ru gain="5" vh="V" name="Gregory Mulenda-St-Pierre"></p_ru> 
+      </play>  
+      <play context="V,1,0,H05" spot="CON05" down="1" togo="0" hasball="MTL" text="Etienne Jacques kick attempt good, clock 05:45." newcontext="V,1,0,V45" type="X" clock="05:45" score="Y" playid="24,10,144"> 
+        <p_pat vh="V" qb="Etienne Jacques" type="K" result="GOOD" score="Y" name="Etienne Jacques"></p_pat> 
+      </play>  
+      <score V="47" H="16"></score>  
+      <drivesum driveindex="24" complete="Y" plays="9" yards="85" top="05:49"></drivesum>  
+      <play context="V,1,10,V45" spot="MTL45" down="1" togo="10" hasball="MTL" text="Etienne Jacques kickoff 62 yards to the CON03, Samuel Roy return 36 yards to the CON39 (Benjamin Blaise), clock 05:37." newcontext="H,1,10,H39" type="K" clock="05:37" playid="24,11,145"> 
+        <p_ko gain="62" vh="V" name="Etienne Jacques"></p_ko>  
+        <p_kr gain="36" vh="H" name="Samuel Roy"></p_kr>  
+        <p_tk vh="V" name="Benjamin Blaise"></p_tk> 
+      </play>  
+      <drivestart driveindex="25,146" spot="H39" vh="H" clock="05:37" poss="H,H39,05:37"></drivestart>  
+      <play context="H,1,10,H39" spot="CON39" down="1" togo="10" hasball="CON" text="Charles Boulianne pass complete to Samuel Roy for 11 yards to the CON50 (Edouard Loignon), clock 05:37." newcontext="H,1,10,H50" type="P" clock="05:37" playid="25,1,146"> 
+        <p_pa gain="11" rcv="25" vh="H" qb="Charles Boulianne" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Edouard Loignon"></p_tk> 
+      </play>  
+      <play context="H,1,10,H50" spot="CON50" down="1" togo="10" hasball="CON" text="Charles Boulianne pass incomplete to Darius Simmons, PENALTY MTL cr 10 yards to the MTL50, NO PLAY, clock 05:37." newcontext="H,1,10,V50" type="P" clock="05:37" playid="25,2,147"> 
+        <p_pn code="CR" vh="V" result="ACCEPT" at="H50" yards="10" type="CR"></p_pn> 
+      </play>  
+      <play context="H,1,10,V50" spot="MTL50" down="1" togo="10" hasball="CON" text="Charles Boulianne pass complete to Mamadi Kaba for 16 yards to the MTL34 (Jalany Theodore; Edouard Loignon), clock 05:37." newcontext="H,1,10,V34" type="P" clock="05:37" playid="25,3,148"> 
+        <p_pa gain="16" rcv="5" vh="H" qb="Charles Boulianne" result="COMP"></p_pa>  
+        <p_tk vh="V" name="Jalany Theodore"></p_tk>  
+        <p_tk vh="V" name="Edouard Loignon" assist="Y"></p_tk> 
+      </play>  
+      <play context="H,1,10,V34" spot="MTL34" down="1" togo="10" hasball="CON" text="Charles Boulianne pass incomplete to Ely Rivest (Felix Deslauriers), clock 05:37." newcontext="H,2,10,V34" type="P" clock="05:37" playid="25,4,149"> 
+        <p_pa rcv="2" vh="H" qb="Charles Boulianne" result="INC"></p_pa>  
+        <p_bu vh="V" name="Felix Deslauriers"></p_bu> 
+      </play>  
+      <play context="H,2,10,V34" spot="MTL34" down="2" togo="10" hasball="CON" text="Charles Boulianne pass complete to Darius Simmons for 34 yards to the MTL00, TOUCHDOWN, clock 03:12." newcontext="H,1,0,V05" type="P" clock="03:12" score="Y" playid="25,5,150"> 
+        <p_pa gain="34" rcv="22" vh="H" qb="Charles Boulianne" result="COMP"></p_pa> 
+      </play>  
+      <play context="H,1,0,V05" spot="MTL05" down="1" togo="0" hasball="CON" text="Charles Boulianne pass attempt failed, clock 03:12." newcontext="H,1,0,H45" type="X" clock="03:12" playid="25,6,151"> 
+        <p_pat vh="H" qb="Charles Boulianne" type="P" result="MISSED" name="Charles Boulianne"></p_pat> 
+      </play>  
+      <score V="48" H="22"></score>  
+      <drivesum driveindex="25" complete="Y" plays="4" yards="71" top="02:25"></drivesum>  
+      <play context="H,1,10,H45" spot="CON45" down="1" togo="10" hasball="CON" text="Philippe St Laurent kickoff 35 yards to the MTL30, Gregory Mulenda-St-Pierre return 23 yards to the MTL53, clock 03:09." newcontext="V,1,10,V53" type="K" clock="03:09" playid="25,7,152"> 
+        <p_ko gain="35" vh="H" name="Philippe St Laurent"></p_ko>  
+        <p_kr gain="23" vh="V" name="Gregory Mulenda-St-Pierre"></p_kr> 
+      </play>  
+      <drivestart driveindex="26,153" spot="V53" vh="V" clock="03:09" poss="V,V53,03:09"></drivestart>  
+      <play context="V,1,10,V53" spot="MTL53" down="1" togo="10" hasball="MTL" text="Merton Theagene rush for 7 yards to the CON50 (Gabriel Morrisette), clock 03:09." newcontext="V,2,3,H50" type="R" clock="03:09" playid="26,1,153"> 
+        <p_ru gain="7" vh="V" name="Merton Theagene"></p_ru>  
+        <p_tk vh="H" name="Gabriel Morrisette"></p_tk> 
+      </play>  
+      <play context="V,2,3,H50" spot="CON50" down="2" togo="3" hasball="MTL" text="Gregory Mulenda-St-Pierre rush for 5 yards to the CON45 (Isaac Pepin), clock 03:09." newcontext="V,1,10,H45" type="R" clock="03:09" playid="26,2,154"> 
+        <p_ru gain="5" vh="V" name="Gregory Mulenda-St-Pierre"></p_ru>  
+        <p_tk vh="H" name="Isaac Pepin"></p_tk> 
+      </play>  
+      <play context="V,1,10,H45" spot="CON45" down="1" togo="10" hasball="MTL" text="Esteban Bedoya pass complete to Ralph Canal-Charles for 14 yards to the CON31 (Paul Kenzy), clock 03:09." newcontext="V,1,10,H31" type="P" clock="03:09" playid="26,3,155"> 
+        <p_pa gain="14" rcv="84" vh="V" qb="Esteban Bedoya" result="COMP"></p_pa>  
+        <p_tk vh="H" name="Paul Kenzy"></p_tk> 
+      </play>  
+      <play context="V,1,10,H31" spot="CON31" down="1" togo="10" hasball="MTL" text="Merton Theagene rush for 3 yards to the CON28 (Elias Soltani), clock 03:09." newcontext="V,2,7,H28" type="R" clock="03:09" playid="26,4,156"> 
+        <p_ru gain="3" vh="V" name="Merton Theagene"></p_ru>  
+        <p_tk vh="H" name="Elias Soltani"></p_tk> 
+      </play>  
+      <play context="V,2,7,H28" spot="CON28" down="2" togo="7" hasball="MTL" text="Merton Theagene rush for 10 yards to the CON18 (Coslens Clairveaux), clock 03:09." newcontext="V,1,10,H18" type="R" clock="03:09" playid="26,5,157"> 
+        <p_ru gain="10" vh="V" name="Merton Theagene"></p_ru>  
+        <p_tk vh="H" name="Coslens Clairveaux"></p_tk> 
+      </play>  
+      <play context="V,1,10,H18" spot="CON18" down="1" togo="10" hasball="MTL" text="Gregory Mulenda-St-Pierre rush for loss of 1 yard to the CON19 (Emilio Vidali; Paul Kenzy), clock 03:09." newcontext="V,2,11,H19" type="R" clock="03:09" playid="26,6,158"> 
+        <p_ru gain="-1" vh="V" name="Gregory Mulenda-St-Pierre"></p_ru>  
+        <p_tk vh="H" name="Emilio Vidali"></p_tk>  
+        <p_tk vh="H" name="Paul Kenzy" assist="Y"></p_tk> 
+      </play>  
+      <play context="V,2,11,H19" spot="CON19" down="2" togo="11" hasball="MTL" text="Gregory Mulenda-St-Pierre rush for 4 yards to the CON15 (Elias Soltani), clock 03:09." newcontext="V,3,7,H15" type="R" clock="03:09" playid="26,7,159"> 
+        <p_ru gain="4" vh="V" name="Gregory Mulenda-St-Pierre"></p_ru>  
+        <p_tk vh="H" name="Elias Soltani"></p_tk> 
+      </play>  
+      <play context="V,3,7,H15" spot="CON15" down="3" togo="7" hasball="MTL" text="Timeout Montreal, clock 00:03." newcontext="V,3,7,H15" clock="00:03" playid="26,8,160"> 
+        <p_to vh="V" team="Montreal"></p_to> 
+      </play>  
+      <play context="V,3,7,H15" spot="CON15" down="3" togo="7" hasball="MTL" text="Etienne Jacques field goal attempt from 22 GOOD, clock 00:00." newcontext="V,1,10,V45" type="F" clock="00:00" score="Y" playid="26,9,161"> 
+        <p_fg vh="V" name="Etienne Jacques" distance="22" result="GOOD" score="Y"></p_fg> 
+      </play>  
+      <score V="51" H="22"></score>  
+      <drivesum driveindex="26" complete="Y" plays="8" yards="42" top="03:09"></drivesum>  
+      <score V="51" H="22"></score>  
+      <endqtr></endqtr> 
+    </qtr>  
+    <downtogo hasball="V" id="" down="1" togo="10" spot="V45" context="V,1,10,V45" qtr="0" clock="00:00" vtoh="0" htoh="0" lastplay="Etienne Jacques field goal attempt from 22 GOOD, clock 00:00."></downtogo> 
+  </plays>  
+  <message text=""></message>  
+  <dnp id="MTL" vh="V"> 
+    <player checkname="CAPRIO,ANTHONY DI" code="2" name="Anthony Di Caprio" uni="2" gp="0"></player>  
+    <player checkname="BERTET,LUCAS DEMBELE" code="4" name="Lucas Dembele Bertet" uni="4" gp="0"></player>  
+    <player checkname="O'DOHERTY-LINCOURT,ANTOINE" code="A" name="Antoine O'Doherty-Lincourt" uni="A" gp="0"></player>  
+    <player checkname="PAUL,KERVINS" code="C" name="Kervins Paul" uni="C" gp="0"></player>  
+    <player checkname="ALLARD,XAVIER" code="E" name="Xavier Allard" uni="E" gp="0"></player>  
+    <player checkname="SURPRENANT-GENTILE,GABRIELE" code="G" name="Gabriele Surprenant-Gentile" uni="G" gp="0"></player>  
+    <player checkname="GOUEU,KELIAN NAH" code="I" name="Kelian Nah Goueu" uni="I" gp="0"></player>  
+    <player checkname="JEAN,MATHIEU" code="J" name="Mathieu Jean" uni="J" gp="0"></player>  
+    <player checkname="BENATTA,ILYAN" code="L" name="Ilyan Benatta" uni="L" gp="0"></player>  
+    <player checkname="DROLET,LOUIS" code="11" name="Louis Drolet" uni="11" gp="0"></player>  
+    <player checkname="CANAL-CHARLES,RAKIM" code="14" name="Rakim Canal-Charles" uni="14" gp="0"></player>  
+    <player checkname="MENSAMA,JUNIOR BOKONA" code="16" name="Junior Bokona Mensama" uni="16" gp="0"></player>  
+    <player checkname="ALCIUS,KENNY" code="17" name="Kenny Alcius" uni="17" gp="0"></player>  
+    <player checkname="NYOUVOP,SERGILE JR DOMGUIA" code="29" name="Sergile Jr Domguia Nyouvop" uni="29" gp="0"></player>  
+    <player checkname="SYAM,KEYLAN" code="32" name="Keylan Syam" uni="32" gp="0"></player>  
+    <player checkname="CYR,BENJAMIN" code="33" name="Benjamin Cyr" uni="33" gp="0"></player>  
+    <player checkname="COLLOMB,MATHEO" code="35" name="Matheo Collomb" uni="35" gp="0"></player>  
+    <player checkname="MARTINEZ,EMANUEL ACEVEDO" code="36" name="Emanuel Acevedo Martinez" uni="36" gp="0"></player>  
+    <player checkname="CANICCHIO,WILLIAMS" code="37" name="Williams Canicchio" uni="37" gp="0"></player>  
+    <player checkname="LAMONTAGNE,JACOB" code="38" name="Jacob Lamontagne" uni="38" gp="0"></player>  
+    <player checkname="BARBEAU,ALEXIS" code="40" name="Alexis Barbeau" uni="40" gp="0"></player>  
+    <player checkname="BOYER,OLIVIER" code="41" name="Olivier Boyer" uni="41" gp="0"></player>  
+    <player checkname="LARCHE,FABIEN PERRIN" code="42" name="Fabien Perrin Larche" uni="42" gp="0"></player>  
+    <player checkname="DION,JEREMY" code="43" name="Jeremy Dion" uni="43" gp="0"></player>  
+    <player checkname="HABIB,JOSEPH" code="45" name="Joseph Habib" uni="45" gp="0"></player>  
+    <player checkname="FORGUES,RENAUD" code="51" name="Renaud Forgues" uni="51" gp="0"></player>  
+    <player checkname="PHILION,CHARLES-ANTOINE" code="54" name="Charles-Antoine Philion" uni="54" gp="0"></player>  
+    <player checkname="CHARLES-DUMOND,K-SHAWN BRADLEY" code="55" name="K-Shawn Bradley Charles-Dumond" uni="55" gp="0"></player>  
+    <player checkname="LÉANDRE,THIERRY" code="56" name="Thierry Léandre" uni="56" gp="0"></player>  
+    <player checkname="PROULX,MATHIEU" code="57" name="Mathieu Proulx" uni="57" gp="0"></player>  
+    <player checkname="BLONDIN,CHARLES" code="58" name="Charles Blondin" uni="58" gp="0"></player>  
+    <player checkname="KOTTAS,ANTHONY" code="64" name="Anthony Kottas" uni="64" gp="0"></player>  
+    <player checkname="BELISLE,FRÉDÉRIK" code="65" name="Frédérik Belisle" uni="65" gp="0"></player>  
+    <player checkname="LABRECQUE,JACOB" code="66" name="Jacob Labrecque" uni="66" gp="0"></player>  
+    <player checkname="MARSAN,LUDOVIC" code="67" name="Ludovic Marsan" uni="67" gp="0"></player>  
+    <player checkname="POITRAS,GABRIEL" code="68" name="Gabriel Poitras" uni="68" gp="0"></player>  
+    <player checkname="LACHANCE,ADAM" code="69" name="Adam Lachance" uni="69" gp="0"></player>  
+    <player checkname="NOBOU,PAUL" code="71" name="Paul Nobou" uni="71" gp="0"></player>  
+    <player checkname="WILLIAMS,SAMUEL" code="72" name="Samuel Williams" uni="72" gp="0"></player>  
+    <player checkname="ST-GERMAIN,MATISSE" code="73" name="Matisse St-Germain" uni="73" gp="0"></player>  
+    <player checkname="KAPELA,JULIEN" code="74" name="Julien Kapela" uni="74" gp="0"></player>  
+    <player checkname="NENDOU,JEAN-DARIUS" code="75" name="Jean-Darius Nendou" uni="75" gp="0"></player>  
+    <player checkname="DIALLO,MOUSTAPHA" code="76" name="Moustapha Diallo" uni="76" gp="0"></player>  
+    <player checkname="D'AMOURS,BENJAMIN" code="77" name="Benjamin D'Amours" uni="77" gp="0"></player>  
+    <player checkname="SANKARA,MATHEO" code="80" name="Matheo Sankara" uni="80" gp="0"></player>  
+    <player checkname="DEMERS,FELIX" code="81" name="Felix Demers" uni="81" gp="0"></player>  
+    <player checkname="BEDARIDE,LYAM" code="82" name="Lyam Bedaride" uni="82" gp="0"></player>  
+    <player checkname="TACHE,GABRIEL" code="83" name="Gabriel Tache" uni="83" gp="0"></player>  
+    <player checkname="BERNIER,ADAM" code="87" name="Adam Bernier" uni="87" gp="0"></player>  
+    <player checkname="LAROSE,SIMON" code="88" name="Simon Larose" uni="88" gp="0"></player>  
+    <player checkname="VOLEL,NELSON" code="89" name="Nelson Volel" uni="89" gp="0"></player>  
+    <player checkname="ZON,ZACHARI" code="91" name="Zachari Zon" uni="91" gp="0"></player>  
+    <player checkname="JEAN-CHARLES,CHRIST MOY" code="94" name="Christ Moy Jean-Charles" uni="94" gp="0"></player>  
+    <player checkname="FONTENARD,CHRISTOPHER" code="98" name="Christopher Fontenard" uni="98" gp="0"></player>  
+    <player checkname="SUDAH,SAMMY-JOE" code="99" name="Sammy-Joe Sudah" uni="99" gp="0"></player>  
+    <player checkname="ACCOLEY,VALERY FELIZ" code="avf" name="Valery Feliz Accoley" uni="avf" gp="0"></player>  
+    <player checkname="RODRIGUE,CEDRIK" code="cr" name="Cedrik Rodrigue" uni="cr" gp="0"></player> 
+  </dnp>  
+  <dnp id="CON" vh="H"> 
+    <player checkname="DESROCHES,MARC OLIVIER" code="0" name="Marc Olivier Desroches" uni="0" gp="0"></player>  
+    <player checkname="RANCO,TRENTON SHEPARD" code="11" name="Trenton Shepard Ranco" uni="11" gp="0"></player>  
+    <player checkname="GOODMAN,ANDREW" code="14" name="Andrew Goodman" uni="14" gp="0"></player>  
+    <player checkname="SHOTE,ORIOLA POIRIER" code="17" name="Oriola Poirier Shote" uni="17" gp="0"></player>  
+    <player checkname="CHALAH,RAYANE" code="24" name="Rayane Chalah" uni="24" gp="0"></player>  
+    <player checkname="BOUCHER,DYLAN" code="29" name="Dylan Boucher" uni="29" gp="0"></player>  
+    <player checkname="LIBERTA,CHRIS" code="33" name="Chris Liberta" uni="33" gp="0"></player>  
+    <player checkname="LAPOINTE,SAMUEL" code="34" name="Samuel Lapointe" uni="34" gp="0"></player>  
+    <player checkname="GOURGEAU,MANOUK" code="35" name="Manouk Gourgeau" uni="35" gp="0"></player>  
+    <player checkname="GRENIER,LOUIS" code="38" name="Louis Grenier" uni="38" gp="0"></player>  
+    <player checkname="ANDREOZZI,LUCA" code="40" name="Luca Andreozzi" uni="40" gp="0"></player>  
+    <player checkname="PELLERIN,MATHIS" code="42" name="Mathis Pellerin" uni="42" gp="0"></player>  
+    <player checkname="HARRISON,JEFF" code="45" name="Jeff Harrison" uni="45" gp="0"></player>  
+    <player checkname="FADLALLAH,RYAN" code="48" name="Ryan Fadlallah" uni="48" gp="0"></player>  
+    <player checkname="QUACKENBUSH,RYAN" code="50" name="Ryan Quackenbush" uni="50" gp="0"></player>  
+    <player checkname="RANCOURT,EMILE" code="51" name="Emile Rancourt" uni="51" gp="0"></player>  
+    <player checkname="JEAN-CHARLES,JORVANY" code="55" name="Jorvany Jean-Charles" uni="55" gp="0"></player>  
+    <player checkname="BARAHONA,DANIEL" code="58" name="Daniel Barahona" uni="58" gp="0"></player>  
+    <player checkname="EWAN,NATHANIAL" code="59" name="Nathanial Ewan" uni="59" gp="0"></player>  
+    <player checkname="HARVEY,ANTOINE" code="60" name="Antoine Harvey" uni="60" gp="0"></player>  
+    <player checkname="KHATIB,TAREK" code="61" name="Tarek Khatib" uni="61" gp="0"></player>  
+    <player checkname="ANDREOZZI,MATTEO" code="62" name="Matteo Andreozzi" uni="62" gp="0"></player>  
+    <player checkname="KINGANI,DANIEL" code="63" name="Daniel Kingani" uni="63" gp="0"></player>  
+    <player checkname="AUBERTIN,JEROME" code="65" name="Jerome Aubertin" uni="65" gp="0"></player>  
+    <player checkname="LABISSIERE,DANIEL" code="66" name="Daniel Labissiere" uni="66" gp="0"></player>  
+    <player checkname="PETIT-FRERE,BERNY" code="69" name="Berny Petit-Frere" uni="69" gp="0"></player>  
+    <player checkname="FRATTAROLI,JUSTIN" code="78" name="Justin Frattaroli" uni="78" gp="0"></player>  
+    <player checkname="DUPUIS,JIMMY" code="79" name="Jimmy Dupuis" uni="79" gp="0"></player>  
+    <player checkname="LECLERC,MATHIEU" code="82" name="Mathieu Leclerc" uni="82" gp="0"></player>  
+    <player checkname="GERMAIN,MAREK" code="84" name="Marek Germain" uni="84" gp="0"></player>  
+    <player checkname="TROARE,YOUSSOUF" code="85" name="Youssouf Troare" uni="85" gp="0"></player>  
+    <player checkname="MAXWELL,OSHAE" code="86" name="Oshae Maxwell" uni="86" gp="0"></player>  
+    <player checkname="GRENIER,LAURENT" code="87" name="Laurent Grenier" uni="87" gp="0"></player>  
+    <player checkname="PIERRE,JESSE LAFAYETTE" code="90" name="Jesse Lafayette Pierre" uni="90" gp="0"></player>  
+    <player checkname="BOURQUE,LUDOVIC" code="91" name="Ludovic Bourque" uni="91" gp="0"></player>  
+    <player checkname="TOGOLO,FRANK" code="92" name="Frank Togolo" uni="92" gp="0"></player>  
+    <player checkname="AKBAR,ABDUL" code="95" name="Abdul Akbar" uni="95" gp="0"></player>  
+    <player checkname="PASSIGNANT,AYMERIC" code="97" name="Aymeric Passignant" uni="97" gp="0"></player>  
+    <player checkname="KHATIB,TAREK" code="98" name="Tarek Khatib" uni="98" gp="0"></player> 
+  </dnp> 
+</fbgame>
+
+
+

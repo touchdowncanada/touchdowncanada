@@ -1,0 +1,218 @@
+{
+ "_note": "Configuration de la récolte. Les identifiants de ligue S1 changent chaque année scolaire (à remplir en juillet).",
+ "equipes_s1": {
+  "garneau": "c-garneau",
+  "ch.-lennoxville": "c-lennoxville",
+  "limoilou": "c-limoilou",
+  "notre-dame": "c-notre-dame",
+  "andre-grasset": "c-andre-grasset",
+  "saint-jean": "c-saint-jean",
+  "vieux montreal": "c-vieux-montreal",
+  "vanier": "c-vanier",
+  "montmorency": "c-montmorency",
+  "john abbott": "c-john-abbott",
+  "sherbrooke": "c-sherbrooke",
+  "lionel-groulx": "c-lionel-groulx",
+  "trois-rivieres": "c-trois-rivieres",
+  "edouard-montpetit": "c-edouard-montpetit",
+  "valleyfield": "c-valleyfield",
+  "beauce-appalaches": "c-beauce",
+  "saint-hyacinthe": "c-saint-hyacinthe",
+  "levis": "c-levis",
+  "drummondville": "c-drummondville",
+  "ahuntsic": "c-ahuntsic",
+  "victoriaville": "c-victoriaville",
+  "ch.-st-lambert": "c-saint-lambert",
+  "outaouais": "c-outaouais",
+  "lanaudiere": "c-lanaudiere",
+  "shawinigan": "c-shawinigan",
+  "jonquiere": "c-jonquiere",
+  "thetford": "c-thetford",
+  "rimouski": "c-rimouski",
+  "chicoutimi": "c-chicoutimi",
+  "la pocatiere": "c-la-pocatiere",
+  "merici": "c-merici"
+ },
+ "equipes_noms": {
+  "acadia": "acadia",
+  "acadia axemen": "acadia",
+  "alberta": "alberta",
+  "alberta golden bears": "alberta",
+  "bishop's": "bishops",
+  "bishop's gaiters": "bishops",
+  "calgary": "calgary",
+  "calgary dinos": "calgary",
+  "carleton": "carleton",
+  "carleton ravens": "carleton",
+  "concordia": "concordia",
+  "concordia stingers": "concordia",
+  "guelph": "guelph",
+  "guelph gryphons": "guelph",
+  "laurier": "laurier",
+  "laurier golden hawks": "laurier",
+  "lav": "laval",
+  "laval": "laval",
+  "laval rouge et or": "laval",
+  "manitoba": "manitoba",
+  "manitoba bisons": "manitoba",
+  "mcgill": "mcgill",
+  "mcgill redbirds": "mcgill",
+  "mcmaster": "mcmaster",
+  "mcmaster marauders": "mcmaster",
+  "montreal": "montreal",
+  "montreal carabins": "montreal",
+  "mount allison": "mta",
+  "mount allison mounties": "mta",
+  "ottawa": "ottawa",
+  "ottawa gee-gees": "ottawa",
+  "queen's": "queens",
+  "queen's gaels": "queens",
+  "regina": "regina",
+  "regina rams": "regina",
+  "saint mary's": "smu",
+  "saint mary's huskies": "smu",
+  "saskatchewan": "saskatchewan",
+  "saskatchewan huskies": "saskatchewan",
+  "sherbrooke": "sherbrooke",
+  "sherbrooke vert & or": "sherbrooke",
+  "st. francis xavier x-men": "stfx",
+  "stfx": "stfx",
+  "toronto": "toronto",
+  "toronto varsity blues": "toronto",
+  "ubc": "ubc",
+  "ubc thunderbirds": "ubc",
+  "waterloo": "waterloo",
+  "waterloo warriors": "waterloo",
+  "western": "western",
+  "western mustangs": "western",
+  "windsor": "windsor",
+  "windsor lancers": "windsor",
+  "york": "york",
+  "york lions": "york"
+ },
+ "sidearm": {
+  "mcgill": {
+   "roster": "https://mcgillathletics.ca/sports/football/roster",
+   "origin": "https://mcgillathletics.ca"
+  },
+  "bishops": {
+   "roster": "https://gaiters.ca/sports/football/roster",
+   "origin": "https://gaiters.ca"
+  },
+  "guelph": {
+   "roster": "https://gryphons.ca/sports/football/roster",
+   "origin": "https://gryphons.ca"
+  },
+  "mcmaster": {
+   "roster": "https://marauders.ca/sports/football/roster/2026",
+   "origin": "https://marauders.ca"
+  },
+  "queens": {
+   "roster": "https://gogaelsgo.com/sports/football/roster",
+   "origin": "https://gogaelsgo.com"
+  },
+  "toronto": {
+   "roster": "https://varsityblues.ca/sports/football/roster/2026",
+   "origin": "https://varsityblues.ca"
+  },
+  "waterloo": {
+   "roster": "https://athletics.uwaterloo.ca/sports/football/roster",
+   "origin": "https://athletics.uwaterloo.ca"
+  },
+  "western": {
+   "roster": "https://westernmustangs.ca/sports/football/roster",
+   "origin": "https://westernmustangs.ca"
+  },
+  "windsor": {
+   "roster": "https://golancers.ca/sports/football/roster/2026",
+   "origin": "https://golancers.ca"
+  },
+  "laurier": {
+   "roster": "https://laurierathletics.com/sports/football/roster/2026",
+   "origin": "https://laurierathletics.com"
+  },
+  "york": {
+   "roster": "https://yorkulions.ca/sports/football/roster/2026",
+   "origin": "https://yorkulions.ca"
+  },
+  "alberta": {
+   "roster": "https://bearsandpandas.ca/sports/football/roster/2026",
+   "origin": "https://bearsandpandas.ca"
+  },
+  "calgary": {
+   "roster": "https://godinos.com/sports/football/roster/2026",
+   "origin": "https://godinos.com"
+  },
+  "manitoba": {
+   "roster": "https://gobisons.ca/sports/football/roster/2026",
+   "origin": "https://gobisons.ca"
+  },
+  "regina": {
+   "roster": "https://cougarsandrams.com/sports/football/roster/2026",
+   "origin": "https://cougarsandrams.com"
+  },
+  "saskatchewan": {
+   "roster": "https://huskies.usask.ca/sports/football/roster",
+   "origin": "https://huskies.usask.ca"
+  },
+  "ubc": {
+   "roster": "https://gothunderbirds.ca/sports/football/roster",
+   "origin": "https://gothunderbirds.ca"
+  }
+ },
+ "rsequ": true,
+ "sans_source": [
+  "acadia",
+  "mta",
+  "smu",
+  "stfx"
+ ],
+ "ignorer_noms": [
+  "team west",
+  "team east"
+ ],
+ "saison": 2026,
+ "s1": {
+  "C-D1": "357ee497-0d4f-4152-a7a4-b3a6a2c3cf8f",
+  "C-D2": "e0cda4d1-7f2b-43fa-bf3d-b68166903237",
+  "C-D3-SO": "be17a08f-052f-4337-8936-013aeef9718c",
+  "C-D3-NE": "717b5738-88ea-4949-a696-839be500ea98"
+ },
+ "debut_reguliere": "2026-08-29",
+ "fin_reguliere": {
+  "U-OUA": "2026-10-24",
+  "U-AUS": "2026-10-31",
+  "U-CW": "2026-10-31",
+  "U-RSEQ": "2026-10-31"
+ },
+ "nationaux": {
+  "2026-11-21": "Demi-finale nationale",
+  "2026-11-28": "Coupe Vanier"
+ },
+ "series_collegiales_sans_stats": true,
+ "resultats_manuels": {
+  "U-OUA-2026-10-04-carleton-ottawa": {
+   "lg": "U-OUA",
+   "d": "2026-10-04",
+   "v": "carleton",
+   "h": "ottawa",
+   "vs": 32,
+   "hs": 35,
+   "po": "",
+   "site": "",
+   "src": "v25",
+   "ph": "reg"
+  }
+ },
+ "_note_resultats_manuels": "Matchs sans feuille accessible (ex. Carleton–Ottawa) : {id: {lg, d, v, h, vs, hs, po, site, src, ph}}",
+ "series_regroupees": {
+  "C-D3-SO": "C-D3",
+  "C-D3-NE": "C-D3"
+ },
+ "libelles_series": {
+  "C-D3": {
+   "Finale": "Bol d'Or"
+  }
+ },
+ "archive": true
+}
