@@ -262,13 +262,51 @@ def identifier(t, brut, idx):
 
 
 # ---------------------------------------------------------------------------------------------- saison
+def lier_transferts(conf, joueurs, fiches):
+    """Joueur qui change d'équipe (cégep -> université, transfert) : son identifiant change avec l'équipe. On le relie
+    à sa fiche de la saison précédente pour la carte Carrière (champ « anc »). Lien automatique si le nom est unique
+    dans la saison précédente et que l'ancienne équipe est confirmée (collégial -> universitaire, ou école
+    précédente de l'alignement) ; sinon signalé en anomalie. Config : « transferts » {nouvel_id: ancien_id} pour
+    forcer un lien, « pas_transfert » [nouvel_id] pour en refuser un."""
+    prec = lire_json(os.path.join(RACINE, 'saisons', f'{conf["saison"] - 1}.json')) or {}
+    if not prec.get('players'):
+        return
+    anc_ids = {p['id'] for p in prec['players']}
+    par_nom = collections.defaultdict(list)
+    for p in prec['players']:
+        par_nom[slug(p['n'])].append(p)
+    eq = prec.get('teams') or {}
+    forces, refus = conf.get('transferts', {}), set(conf.get('pas_transfert', []))
+    for f in joueurs:
+        pid = f['id']
+        if pid in forces:
+            f['anc'] = [forces[pid]]
+            continue
+        if pid in anc_ids or pid in fiches or pid in refus:
+            continue
+        c = [p for p in par_nom.get(slug(f['n']), []) if p['t'] != f['t']]
+        if not c:
+            continue
+        if len(c) == 1:
+            q = c[0]
+            coll_vers_univ = q['t'].startswith('c-') and not f['t'].startswith('c-')
+            court = norm((eq.get(q['t']) or {}).get('short', ''))
+            ecole = bool(f.get('prev') and court and court in norm(f['prev']))
+            if coll_vers_univ or ecole:
+                f['anc'] = [q['id']]
+                continue
+        anomalie('C' if f['t'].startswith('c-') else 'U',
+                 f'transfert possible : {f["n"]} ({f["t"]}, {pid}) = ' + ' ou '.join(f'{q["n"]} ({q["t"]}, {q["id"]})' for q in c)
+                 + ' — pour relier les carrières, ajouter à « transferts » dans la config')
+
+
 def construire(conf, etat, base):
     """Saison au format de data.json, à partir de l'état (feuilles) et de la base (équipes, ligues, fiches)."""
     teams, leagues = base['teams'], base['leagues']
     fiches = {p['id']: p for p in base.get('players', [])}
     tot = collections.defaultdict(lambda: collections.defaultdict(dict))
     gp = collections.defaultdict(collections.Counter)
-    noms, equipe_de, numeros = {}, {}, {}
+    noms, equipe_de, numeros, src_de = {}, {}, {}, {}
     matchs = {gid: g for gid, g in etat['matchs'].items()}
     for gid, b in etat['feuilles'].items():
         g = matchs.get(gid)
@@ -280,6 +318,7 @@ def construire(conf, etat, base):
                     continue
                 additionner(tot[pid][g['ph']], s)
                 gp[pid][g['ph']] += 1
+                src_de[pid] = b.get('src') if b.get('src') in ('rseq-c', 'rseq-u') else 'sidearm'
                 noms.setdefault(pid, nom)
                 equipe_de[pid] = t
         for pid, no in (b.get('pres') or {}).items():
@@ -299,6 +338,8 @@ def construire(conf, etat, base):
                     f[k] = al[k]
         if pid in numeros:
             f['no'] = numeros[pid]
+        if not f.get('src') or (f['src'] == 'roster' and pid in src_de):
+            f['src'] = src_de.get(pid, 'roster')
         ph = {}
         for p, s in tot[pid].items():
             s = {k: (int(v) if isinstance(v, float) and v == int(v) else v) for k, v in s.items() if v}
@@ -318,6 +359,23 @@ def construire(conf, etat, base):
         else:
             f.pop('ph', None)
         joueurs.append(f)
+    # joueurs à l'alignement officiel sans statistique encore (recrues, réservistes) : fiche avec profil seulement
+    vus = {f['id'] for f in joueurs}
+    for t, al in etat.get('alignements', {}).items():
+        if t not in teams or t in conf.get('sans_source', []):
+            continue
+        idx = index_noms(etat, t)
+        for a in al.values():
+            pid, nom = identifier(t, a['n'], idx)
+            if pid in vus:
+                continue
+            vus.add(pid)
+            f = {'id': pid, 'n': nom, 't': t, 'src': 'roster'}
+            for k in ('no', 'pos', 'ht', 'wt', 'yr', 'home', 'prev', 'img', 'bio'):
+                if a.get(k):
+                    f[k] = a[k]
+            joueurs.append(f)
+    lier_transferts(conf, joueurs, fiches)
     games = [{k: v for k, v in g.items() if k not in ('niveau', 'manuel')} for g in matchs.values()]
     box = {gid: {k: v for k, v in b.items() if k not in ('pres', 'local')} for gid, b in etat['feuilles'].items()}
     # équipes sans source accessible (AUS) : leurs matchs déjà au site sont conservés tels quels
