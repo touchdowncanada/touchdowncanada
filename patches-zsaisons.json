@@ -1,0 +1,56 @@
+[
+ {
+  "note": "Saisons : fichier de données au choix (archive)",
+  "old": "data = json.load(open(os.path.join(HERE, 'data.json'), encoding='utf-8'))",
+  "new": "import glob, subprocess\nDATA_FILE = os.environ.get('TDC_DATA') or os.path.join(HERE, 'data.json')\nARCHIVE = os.environ.get('TDC_ARCHIVE', '')  # année d'une saison archivée, construite sous /saison/<année>/\ndata = json.load(open(DATA_FILE, encoding='utf-8'))",
+  "file": "deploy.py"
+ },
+ {
+  "note": "Saisons : liste des saisons et carrières dans core.json",
+  "old": "core = wjson(data, os.path.join(OUT, 'data', 'core.json'))",
+  "new": "# ---------------------------------------------------------------- saisons archivées (saisons/<année>.json) et carrières\nARCH = {}\nfor _f in sorted(glob.glob(os.path.join(HERE, 'saisons', '*.json'))):\n    _y = os.path.basename(_f)[:-5]\n    if _y.isdigit() and int(_y) != SEASON:\n        ARCH[int(_y)] = _f\nif ARCHIVE:\n    data['meta']['saisons'] = [int(x) for x in os.environ.get('TDC_SAISONS', '').split(',') if x]\n    data['meta']['courante'] = int(os.environ.get('TDC_COURANTE') or SEASON)\nelif ARCH:\n    data['meta']['saisons'] = sorted(set(ARCH) | {SEASON}, reverse=True)\n    data['meta']['courante'] = SEASON\n    _ids = {p['id'] for p in PLAYERS}\n    _car = {}\n    for _y, _f in sorted(ARCH.items()):\n        for _q in json.load(open(_f, encoding='utf-8')).get('players', []):\n            if _q['id'] in _ids and _q.get('s'):\n                _car.setdefault(_q['id'], []).append([_y, _q['t'], _q['s']])\n    data['carriere'] = _car\ncore = wjson(data, os.path.join(OUT, 'data', 'core.json'))",
+  "file": "deploy.py"
+ },
+ {
+  "note": "Saisons : application de l'archive et année de la saison en cours",
+  "old": "js = js.replace(\"fetch('/data/core.json')\", \"fetch('/data/core.json?v=\" + _dv + \"')\").replace(\"fetch('/data/box/'+team+'.json')\", \"fetch('/data/box/'+team+'.json?v=\" + _dv + \"')\")",
+  "new": "js = js.replace(\"fetch('/data/core.json')\", \"fetch('/data/core.json?v=\" + _dv + \"')\").replace(\"fetch('/data/box/'+team+'.json')\", \"fetch('/data/box/'+team+'.json?v=\" + _dv + \"')\")\n_ABOUT = [('Le site couvre la saison 2026 au complet. Les données reprendront avec la saison 2027 et seront mises à jour chaque semaine.',\n           f'Saison {SEASON} archivée. La saison en cours se trouve sur la page d’accueil du site.' if ARCHIVE else\n           f'Le site couvre la saison {SEASON}, mise à jour chaque semaine. Les saisons précédentes restent consultables avec le choix de saison, en haut de la page.'),\n          ('The site covers the full 2026 season. Coverage resumes with the 2027 season, with weekly updates.',\n           f'{SEASON} season archive. The current season is on the site’s home page.' if ARCHIVE else\n           f'The site covers the {SEASON} season, updated weekly. Past seasons remain available with the season picker at the top of the page.')]\nif ARCHIVE or SEASON != 2026:\n    for _a, _b in _ABOUT:\n        js = js.replace(_a, _b)\nif ARCHIVE:\n    _pre = f'/saison/{ARCHIVE}'\n    js = js.replace(\"fetch('/data/\", \"fetch('\" + _pre + \"/data/\")\n    js = js.replace(\"const BASE=/^\\\\/en(\\\\/|$)/.test(location.pathname)?'/en/':'/';\", \"const BASE='\" + _pre + \"/';\")\n    body_top = body_top.replace('href=\"/#', 'href=\"' + _pre + '/#')\nelif SEASON != 2026:\n    # les textes fixes « 2026 » suivent la saison en cours, sauf les honneurs 2026 (restent dans l'archive)\n    _i = js.find('<a href=\"#honneurs\" class=\"card\"')\n    if _i >= 0:\n        _j = js.find('</span></a>', _i)\n        js = js[:_i] + js[_j + len('</span></a>'):]\n    _h0 = js.find('/* ------------------------------------------------------------ HONNEURS 2026')\n    _h1 = js.find('function route(){', _h0)\n    _keep = js[_h0:_h1] if 0 <= _h0 < _h1 else ''\n    _rest = js[:_h0] + '\\x00' + js[_h1:] if _keep else js\n    _rest = _rest.replace('2026-27', f'{SEASON}-{(SEASON + 1) % 100:02d}').replace('2026', str(SEASON))\n    js = _rest.replace('\\x00', _keep)\n    js = js.replace('href=\"#honneurs\"', 'href=\"/saison/2026/#honneurs\"')\n    body_top = body_top.replace('href=\"/#honneurs\"', 'href=\"/saison/2026/#honneurs\"')",
+  "file": "deploy.py"
+ },
+ {
+  "note": "Saisons : construction des saisons archivées sous /saison/<année>/",
+  "old": "kb = lambda n: f'{n/1024:.0f} Ko'",
+  "new": "# ---------------------------------------------------------------- saisons archivées : /saison/<année>/ (application figée sur ses données)\nif not ARCHIVE and ARCH:\n    for _y, _f in sorted(ARCH.items()):\n        _tmp = os.path.abspath(OUT).rstrip('/') + f'-saison-{_y}'\n        _env = dict(os.environ, TDC_DATA=_f, TDC_ARCHIVE=str(_y), TDC_SAISONS=','.join(map(str, data['meta']['saisons'])), TDC_COURANTE=str(SEASON))\n        subprocess.run([sys.executable, os.path.abspath(__file__), _tmp], check=True, env=_env)\n        _pre = f'/saison/{_y}'\n        _dst = os.path.join(OUT, 'saison', str(_y))\n        shutil.copytree(os.path.join(_tmp, 'data'), os.path.join(_dst, 'data'))\n        shutil.copytree(os.path.join(_tmp, 'assets'), os.path.join(_dst, 'assets'))\n        def _html(src, dst):\n            s = open(src, encoding='utf-8').read().replace('\"/assets/', '\"' + _pre + '/assets/')\n            os.makedirs(os.path.dirname(dst), exist_ok=True)\n            open(dst, 'w', encoding='utf-8').write(s)\n        _html(os.path.join(_tmp, 'index.html'), os.path.join(_dst, 'index.html'))\n        # fiches des joueurs qui ne jouent plus : leurs adresses restent valides, servies par l'archive\n        _n = 0\n        for _d in ('joueur', os.path.join('en', 'player')):\n            _src = os.path.join(_tmp, _d)\n            for _pid in (os.listdir(_src) if os.path.isdir(_src) else []):\n                _o = os.path.join(OUT, _d, _pid, 'index.html')\n                if not os.path.exists(_o) and os.path.exists(os.path.join(_src, _pid, 'index.html')):\n                    _html(os.path.join(_src, _pid, 'index.html'), _o)\n                    _n += 1\n        shutil.rmtree(_tmp, ignore_errors=True)\n        print(f'saison {_y} : archive sous {_pre}/, {_n} fiches de joueurs conservées')\nkb = lambda n: f'{n/1024:.0f} Ko'",
+  "file": "deploy.py"
+ },
+ {
+  "note": "Saisons : style du choix de saison",
+  "old": ".langbtn{flex:none;border:1px solid #ffffff40;",
+  "new": ".saisonsel{flex:none;border:1px solid #ffffff40;background:transparent;color:#fff;border-radius:8px;padding:5px 4px;font-weight:700;font-size:12.5px;margin-left:6px;font-family:inherit;cursor:pointer}.saisonsel option{color:#0f2340}nav .saisonsel{align-self:center}.archbar{background:#fff8e6;border:1px solid #ecd9a6;border-radius:10px;padding:10px 14px;font-size:14px;box-sizing:border-box;width:calc(100% - 28px);max-width:1132px;margin:14px auto 0}.langbtn{flex:none;border:1px solid #ffffff40;",
+  "file": "template.html"
+ },
+ {
+  "note": "Saisons : choix de saison sur mobile",
+  "old": "@media(max-width:640px){.langbtn{order:1;margin-left:auto}",
+  "new": "@media(max-width:640px){.saisonsel{margin:0 0 0 4px;padding:4px 2px;font-size:12px}.langbtn{order:1;margin-left:auto}",
+  "file": "template.html"
+ },
+ {
+  "note": "Saisons : carte Carrière sur la fiche du joueur",
+  "old": "function viewPlayer(id){",
+  "new": "/* carrière : saisons archivées + saison en cours (saison régulière et séries, sans la présaison) */\nfunction careerCard(p){\n const C=(DATA.carriere||{})[p.id];if(!C||!C.length)return '';\n const rows=C.map(([y,t,s])=>({y,tn:t,t:TEAMS[t]?t:p.t,S:{c:s}}));\n const cur=p.S&&(p.S.tot||p.S.reg);if(cur)rows.push({y:DATA.meta.season,tn:p.t,t:p.t,S:{c:cur}});\n const tot={};rows.forEach(r=>addS(tot,r.S.c));\n const all=[...rows,{y:null,t:p.t,S:{c:tot}}];\n const cats=Object.entries(CATS).filter(([k,c])=>all.some(r=>withPhase('c',()=>c.has(r))));\n if(!cats.length)return '';\n return `<div class=\"card\" style=\"margin-top:14px\"><h3>${L2('Carrière','Career')}</h3><p class=\"muted small\" style=\"margin:-6px 0 10px\">${L2('Saison régulière et séries, sans la présaison. Seules les saisons couvertes par Touchdown Canada sont comptées.','Regular season and playoffs, excluding preseason. Only seasons covered by Touchdown Canada are counted.')}</p>${cats.map(([k,c])=>`<h4 style=\"margin:12px 0 6px\">${c.label}</h4><div class=\"tablewrap\"><table><thead><tr><th>${L2('Saison','Season')}</th>${c.cols.map(col=>`<th class=\"num\">${col[1]}</th>`).join('')}</tr></thead><tbody>${all.map(r=>withPhase('c',()=>`<tr${r.y?'':' style=\"font-weight:700;background:#fafbfc\"'}><td>${r.y?`${r.y} <span class=\"muted small\">${esc((TEAMS[r.tn]||{}).short||r.tn)}</span>`:L2('Carrière','Career')}</td>${c.cols.map(col=>`<td class=\"num\">${c.has(r)?cellFmt(colVal(r,col),col):'—'}</td>`).join('')}</tr>`)).join('')}</tbody></table></div>`).join('')}</div>`;\n}\nfunction viewPlayer(id){",
+  "file": "template.html"
+ },
+ {
+  "note": "Saisons : carte Carrière affichée avant le match par match",
+  "old": " ${log.length?`<div class=\"card\" style=\"margin-top:14px\"><h3>${tr('Match par match')}</h3>",
+  "new": " ${careerCard(p)}\n ${log.length?`<div class=\"card\" style=\"margin-top:14px\"><h3>${tr('Match par match')}</h3>",
+  "file": "template.html"
+ },
+ {
+  "note": "Saisons : choix de saison dans l'en-tête et bandeau de l'archive",
+  "old": "/* en-tête : libellés, recherche et bouton FR/EN */",
+  "new": "/* choix de saison : affiché quand des saisons précédentes sont archivées (saisons/<année>.json) */\n{const SA=DATA.meta.saisons||[];const lb=$('#langbtn');const cur=DATA.meta.season,now=DATA.meta.courante||cur;\n if(SA.length>1&&lb&&!$('#saisonsel')){const s=document.createElement('select');s.id='saisonsel';s.className='saisonsel';s.title=L2('Changer de saison','Change season');s.setAttribute('aria-label',s.title);\n  s.innerHTML=SA.map(y=>`<option value=\"${y}\"${y===cur?' selected':''}>${y}</option>`).join('');\n  s.onchange=()=>{const y=+s.value,h=location.hash&&!location.hash.includes('/')?location.hash:'';location.href=(y===now?(LANG==='en'?'/en/':'/'):'/saison/'+y+'/'+(LANG==='en'?'?lang=en':''))+h};($('#nav')||lb).appendChild(s);\n  $('#foot').insertAdjacentHTML('beforeend',' · '+L2('Saisons : ','Seasons: ')+SA.map(y=>y===cur?`<b>${y}</b>`:`<a href=\"${y===now?(LANG==='en'?'/en/':'/'):'/saison/'+y+'/'+(LANG==='en'?'?lang=en':'')}\">${y}</a>`).join(' · '))}\n if(now!==cur&&!$('#archbar'))app.insertAdjacentHTML('beforebegin',`<div class=\"archbar\" id=\"archbar\">${L2(`Vous consultez la saison ${cur} (archive).`,`You are viewing the ${cur} season (archive).`)} <a href=\"${LANG==='en'?'/en/':'/'}\"><b>${L2(`Aller à la saison ${now} →`,`Go to the ${now} season →`)}</b></a></div>`)}\n/* en-tête : libellés, recherche et bouton FR/EN */",
+  "file": "template.html"
+ }
+]
