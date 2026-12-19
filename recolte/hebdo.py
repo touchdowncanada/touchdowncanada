@@ -262,6 +262,25 @@ def identifier(t, brut, idx):
 
 
 # ---------------------------------------------------------------------------------------------- saison
+PROFIL = ('pos', 'posEst', 'ht', 'wt', 'home', 'prev', 'img', 'bio', 'aka', 'short')
+
+
+def reprendre_profil(f, q, meme_equipe, ancienne_equipe=None):
+    """Complète la fiche f avec le profil q de la saison précédente, sans écraser ce que la saison en cours fournit.
+    Même équipe : année d'études + 1 et numéro conservé en attendant les feuilles de match. Nouvelle équipe :
+    l'école précédente devient l'ancienne équipe ; numéro, lien de profil et nom abrégé non repris."""
+    for k in PROFIL:
+        if q.get(k) and not f.get(k) and (meme_equipe or k not in ('bio', 'short', 'prev')):
+            f[k] = q[k]
+    if meme_equipe:
+        if q.get('no') and not f.get('no'):
+            f['no'] = q['no']
+        if str(q.get('yr', '')).isdigit() and not f.get('yr'):
+            f['yr'] = str(int(q['yr']) + 1)
+    elif not f.get('prev'):
+        f['prev'] = ancienne_equipe or q['t']
+
+
 def lier_transferts(conf, joueurs, fiches):
     """Joueur qui change d'équipe (cégep -> université, transfert) : son identifiant change avec l'équipe. On le relie
     à sa fiche de la saison précédente pour la carte Carrière (champ « anc »). Lien automatique si le nom est unique
@@ -271,7 +290,8 @@ def lier_transferts(conf, joueurs, fiches):
     prec = lire_json(os.path.join(RACINE, 'saisons', f'{conf["saison"] - 1}.json')) or {}
     if not prec.get('players'):
         return
-    anc_ids = {p['id'] for p in prec['players']}
+    anc_par_id = {p['id']: p for p in prec['players']}
+    anc_ids = set(anc_par_id)
     par_nom = collections.defaultdict(list)
     for p in prec['players']:
         par_nom[slug(p['n'])].append(p)
@@ -281,6 +301,9 @@ def lier_transferts(conf, joueurs, fiches):
         pid = f['id']
         if pid in forces:
             f['anc'] = [forces[pid]]
+            if forces[pid] in anc_par_id:
+                q = anc_par_id[forces[pid]]
+                reprendre_profil(f, q, meme_equipe=False, ancienne_equipe=(eq.get(q['t']) or {}).get('name'))
             continue
         if pid in anc_ids or pid in fiches or pid in refus:
             continue
@@ -294,6 +317,7 @@ def lier_transferts(conf, joueurs, fiches):
             ecole = bool(f.get('prev') and court and court in norm(f['prev']))
             if coll_vers_univ or ecole:
                 f['anc'] = [q['id']]
+                reprendre_profil(f, q, meme_equipe=False, ancienne_equipe=(eq.get(q['t']) or {}).get('name'))
                 continue
         anomalie('C' if f['t'].startswith('c-') else 'U',
                  f'transfert possible : {f["n"]} ({f["t"]}, {pid}) = ' + ' ou '.join(f'{q["n"]} ({q["t"]}, {q["id"]})' for q in c)
@@ -324,12 +348,17 @@ def construire(conf, etat, base):
         for pid, no in (b.get('pres') or {}).items():
             if no not in (None, '', -1, '-1'):
                 numeros[pid] = str(no)
+    # profils de la saison précédente : un joueur qui revient garde sa photo, sa taille, son poids, etc.
+    prec = lire_json(os.path.join(RACINE, 'saisons', f'{conf["saison"] - 1}.json')) or {}
+    prec_id = {p['id']: p for p in prec.get('players', [])}
     joueurs = []
     for pid in sorted(set(tot) | {p for p, f in fiches.items() if f.get('t') in teams}):
         if pid in fiches and fiches[pid].get('t') in conf.get('sans_source', []):
             joueurs.append(fiches[pid])       # équipe sans source accessible : fiche conservée telle quelle
             continue
         f = dict(fiches.get(pid) or {'id': pid, 'n': noms.get(pid, pid), 't': equipe_de.get(pid, pid.split('-')[0])})
+        if pid not in fiches and pid in prec_id:
+            reprendre_profil(f, prec_id[pid], meme_equipe=True)
         al = next((a for a in etat.get('alignements', {}).get(f['t'], {}).values()
                    if f'{f["t"]}-{slug(a["n"])}' == pid or slug(a['n']) == slug(f['n'])), None)
         if al:
