@@ -1,0 +1,26 @@
+[
+ {
+  "note": "Résultats : option D3 combinée (Nord-Est + Sud-Ouest + séries) — filtre",
+  "old": "const lgMatch=(lg,f)=>f==='all'||lg===f||(f.length===1&&lg.startsWith(f+'-'));",
+  "new": "const lgMatch=(lg,f)=>f==='all'||lg===f||(f.length===1&&lg.startsWith(f+'-'))||(f==='C-D3'&&lg.startsWith('C-D3'));",
+  "file": "template.html"
+ },
+ {
+  "note": "Résultats : option D3 combinée — menu (seulement dans Résultats)",
+  "old": "const lgSelect=(id,val)=>`<select id=\"${id}\">${LG_OPTS.map(",
+  "new": "const lgSelect=(id,val,d3)=>`<select id=\"${id}\">${(d3?LG_OPTS.concat([['C-D3',tr('Collégial D3 (Nord-Est et Sud-Ouest, avec séries)')]]):LG_OPTS).map(",
+  "file": "template.html"
+ },
+ {
+  "note": "Résultats : utiliser le menu avec l'option D3 combinée",
+  "old": "${lgSelect('rlg',f.lg)}",
+  "new": "${lgSelect('rlg',f.lg,1)}",
+  "file": "template.html"
+ },
+ {
+  "note": "Résultats : traduction de l'option D3 combinée",
+  "old": "'Collégial D3 Nord-Est':'College D3 North-East',",
+  "new": "'Collégial D3 Nord-Est':'College D3 North-East','Collégial D3 (Nord-Est et Sud-Ouest, avec séries)':'College D3 (North-East and South-West, with playoffs)',",
+  "file": "template.html"
+ }
+]
