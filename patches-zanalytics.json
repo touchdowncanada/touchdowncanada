@@ -1,0 +1,8 @@
+[
+ {
+  "note": "Cloudflare Web Analytics (sans témoins) sur toutes les pages FR/EN",
+  "old": "f'<link rel=\"stylesheet\" href=\"/assets/app.css?v={VER}\">\\n</head>\\n<body>'",
+  "new": "f'<link rel=\"stylesheet\" href=\"/assets/app.css?v={VER}\">\\n<!-- Cloudflare Web Analytics --><script type=\\'module\\' src=\\'https://static.cloudflareinsights.com/beacon.min.js\\' data-cf-beacon=\\'{{\"token\": \"457050f0137c4b4fb7f649b3ae5f6378\"}}\\'></script><!-- End Cloudflare Web Analytics -->\\n</head>\\n<body>'",
+  "file": "deploy.py"
+ }
+]
