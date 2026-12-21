@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Lancé par .github/workflows/recolte.yml (lundi au vendredi, sur main).
-# 1) récolte ; 2) enregistre l'état ; 3) publie si un niveau est prêt (commit SANS [skip netlify] => Netlify construit) ;
+# 1) récolte ; 2) enregistre l'état ; 3) publie si un niveau est prêt (site reconstruit et déposé sur GitHub Pages) ;
 # 4) anomalies => avis GitHub (une issue par semaine, complétée à chaque passage).
 set -u
 mkdir -p sortie
@@ -22,6 +22,9 @@ if ! git diff --cached --quiet; then
     git commit -q -m "Récolte : mise à jour de l'état [skip netlify]"
   fi
   git pull -q --rebase && git push -q || echo "::warning::push impossible"
+fi
+if [ "$publier" = "True" ]; then
+  bash ci/publier_pages.sh main || printf '\n- **Erreur** : la publication sur GitHub Pages a échoué. Voir le journal de l’exécution.\n' >> sortie/anomalies.md
 fi
 
 if [ "$code" != "0" ]; then
