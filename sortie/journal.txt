@@ -1633,3 +1633,9 @@ remote: Create a pull request for 'gh-pages' on GitHub by visiting:
 remote:      https://github.com/touchdowncanada/touchdowncanada/pull/new/gh-pages        
 remote: 
 gh-pages publié : 9472 fichiers depuis main
+Preparing worktree (detached HEAD 32ab6f1)
+HEAD is now at 32ab6f1 Mise à jour : améliorations prévues pour le 10 janvier [skip netlify]
+og : Pillow absent, aperçus non générés No module named 'PIL'
+core.json 1589 Ko (compressé 260 Ko)
+pages 9333 total 37062 Ko | app.js 117 Ko | app.css 20 Ko
+gh-pages publié : 9493 fichiers depuis main
