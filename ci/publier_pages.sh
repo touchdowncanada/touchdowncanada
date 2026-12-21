@@ -9,6 +9,7 @@ rm -rf /tmp/src /tmp/site
 git fetch -q origin "$SRC"
 git worktree add -f /tmp/src FETCH_HEAD
 cd /tmp/src
+if [ -f requirements.txt ]; then python3 -m pip install -q -r requirements.txt; fi
 python3 patch.py > /tmp/patch.log
 TDC_LANGS=fr,en python3 deploy.py /tmp/site | tail -3
 echo "touchdowncanada.com" > /tmp/site/CNAME
