@@ -1651,3 +1651,9 @@ og : aperçus générés 3222
 core.json 1589 Ko (compressé 260 Ko)
 pages 9333 total 39296 Ko | app.js 117 Ko | app.css 20 Ko
 gh-pages publié : 12715 fichiers depuis main
+Preparing worktree (detached HEAD d34e882)
+HEAD is now at d34e882 Résultats : option Collégial D3 combinée (#10) [skip netlify]
+og : aperçus générés 3222
+core.json 1589 Ko (compressé 260 Ko)
+pages 9333 total 39278 Ko | app.js 118 Ko | app.css 20 Ko
+gh-pages publié : 12715 fichiers depuis main
