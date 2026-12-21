@@ -1,2 +1,2 @@
-# Une commande par ligne, exécutée à chaque poussée dans recolte-2027
-python3 recolte/test_hebdo_2026.py
+# publication de main sur GitHub Pages (avec Pillow)
+bash ci/publier_pages.sh main
