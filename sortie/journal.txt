@@ -1623,3 +1623,13 @@ KeyError: 'alignements'
 - C : 14 joueur(s) dont nos additions diffèrent des totaux officiels du RSEQ (souvent un retard du RSEQ) :
   - C-D3-SO c-victoriaville-liam-collard (Liam Collard) : nous {'pa_c': 68, 'pa_a': 129, 'pa_y': 886, 'pa_td': 9, 'pa_int': 7, 'ru_a': 33, 'ru_y': 151, 'ru_td': 2, 're_n': 3, 're_y': -9} / RSEQ {'pa_c': 68, 'pa_a': 129, 'pa_y': 886, 'pa_td': 9, 'pa_int': 7, 'ru_a': 33, 'ru_y': 151, 'ru_td': 2}
   - C-D3-SO c-drummondville-ritchi-pharel-njeumeni-tchegue (Ritchi Pharel Njeumeni Tchegue) : nous {'d_solo': 9, 'd_tot': 9.5, 'd_tfl': 1, 'd_ast': 1} / RSEQ {'d_solo': 7, 'd_ast': 1, 'd_tot': 7.5, 'd_tfl
+Preparing worktree (detached HEAD 5af04db)
+HEAD is now at 5af04db Logos d'équipes partout sur le site (42 équipes), pastille sinon
+corrections appliquées : 171
+core.json 1592 Ko (compressé 260 Ko)
+pages 9329 total 34021 Ko | app.js 92 Ko | app.css 18 Ko
+remote: 
+remote: Create a pull request for 'gh-pages' on GitHub by visiting:        
+remote:      https://github.com/touchdowncanada/touchdowncanada/pull/new/gh-pages        
+remote: 
+gh-pages publié : 9472 fichiers depuis main
