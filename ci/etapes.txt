@@ -1,2 +1,2 @@
-# publication de main sur GitHub Pages (avec Pillow)
+# publication de main sur GitHub Pages (avec Pillow) — Cloudflare Web Analytics
 bash ci/publier_pages.sh main
