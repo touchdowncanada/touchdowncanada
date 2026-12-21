@@ -1,0 +1,8 @@
+[
+ {
+  "note": "Domicile/visiteur corrigés pour 3 matchs OUA 2026 (Laurier–Guelph, Toronto–Queen's, Toronto–Western)",
+  "old": "TEAMS, LEAGUES, PLAYERS, GAMES = data['teams'], data['leagues'], data['players'], data['games']",
+  "new": "TEAMS, LEAGUES, PLAYERS, GAMES = data['teams'], data['leagues'], data['players'], data['games']\n# Domicile/visiteur inversés dans les données 2026 importées (vérifié avec les comptes rendus des équipes)\nfor _g in data['games']:\n    if _g['id'] in ('U-OUA-2026-08-29-laurier-guelph', 'U-OUA-2026-08-30-toronto-queens', 'U-OUA-2026-09-19-toronto-western') and not _g.get('_inv'):\n        _g['v'], _g['h'], _g['vs'], _g['hs'], _g['_inv'] = _g['h'], _g['v'], _g['hs'], _g['vs'], 1\n        _b = data.get('box', {}).get(_g['id'])\n        if _b and len(_b.get('q') or []) == 2:\n            _b['q'] = [_b['q'][1], _b['q'][0]]",
+  "file": "deploy.py"
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "note": "Classements : retirer « Collégial D3 · Séries provinciales » du menu (seulement les ligues qui ont un classement)",
+  "old": " const lg=ST.stand.lg, st=DATA.standings[lg];",
+  "new": " if(!DATA.standings[ST.stand.lg])ST.stand.lg=Object.keys(DATA.standings)[0];\n const lg=ST.stand.lg, st=DATA.standings[lg];"
+ },
+ {
+  "note": "Classements : menu limité aux ligues qui ont un classement",
+  "old": "<select id=\"slg\">${Object.entries(LEAGUES).map(",
+  "new": "<select id=\"slg\">${Object.entries(LEAGUES).filter(([k])=>DATA.standings[k]).map("
+ },
+ {
+  "note": "Équipes : pas de carte pour une ligue sans équipe (D3 · Séries provinciales)",
+  "old": " const groups=Object.keys(LEAGUES);",
+  "new": " const groups=Object.keys(LEAGUES).filter(lg=>Object.values(TEAMS).some(t=>t.lg===lg));"
+ },
+ {
+  "note": "Comparateur d'équipes : pas de groupe pour une ligue sans équipe (D3 · Séries provinciales)",
+  "old": "<option value=\"\">${tr('Choisir une équipe…')}</option>`+Object.entries(LEAGUES).map(",
+  "new": "<option value=\"\">${tr('Choisir une équipe…')}</option>`+Object.entries(LEAGUES).filter(([lg])=>Object.values(TEAMS).some(t=>t.lg===lg)).map("
+ }
+]

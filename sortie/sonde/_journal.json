@@ -1,0 +1,20 @@
+[
+ {
+  "name": "sask-print.html",
+  "url": "https://huskies.usask.ca/sports/football/roster/2026?print=true",
+  "final": "https://huskies.usask.ca/sports/football/roster",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 535225,
+  "s": 0.3
+ },
+ {
+  "name": "sask-print2.html",
+  "url": "https://huskies.usask.ca/roster.aspx?path=football&print=true",
+  "final": "https://huskies.usask.ca/sports/football/roster",
+  "status": 200,
+  "type": "text/html; charset=utf-8",
+  "bytes": 535225,
+  "s": 0.3
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "note": "Revue 20 déc. · Résultats : date du match facultative dans gameRow",
+  "old": "function gameRow(g,focus){",
+  "new": "function gameRow(g,focus,noDate){",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Résultats : date du match facultative dans gameRow (2)",
+  "old": " return `<div class=\"game\"><div class=\"when\">${dShort(g.d)}</div><div class=\"matchup\">",
+  "new": " return `<div class=\"game${noDate?' nodate':''}\">${noDate?'':`<div class=\"when\">${dShort(g.d)}</div>`}<div class=\"matchup\">",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Résultats : 30 matchs à la fois et bouton Afficher plus",
+  "old": " const byDay={};list.forEach(g=>(byDay[g.d]=byDay[g.d]||[]).push(g));\n app.innerHTML=`<div class=\"section-head\"><div><h2>${tr('Résultats et calendrier')}</h2>",
+  "new": " const nShow=f.n||30;const shownG=list.slice(0,nShow);\n const byDay={};shownG.forEach(g=>(byDay[g.d]=byDay[g.d]||[]).push(g));\n app.innerHTML=`<div class=\"section-head\"><div><h2>${tr('Résultats et calendrier')}</h2>",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Résultats : 30 matchs à la fois et bouton Afficher plus (2)",
+  "old": " ${Object.keys(byDay).map(d=>`<div class=\"dayhead\">${dLong(d)}</div><div class=\"games\">${byDay[d].map(g=>gameRow(g)).join('')}</div>`).join('')||`<div class=\"empty\">${tr('Aucun match.')}</div>`}</div>`;\n $('#rlg').onchange=e=>{f.lg=e.target.value;f.team='';viewResults()};\n $('#rteam').onchange=e=>{f.team=e.target.value;viewResults()};\n $('#rph').onchange=e=>{f.ph=e.target.value;viewResults()};",
+  "new": " ${Object.keys(byDay).map(d=>`<div class=\"dayhead\">${dLong(d)}</div><div class=\"games\">${byDay[d].map(g=>gameRow(g,null,true)).join('')}</div>`).join('')||`<div class=\"empty\">${tr('Aucun match.')}</div>`}\n ${list.length>nShow?`<div class=\"more-wrap\"><button id=\"rmore\" class=\"morebtn\" type=\"button\">${L2('Afficher plus','Show more')} <span class=\"muted\">(${fmt(list.length-nShow)} ${L2('autres matchs','more games')})</span></button></div>`:''}</div>`;\n $('#rlg').onchange=e=>{f.lg=e.target.value;f.team='';f.n=30;viewResults()};\n $('#rteam').onchange=e=>{f.team=e.target.value;f.n=30;viewResults()};\n $('#rph').onchange=e=>{f.ph=e.target.value;f.n=30;viewResults()};\n const rm=$('#rmore');if(rm)rm.onclick=()=>{const y=window.scrollY;f.n=nShow+30;viewResults();window.scrollTo(0,y)};",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Statistiques : filtres en grille sur téléphone",
+  "old": " <div class=\"controls\">${lgSelect('slg2',f.lg)}${teamSelect('steam',f.lg,f.team)}",
+  "new": " <div class=\"controls stat-filters\">${lgSelect('slg2',f.lg)}${teamSelect('steam',f.lg,f.team)}",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Statistiques : colonne Joueur fixe pendant le défilement",
+  "old": " return `<div class=\"tablewrap\"><table><thead><tr><th class=\"num\">#</th><th>${tr('Joueur')}</th>",
+  "new": " return `<div class=\"tablewrap\"><table class=\"stickp\"><thead><tr><th class=\"num\">#</th><th class=\"pcol\">${tr('Joueur')}</th>",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Statistiques : colonne Joueur fixe pendant le défilement (2)",
+  "old": "<tr><td class=\"num rank\">${opts.noTeam?esc(p.no||'—'):start+i+1}</td><td>${pLink(p)}</td>",
+  "new": "<tr><td class=\"num rank\">${opts.noTeam?esc(p.no||'—'):start+i+1}</td><td class=\"pcol\">${pLink(p)}</td>",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Feuille de match : intertitres dans les statistiques d'équipe",
+  "old": " const tstats=b.ts&&b.ts.length?`<div class=\"card\"><h3>${tr(\"Statistiques d'équipe\")}</h3><div class=\"tablewrap\"><table><thead><tr><th>${tr('Statistique')}</th><th class=\"num\">${esc(tName(g.v))}</th><th class=\"num\">${esc(tName(g.h))}</th></tr></thead><tbody>${b.ts.filter(r=>r[1]!==''||r[2]!=='').map(r=>`<tr><td>${esc(tsFr(r[0]))}</td><td class=\"num\">${esc(r[1])}</td><td class=\"num\">${esc(r[2])}</td></tr>`).join('')}</tbody></table></div></div>`:'';",
+  "new": " const TSG=[['Total','Premiers essais','First downs'],['Total (Net)','Course','Rushing'],['Total (Net)','Passe','Passing'],['Yards','Attaque totale','Total offence'],['Fumbles - Lost','Échappés et pénalités','Fumbles and penalties'],['Punts - Yds.','Dégagements','Punting'],['Total - Yds.','Bottés d’envoi','Kickoffs'],['Punt: Total - Yds. - TDs','Retours','Returns'],['Poss. Time','Autres','Other']];\n const tsRows=()=>{let gi=0,out='',pend=null;const sid=b.ts[0]&&b.ts[0][0]==='Total';\n  b.ts.forEach(r=>{if(sid&&gi<TSG.length&&r[0]===TSG[gi][0]){pend=TSG[gi];gi++}\n   if(r[1]===''&&r[2]==='')return;\n   if(pend){out+=`<tr class=\"tsh\"><td colspan=\"3\">${esc(L2(pend[1],pend[2]))}</td></tr>`;pend=null}\n   out+=`<tr><td>${esc(tsFr(r[0]))}</td><td class=\"num\">${esc(r[1])}</td><td class=\"num\">${esc(r[2])}</td></tr>`});return out};\n const tstats=b.ts&&b.ts.length?`<div class=\"card\"><h3>${tr(\"Statistiques d'équipe\")}</h3><div class=\"tablewrap\"><table class=\"tstable\"><thead><tr><th>${tr('Statistique')}</th><th class=\"num\">${esc(tName(g.v))}</th><th class=\"num\">${esc(tName(g.h))}</th></tr></thead><tbody>${tsRows()}</tbody></table></div></div>`:'';",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Feuille de match : sommaire des points sous le pointage par quart",
+  "old": " ${quarters||tstats?`<div class=\"grid${quarters&&tstats?' g2':''}\" style=\"margin-top:16px\">${quarters}${tstats}</div>`:''}\n ${scoring?`<div style=\"margin-top:14px\">${scoring}</div>`:''}",
+  "new": " ${quarters||tstats||scoring?(tstats?`<div class=\"grid g2 mgrid\" style=\"margin-top:16px\"><div class=\"mcol\">${quarters}${scoring}</div>${tstats}</div>`:`<div class=\"mcol\" style=\"margin-top:16px\">${quarters}${scoring}</div>`):''}",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · En-tête : bouton loupe (téléphone)",
+  "old": " <button id=\"langbtn\" class=\"langbtn\" type=\"button\" title=\"English\" lang=\"en\">EN</button>",
+  "new": " <button id=\"qbtn\" class=\"qbtn\" type=\"button\" aria-label=\"Rechercher\" aria-expanded=\"false\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.5 15.5 21 21\"/></svg></button>\n <button id=\"langbtn\" class=\"langbtn\" type=\"button\" title=\"English\" lang=\"en\">EN</button>",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · En-tête : bouton loupe (comportement)",
+  "old": "document.querySelectorAll('#nav a').forEach(a=>a.textContent=tr(a.textContent));",
+  "new": "document.querySelectorAll('#nav a').forEach(a=>a.textContent=tr(a.textContent));\n{const qb=$('#qbtn');if(qb){qb.setAttribute('aria-label',tr('Rechercher'));qb.title=tr('Rechercher');\n qb.onclick=()=>{const o=document.body.classList.toggle('srch-open');qb.setAttribute('aria-expanded',o);if(o){const q=$('#q');if(q)setTimeout(()=>q.focus(),30)}};\n addEventListener('hashchange',()=>{document.body.classList.remove('srch-open');qb.setAttribute('aria-expanded','false')})}}",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Accueil : carte de la Coupe Vanier en double largeur",
+  "old": "<div class=\"champs\">${ch.map(c=>`<a class=\"champ\" href=",
+  "new": "<div class=\"champs\">${ch.map(c=>`<a class=\"champ${c.f.lg==='U-NAT'?' vanier':''}\" href=",
+  "file": "template.html"
+ },
+ {
+  "note": "Revue 20 déc. · Styles des retouches",
+  "old": ".champs{display:grid;grid-template-columns:repeat(auto-fit,minmax(138px,1fr));gap:10px}",
+  "new": ".champs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}\n.champ.vanier{grid-column:span 2;border-color:#ecd9a6;background:linear-gradient(120deg,#fff8e6,var(--card))}\n.champ.vanier b{font-size:18px}\n@media(max-width:900px){.champs{grid-template-columns:repeat(2,1fr)}}\n.game.nodate{grid-template-columns:1fr auto}\n.more-wrap{text-align:center;padding:14px 0 4px;border-top:1px solid #f0f2f5}\n.morebtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer}\n.morebtn:hover{border-color:#c9d3df}\ntable.stickp .pcol{position:sticky;left:0;z-index:1;background:#fff}\ntable.stickp tr:hover .pcol{background:#fafbfc}\n.mcol>.card+.card{margin-top:14px}\n.tstable tr.tsh td{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);background:#f6f8fb;padding-top:7px;padding-bottom:7px}\n.qbtn{display:none;flex:none;border:1px solid #ffffff40;background:transparent;color:#fff;border-radius:8px;padding:5px 8px;cursor:pointer;align-items:center;justify-content:center}\n@media(max-width:640px){\n .controls.stat-filters{display:grid;grid-template-columns:1fr 1fr;gap:8px}\n .stat-filters select,.stat-filters input[type=search]{width:100%;min-width:0}\n .stat-filters label{grid-column:1/-1}\n table.stickp .pcol{box-shadow:6px 0 6px -6px rgba(15,35,64,.25);max-width:150px;white-space:normal}\n .tstable{width:100%;table-layout:fixed}\n .tstable td:first-child,.tstable th:first-child{white-space:normal;width:46%}\n .tstable th.num{white-space:normal;word-break:break-word}\n body.no-home .qbtn{display:inline-flex;order:1;margin-left:auto}\n body.no-home .qbtn~.langbtn{margin-left:6px}\n html body.no-home .search{display:none}\n html body.no-home.srch-open .search{display:block}\n}",
+  "file": "template.html"
+ }
+]

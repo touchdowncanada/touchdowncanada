@@ -1,0 +1,28 @@
+name: Travail (branche recolte-2027)
+on:
+  workflow_dispatch:
+  push:
+    branches: [recolte-2027]
+    paths: ['ci/**', 'sonde/urls.txt', 'recolte/**']
+permissions:
+  contents: write
+concurrency: travail
+jobs:
+  travail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: bash ci/travail.sh
+      - name: Deposer les resultats
+        if: always()
+        run: |
+          git config user.name "touchdowncanada-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A sortie || true
+          git commit -m "Resultats du travail [skip netlify]" || echo rien
+          git pull --rebase -q || true
+          git push

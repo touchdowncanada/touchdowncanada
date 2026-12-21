@@ -1,0 +1,38 @@
+[
+ {
+  "note": "Verges par match : passe",
+  "old": "['ypa','V/T',p=>avg(S(p,'pa_y'),S(p,'pa_a')),1],",
+  "new": "['ypa','V/T',p=>avg(S(p,'pa_y'),S(p,'pa_a')),1],['pypg','V/M',p=>avg(S(p,'pa_y'),S(p,'gp')),1],",
+  "file": "template.html"
+ },
+ {
+  "note": "Verges par match : course",
+  "old": "['ypc','Moy.',p=>avg(S(p,'ru_y'),S(p,'ru_a')),1],",
+  "new": "['ypc','Moy.',p=>avg(S(p,'ru_y'),S(p,'ru_a')),1],['rypg','V/M',p=>avg(S(p,'ru_y'),S(p,'gp')),1],",
+  "file": "template.html"
+ },
+ {
+  "note": "Verges par match : réception",
+  "old": "['ypr','Moy.',p=>avg(S(p,'re_y'),S(p,'re_n')),1],",
+  "new": "['ypr','Moy.',p=>avg(S(p,'re_y'),S(p,'re_n')),1],['reypg','V/M',p=>avg(S(p,'re_y'),S(p,'gp')),1],",
+  "file": "template.html"
+ },
+ {
+  "note": "Verges par match : libellé anglais",
+  "old": "'V/T':'Y/A'",
+  "new": "'V/T':'Y/A','V/M':'Y/G'",
+  "file": "template.html"
+ },
+ {
+  "note": "Verges par match : légende",
+  "old": "MJ : matchs avec au moins une statistique.",
+  "new": "MJ : matchs avec au moins une statistique. V/T, Moy. : verges par tentative, par course ou par réception; V/M : verges par match joué.",
+  "file": "template.html"
+ },
+ {
+  "note": "Verges par match : légende (anglais)",
+  "old": "GP: games with at least one stat.",
+  "new": "GP: games with at least one stat. Y/A, Avg: yards per attempt, carry or catch; Y/G: yards per game played.",
+  "file": "template.html"
+ }
+]

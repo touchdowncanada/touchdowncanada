@@ -1,0 +1,8 @@
+[
+ {
+  "note": "Redirections 301 pour toutes les fiches fusionnées (corrections.json), y compris celles fusionnées au chargement",
+  "old": "    _o, _k = _byid.get(_a), _byid.get(_b)\n    if not _o or not _k:\n        continue",
+  "new": "    _o, _k = _byid.get(_a), _byid.get(_b)\n    if not _o and _k:\n        FUSED[_a] = _b  # fiche déjà fusionnée au chargement : l'ancienne adresse redirige vers la fiche gardée\n        continue\n    if not _o or not _k:\n        continue",
+  "file": "deploy.py"
+ }
+]

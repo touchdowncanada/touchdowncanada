@@ -1,0 +1,38 @@
+[
+ {
+  "note": "Cote des passeurs : seuil de 10 tentatives quand on classe par la cote",
+  "old": "min:p=>S(p,'pa_a')>=(ST.stats.sort==='rtg'&&ST.stats.cat==='pass'?100:20)",
+  "new": "min:p=>S(p,'pa_a')>=(ST.stats.sort==='rtg'&&ST.stats.cat==='pass'?10:20)",
+  "file": "template.html"
+ },
+ {
+  "note": "Cote des passeurs : filtre « 100 tentatives et plus »",
+  "old": " if(f.qual&&seuil&&!f.q&&!f.team)list=list.filter(C.min);",
+  "new": " if(f.qual&&seuil&&!f.q&&!f.team)list=list.filter(C.min);\n const q100n=f.cat==='pass'&&f.q100?list.filter(p=>S(p,'pa_a')<100).length:0;\n if(f.cat==='pass'&&f.q100)list=list.filter(p=>S(p,'pa_a')>=100);",
+  "file": "template.html"
+ },
+ {
+  "note": "Cote des passeurs : case à cocher « 100 tentatives et plus »",
+  "old": " ${seuil?`<label class=\"small\"><input type=\"checkbox\" id=\"squal\"${f.qual?' checked':''}> ${L2('Seuil minimal','Minimum threshold')} (${fmt(before-list.length)} ${L2('masqués','hidden')})</label>`:''}</div>",
+  "new": " ${seuil?`<label class=\"small\"><input type=\"checkbox\" id=\"squal\"${f.qual?' checked':''}> ${L2('Seuil minimal','Minimum threshold')} (${fmt(before-list.length-q100n)} ${L2('masqués','hidden')})</label>`:''}${f.cat==='pass'?`<label class=\"small\"><input type=\"checkbox\" id=\"sq100\"${f.q100?' checked':''}> ${L2('100 passes tentées et plus','100+ pass attempts')}${f.q100?` (${fmt(q100n)} ${L2('masqués','hidden')})`:''}</label>`:''}</div>",
+  "file": "template.html"
+ },
+ {
+  "note": "Cote des passeurs : comportement de la case",
+  "old": " const qu=$('#squal');if(qu)qu.onchange=()=>{f.qual=qu.checked;f.page=0;viewStats()};",
+  "new": " const qu=$('#squal');if(qu)qu.onchange=()=>{f.qual=qu.checked;f.page=0;viewStats()};\n const q1=$('#sq100');if(q1)q1.onchange=()=>{f.q100=q1.checked;f.page=0;viewStats()};",
+  "file": "template.html"
+ },
+ {
+  "note": "Cote des passeurs : légende",
+  "old": "minimum de 100 tentatives quand on classe par la cote",
+  "new": "minimum de 10 tentatives quand on classe par la cote; la case « 100 passes tentées et plus » ne garde que les quarts réguliers",
+  "file": "template.html"
+ },
+ {
+  "note": "Cote des passeurs : légende (anglais)",
+  "old": "minimum 100 attempts when ranking by rating",
+  "new": "minimum 10 attempts when ranking by rating; the “100+ pass attempts” box keeps only regular quarterbacks",
+  "file": "template.html"
+ }
+]

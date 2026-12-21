@@ -1,0 +1,32 @@
+[
+ {
+  "note": "Adresses propres : plus de réécriture /joueur/<id>/ → /#joueur/<id> (Search Console « Page avec redirection »)",
+  "old": "if(/^\\/a-propos\\/?$/.test(location.pathname)&&!location.hash)history.replaceState(null,'','/#apropos');\n{const sm={classements:'classements',standings:'classements',meneurs:'stats',leaders:'stats',resultats:'resultats',scores:'resultats'};const m2=location.pathname.match(/^\\/(?:en\\/)?(classements|standings|meneurs|leaders|resultats|scores)\\/?$/);if(m2&&!location.hash)history.replaceState(null,'','/#'+sm[m2[1]])}\n{const pm=location.pathname.match(/^\\/(?:en\\/)?(joueur|equipe|player|team)\\/([a-z0-9-]+)\\/?$/);if(pm&&!location.hash){const ty={player:'joueur',team:'equipe'}[pm[1]]||pm[1];history.replaceState(null,'','/#'+ty+'/'+pm[2])}else if(/^\\/en\\/?$/.test(location.pathname)&&!location.hash)history.replaceState(null,'','/'+(location.hash||''));}\n",
+  "new": "/* adresses propres : la page d'arrivée garde son chemin (/joueur/<id>/, /en/team/<id>/, /classements/…).\n   Avant, l'adresse était réécrite en /#joueur/<id>, que Google voyait comme une redirection vers l'accueil. */\nconst BASE=/^\\/en(\\/|$)/.test(location.pathname)?'/en/':'/';\nconst pathRoute=()=>{const p=location.pathname;let m;\n if(/^\\/(?:en\\/)?a-propos\\/?$/.test(p))return 'apropos';\n if((m=p.match(/^\\/(?:en\\/)?(joueur|equipe|player|team)\\/([a-z0-9-]+)\\/?$/)))return ({player:'joueur',team:'equipe'}[m[1]]||m[1])+'/'+m[2];\n if((m=p.match(/^\\/(?:en\\/)?(classements|standings|meneurs|leaders|resultats|scores)\\/?$/)))return {classements:'classements',standings:'classements',meneurs:'stats',leaders:'stats',resultats:'resultats',scores:'resultats'}[m[1]];\n return 'accueil'};\nconst curRoute=()=>location.hash.slice(1)||pathRoute();\n/* sur une page d'arrivée, un lien interne (#…) ramène l'application à la racine sans recharger */\ndocument.addEventListener('click',ev=>{if(ev.defaultPrevented||ev.button||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;\n const a=ev.target.closest&&ev.target.closest('a[href^=\"#\"]');if(!a||location.pathname===BASE)return;\n ev.preventDefault();history.pushState(null,'',BASE+a.getAttribute('href'));LASTURL=location.href;route()});\n/* retour/avancer : popstate et hashchange peuvent arriver tous les deux, ou un seul — on ne rend qu'une fois par adresse */\nlet LASTURL=location.href;const onNav=()=>{if(location.href===LASTURL)return;LASTURL=location.href;route()};\nwindow.addEventListener('popstate',onNav);\n"
+ },
+ {
+  "note": "Routeur : sans #, la route vient du chemin",
+  "old": "const [r,a,b]=(location.hash.slice(1)||'accueil').split('/')",
+  "new": "const [r,a,b]=curRoute().split('/')"
+ },
+ {
+  "note": "Chargement différé de la fiche joueur : vérifier la route courante (chemin ou #)",
+  "old": "if(location.hash==='#joueur/'+id)viewPlayer(id)",
+  "new": "if(curRoute()==='joueur/'+id)viewPlayer(id)"
+ },
+ {
+  "note": "Chargement différé de la feuille de match : vérifier la route courante",
+  "old": "if(location.hash==='#match/'+gid)viewMatch(gid)",
+  "new": "if(curRoute()==='match/'+gid)viewMatch(gid)"
+ },
+ {
+  "note": "Logo : retour à l'accueil même depuis une page d'arrivée",
+  "old": "document.querySelector('.brand').onclick=()=>location.hash='accueil';",
+  "new": "document.querySelector('.brand').onclick=()=>{if(location.pathname!==BASE){history.pushState(null,'',BASE+'#accueil');LASTURL=location.href;route()}else location.hash='accueil'};"
+ },
+ {
+  "note": "hashchange passe par onNav (une seule mise à jour par adresse)",
+  "old": "window.addEventListener('hashchange',route);",
+  "new": "window.addEventListener('hashchange',onNav);"
+ }
+]

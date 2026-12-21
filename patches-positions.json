@@ -1,0 +1,8 @@
+[
+ {
+  "note": "Positions : un joueur listé botteur/dégageur qui a des stats dominantes ailleurs prend cette position",
+  "file": "deploy.py",
+  "old": "TEAMS, LEAGUES, PLAYERS, GAMES = data['teams'], data['leagues'], data['players'], data['games']\n",
+  "new": "TEAMS, LEAGUES, PLAYERS, GAMES = data['teams'], data['leagues'], data['players'], data['games']\n# botteurs « à temps partiel » : un joueur listé K/P/KP qui a un vrai rôle ailleurs prend la position de ses stats dominantes.\n# Seulement pour les positions estimées (collégial) : un joueur inscrit botteur par sa propre organisation (alignement officiel) garde sa position.\n_cfp = os.path.join(HERE, 'corrections.json')\n_cpos = set(k for k, v in (json.load(open(_cfp, encoding='utf-8')).get('joueurs', {}).items() if os.path.exists(_cfp) else []) if v.get('pos'))\n_np = 0\nfor _p in PLAYERS:\n    if _p.get('pos') not in ('K', 'P', 'KP') or _p['id'] in _cpos or not _p.get('posEst'):\n        continue\n    _s = {}\n    for _v in (_p.get('ph') or {'reg': _p.get('s') or {}}).values():\n        for _k, _x in (_v or {}).items():\n            if isinstance(_x, (int, float)):\n                _s[_k] = _s.get(_k, 0) + _x\n    _ry, _uy = _s.get('re_y', 0), _s.get('ru_y', 0)\n    _new = None\n    if _s.get('pa_a', 0) >= 20:\n        _new = 'QB'\n    elif max(_ry, _uy) >= 100 or _s.get('re_n', 0) >= 8:\n        _new = 'REC' if _ry >= _uy else 'RB'\n    elif _s.get('d_tot', 0) >= 15 or (_s.get('d_tot', 0) >= 10 and _s.get('d_int', 0) >= 2):\n        _new = 'DEF'\n    if _new:\n        _p['pos'] = _new; _p['posEst'] = 1; _np += 1\nprint('positions ajustées (botteurs avec un autre rôle) :', _np)\n"
+ }
+]

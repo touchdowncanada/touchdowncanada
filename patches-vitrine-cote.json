@@ -1,0 +1,7 @@
+[
+ {
+  "note": "Accueil : carte « Cote d’efficacité des passeurs » (top 5, saison régulière) sous les meneurs",
+  "old": "<p style=\"margin:12px 2px 0\"><a class=\"link-more\" href=\"#stats\">${tr('Toutes les statistiques →')}</a></p>",
+  "new": "${withPhase('reg',()=>{const Lr=pool.filter(p=>S(p,'pa_a')>=100).map(p=>[p,RTG(p)]).sort((a,b)=>b[1]-a[1]).slice(0,5);return Lr.length?`<div class=\"card\" style=\"margin-top:14px\"><div style=\"display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:10px\"><h4 style=\"margin:0\">${L2('Cote d’efficacité des passeurs','Passer rating')}</h4><span class=\"muted small\">${L2('Formule NFL/LCF · min. 100 tentatives','NFL/CFL formula · min. 100 attempts')}</span></div><div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px\">${Lr.map(([p,v],i)=>`<div style=\"display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--soft)\"><span class=\"muted\" style=\"font-weight:800;width:14px\">${i+1}</span><div style=\"flex:1;min-width:0\"><div style=\"line-height:1.25\">${pLink(p)}</div><div class=\"small muted\">${esc(TEAMS[p.t].short)}</div></div><b style=\"font-size:20px\">${fmt(v,1)}</b></div>`).join('')}</div></div>`:''})}\n <p style=\"margin:12px 2px 0\"><a class=\"link-more\" href=\"#stats\">${tr('Toutes les statistiques →')}</a></p>"
+ }
+]

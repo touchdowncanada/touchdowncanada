@@ -1,0 +1,32 @@
+[
+ {
+  "note": "Aperçus de partage : générer les images (og_images.py, nécessite Pillow)",
+  "file": "deploy.py",
+  "old": "urls = []\nsize = 0\n",
+  "new": "try:\n    import og_images\n    OGI = og_images.build(OUT, HERE, data, LANGS, phases, record, num_, lambda lang, lg: TXT[lang]['lg'].get((LEAGUES.get(lg) or {}).get('label', 'U SPORTS'), (LEAGUES.get(lg) or {}).get('label', 'U SPORTS')))\nexcept Exception as _ex:\n    print('og : erreur, aperçus ignorés', _ex)\n    OGI = {}\nurls = []\nsize = 0\n"
+ },
+ {
+  "note": "Aperçus : image du joueur",
+  "file": "deploy.py",
+  "old": "size += page(LANG, f\"{PP['player']}{p['id']}/\", alt('player', p['id']), title, desc, main, ld, p.get('img'), 'profile')",
+  "new": "size += page(LANG, f\"{PP['player']}{p['id']}/\", alt('player', p['id']), title, desc, main, ld, (SITE + OGI[('player', LANG, p['id'])]) if ('player', LANG, p['id']) in OGI else p.get('img'), 'profile')"
+ },
+ {
+  "note": "Aperçus : image de l'équipe",
+  "file": "deploy.py",
+  "old": "size += page(LANG, f\"{PP['team']}{tid}/\", alt('team', tid), title, desc, main, ld)",
+  "new": "size += page(LANG, f\"{PP['team']}{tid}/\", alt('team', tid), title, desc, main, ld, (SITE + OGI[('team', LANG, tid)]) if ('team', LANG, tid) in OGI else None)"
+ },
+ {
+  "note": "Aperçus : grande carte et dimensions pour les images /og/",
+  "file": "deploy.py",
+  "old": "f'<meta name=\"twitter:card\" content=\"{\"summary\" if image else \"summary_large_image\"}\">',",
+  "new": "f'<meta name=\"twitter:card\" content=\"{\"summary\" if image and \"/og/\" not in image else \"summary_large_image\"}\">',"
+ },
+ {
+  "note": "Aperçus : largeur et hauteur déclarées",
+  "file": "deploy.py",
+  "old": "    if not image:\n        meta += ['<meta property=\"og:image:width\"",
+  "new": "    if not image or '/og/' in image:\n        meta += ['<meta property=\"og:image:width\""
+ }
+]

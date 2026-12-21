@@ -1,0 +1,32 @@
+[
+ {
+  "note": "Provenance : « Ville / École » (alignements PrestoSports, ex. Ottawa) séparé en ville natale et équipe précédente",
+  "file": "deploy.py",
+  "old": "print('fusions de doublons :', len(FUSED))",
+  "new": "print('fusions de doublons :', len(FUSED))\n# provenance publiée dans le champ ville natale (« Ville / École », alignements PrestoSports comme Ottawa) : séparée en deux\n_np = 0\nfor _p in PLAYERS:\n    _h = _p.get('home') or ''\n    if ' / ' in _h and not _p.get('prev'):\n        _p['home'], _p['prev'] = [x.strip() for x in _h.split(' / ', 1)]\n        _np += 1\nprint('provenances tirées de la ville natale :', _np)"
+ },
+ {
+  "note": "Du cégep à l’université : noms d’équipes collégiales reconnus en plus (Cavaliers, Griffons, Voltigeurs, Géants)",
+  "file": "template.html",
+  "old": "['c-saint-lambert',/\\b(saint|st) lambert/]",
+  "new": "['c-saint-lambert',/\\b(saint|st) lambert|champlain cavaliers/]"
+ },
+ {
+  "note": "Du cégep à l’université : noms d’équipes collégiales reconnus en plus (Cavaliers, Griffons, Voltigeurs, Géants)",
+  "file": "template.html",
+  "old": "['c-outaouais',/outaouais/]",
+  "new": "['c-outaouais',/outaouais|gabrielle roy/]"
+ },
+ {
+  "note": "Du cégep à l’université : noms d’équipes collégiales reconnus en plus (Cavaliers, Griffons, Voltigeurs, Géants)",
+  "file": "template.html",
+  "old": "['c-drummondville',/drummond/]",
+  "new": "['c-drummondville',/drummond|voltigeurs/]"
+ },
+ {
+  "note": "Du cégep à l’université : noms d’équipes collégiales reconnus en plus (Cavaliers, Griffons, Voltigeurs, Géants)",
+  "file": "template.html",
+  "old": "['c-saint-jean',/richelieu|",
+  "new": "['c-saint-jean',/^geants$|richelieu|"
+ }
+]

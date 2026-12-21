@@ -1,0 +1,14 @@
+[
+ {
+  "file": "deploy.py",
+  "note": "Fusion des doublons d'alignement sans statistiques (corrections.json : fusions)",
+  "old": "TEAMS, LEAGUES, PLAYERS, GAMES = data['teams'], data['leagues'], data['players'], data['games']\n",
+  "new": "TEAMS, LEAGUES, PLAYERS, GAMES = data['teams'], data['leagues'], data['players'], data['games']\n# fusions de doublons (corrections.json « fusions » : {\"<id à retirer>\": \"<id gardé>\"}).\n# Seulement quand la fiche retirée n'a aucune statistique (doublon d'alignement) : on garde l'id qui porte les stats\n# et les feuilles de match, on récupère le nom complet et la bio de l'alignement, et on redirige l'ancienne adresse.\nFUSED = {}\ntry:\n    _fus = json.load(open(os.path.join(HERE, 'corrections.json'), encoding='utf-8')).get('fusions', {})\nexcept Exception:\n    _fus = {}\n# doublons repérés après la dernière collecte des données\n_fus.setdefault('windsor-kareame-cotton-jr', 'windsor-kareame-cotton')\n_byid = {p['id']: p for p in PLAYERS}\nfor _a, _b in _fus.items():\n    _o, _k = _byid.get(_a), _byid.get(_b)\n    if not _o or not _k:\n        continue\n    if _o.get('s') and _k.get('s'):\n        print('fusion ignorée (deux fiches avec statistiques) :', _a, '→', _b)\n        continue\n    if _k.get('s') is None and _o.get('s'):\n        _o, _k = _k, _o\n    _old = _k['n']\n    if _o.get('src') in ('roster', 'sidearm') and len(_o['n']) >= len(_k['n']):\n        _k['n'] = _o['n']\n    if _o.get('pos') and (_k.get('posEst') or not _k.get('pos')):\n        _k['pos'] = _o['pos']\n        _k.pop('posEst', None)\n    for _f, _v in _o.items():\n        if _f not in ('id', 'n', 's', 'ph', 'log', 'g', 'src', 'pos') and _v and not _k.get(_f):\n            _k[_f] = _v\n    _aka = {x for x in (_k.get('aka') or []) + [_old, _o['n']] if x and x != _k['n']}\n    if _aka:\n        _k['aka'] = sorted(_aka)\n    FUSED[_o['id']] = _k['id']\n    PLAYERS.remove(_o)\nprint('fusions de doublons :', len(FUSED))\n"
+ },
+ {
+  "file": "deploy.py",
+  "note": "Redirections 301 des anciennes adresses de joueurs fusionnés",
+  "old": "None if BOTH else open(os.path.join(OUT, '_redirects'), 'w').write('/en  /?lang=en  302\\n/en/*  /?lang=en  302\\n')\n",
+  "new": "None if BOTH else open(os.path.join(OUT, '_redirects'), 'w').write('/en  /?lang=en  302\\n/en/*  /?lang=en  302\\n')\nif FUSED:\n    with open(os.path.join(OUT, '_redirects'), 'a') as _rf:\n        for _a, _b in FUSED.items():\n            _rf.write(f'/joueur/{_a}/  /joueur/{_b}/  301\\n/en/player/{_a}/  /en/player/{_b}/  301\\n')\n"
+ }
+]
