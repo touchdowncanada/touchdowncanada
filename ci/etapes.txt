@@ -1,2 +1,2 @@
-# publication de main sur GitHub Pages (avec Pillow) — Cloudflare Web Analytics
+# publication de main sur GitHub Pages (avec Pillow) — option D3 combinée dans Résultats
 bash ci/publier_pages.sh main
