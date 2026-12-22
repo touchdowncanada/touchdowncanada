@@ -1,0 +1,14 @@
+[
+ {
+  "note": "GitHub Pages : pages HTML de redirection pour les anciennes adresses de joueurs fusionnés",
+  "old": "            _rf.write(f'/joueur/{_a}/  /joueur/{_b}/  301\\n/en/player/{_a}/  /en/player/{_b}/  301\\n')",
+  "new": "            _rf.write(f'/joueur/{_a}/  /joueur/{_b}/  301\\n/en/player/{_a}/  /en/player/{_b}/  301\\n')\n            # GitHub Pages ignore _redirects : page de redirection HTML à l'ancienne adresse\n            for _pre in ('/joueur/', '/en/player/'):\n                _dst = f'{_pre}{_b}/'\n                _d = os.path.join(OUT, _pre.strip('/'), _a)\n                if not os.path.exists(os.path.join(_d, 'index.html')):\n                    os.makedirs(_d, exist_ok=True)\n                    open(os.path.join(_d, 'index.html'), 'w', encoding='utf-8').write(\n                        f'<!DOCTYPE html>\\n<html><head><meta charset=\"utf-8\"><title>Touchdown Canada</title>'\n                        f'<link rel=\"canonical\" href=\"https://touchdowncanada.com{_dst}\"><meta name=\"robots\" content=\"noindex\">'\n                        f'<meta http-equiv=\"refresh\" content=\"0; url={_dst}\">'\n                        f'<script>location.replace(\"{_dst}\"+location.search+location.hash)</script></head>'\n                        f'<body><a href=\"{_dst}\">touchdowncanada.com{_dst}</a></body></html>\\n')",
+  "file": "deploy.py"
+ },
+ {
+  "note": "Courriel de contact écrit en texte dans le code de chaque page (remplacé à l'affichage par le pied de page complet)",
+  "old": "<main id=\"app\"><div class=\"seo\">{main}</div></main>\\n<footer id=\"foot\"></footer>\\n",
+  "new": "<main id=\"app\"><div class=\"seo\">{main}</div></main>\\n<footer id=\"foot\">Touchdown Canada · <a href=\"mailto:info@touchdowncanada.com\">info@touchdowncanada.com</a></footer>\\n",
+  "file": "deploy.py"
+ }
+]
