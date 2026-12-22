@@ -1657,3 +1657,10 @@ og : aperçus générés 3222
 core.json 1589 Ko (compressé 260 Ko)
 pages 9333 total 39278 Ko | app.js 118 Ko | app.css 20 Ko
 gh-pages publié : 12715 fichiers depuis main
+Preparing worktree (detached HEAD 0e3d667)
+HEAD is now at 0e3d667 Publication GitHub Pages : avis IndexNow (Bing & cie) après chaque publication [skip netlify]
+og : aperçus générés 3222
+core.json 1589 Ko (compressé 260 Ko)
+pages 9333 total 40098 Ko | app.js 118 Ko | app.css 20 Ko
+gh-pages publié : 12724 fichiers depuis main
+IndexNow : 9333 adresses envoyées, réponse 200
