@@ -1,0 +1,122 @@
+[
+ {
+  "note": "Revue 27 déc. : pastille V/D/N dans les matchs d'une équipe (fiche équipe, Mon équipe)",
+  "file": "template.html",
+  "old": "<div class=\"meta\">${g.po?",
+  "new": "<div class=\"meta\">${focus&&played?(()=>{const me=g.v===focus?g.vs:g.hs,op=g.v===focus?g.hs:g.vs;return `<span class=\"tag ${me>op?'green':me<op?'red':''}\" title=\"${me>op?L2('Victoire','Win'):me<op?L2('Défaite','Loss'):L2('Match nul','Tie')}\">${me>op?L2('V','W'):me<op?L2('D','L'):L2('N','T')} ${me}-${op}</span>`})():''}${g.po?"
+ },
+ {
+  "note": "Revue 27 déc. : fiche équipe, matchs vus du côté de l'équipe",
+  "file": "template.html",
+  "old": "${L.map(g=>gameRow(g)).join('')}",
+  "new": "${L.map(g=>gameRow(g,id)).join('')}"
+ },
+ {
+  "note": "Revue 27 déc. : Mon équipe, matchs vus du côté de l'équipe",
+  "file": "template.html",
+  "old": "done.map(g=>gameRow(g)).join('')",
+  "new": "done.map(g=>gameRow(g,t)).join('')"
+ },
+ {
+  "note": "Revue 27 déc. : page statique d'équipe, résultat V/D et pointage de l'équipe en premier",
+  "file": "deploy.py",
+  "old": "        games_html = ''.join(\n",
+  "new": "        def _sc(g):\n            if g.get('vs') is None:\n                return '—'\n            me, op = (g['hs'], g['vs']) if g['h'] == tid else (g['vs'], g['hs'])\n            r = ('V' if LANG == 'fr' else 'W') if me > op else (('D' if LANG == 'fr' else 'L') if me < op else ('N' if LANG == 'fr' else 'T'))\n            return f'{r} {me}-{op}'\n        games_html = ''.join(\n"
+ },
+ {
+  "note": "Revue 27 déc. : page statique d'équipe, colonne résultat",
+  "file": "deploy.py",
+  "old": "{(str(g[\"vs\"]) + \"-\" + str(g[\"hs\"])) if g.get(\"vs\") is not None else \"—\"}",
+  "new": "{_sc(g)}"
+ },
+ {
+  "note": "Revue 27 déc. : en-tête Résultat (FR)",
+  "file": "deploy.py",
+  "old": "thead=['Date', 'Adversaire', 'Pointage', 'Phase']",
+  "new": "thead=['Date', 'Adversaire', 'Résultat', 'Phase']"
+ },
+ {
+  "note": "Revue 27 déc. : en-tête Result (EN)",
+  "file": "deploy.py",
+  "old": "thead=['Date', 'Opponent', 'Score', 'Phase']",
+  "new": "thead=['Date', 'Opponent', 'Result', 'Phase']"
+ },
+ {
+  "note": "Revue 27 déc. : accueil statique, ligues dans l'ordre U SPORTS puis collégial",
+  "file": "deploy.py",
+  "old": "                     for lg, L in groups.items())",
+  "new": "                     for lg, L in sorted(groups.items(), key=lambda x: (['U-RSEQ', 'U-OUA', 'U-CW', 'U-AUS', 'C-D1', 'C-D2', 'C-D3-SO', 'C-D3-NE'] + [x[0]]).index(x[0])))"
+ },
+ {
+  "note": "Revue 27 déc. : fonction date de mise à jour (application)",
+  "file": "template.html",
+  "old": "const dShort=iso=>{",
+  "new": "const upd=()=>{const b=String((DATA.meta||{}).built||'').slice(0,10);if(!/^\\d{4}-\\d\\d-\\d\\d$/.test(b))return '';const [y,m,d]=b.split('-').map(Number);return LANG==='en'?`Updated ${MOIS[m-1]} ${d}, ${y}`:`Mis à jour le ${d}${d===1?'er':''} ${MOIS[m-1]} ${y}`};\nconst dShort=iso=>{"
+ },
+ {
+  "note": "Revue 27 déc. : classements, date de mise à jour",
+  "file": "template.html",
+  "old": "<p>${tr('Saison régulière 2026')}</p>",
+  "new": "<p>${tr('Saison régulière 2026')}${upd()?' · '+upd():''}</p>"
+ },
+ {
+  "note": "Revue 27 déc. : résultats, date de mise à jour",
+  "file": "template.html",
+  "old": "${L2('matchs · saison 2026','games · 2026 season')}</p>",
+  "new": "${L2('matchs · saison 2026','games · 2026 season')}${upd()?' · '+upd():''}</p>"
+ },
+ {
+  "note": "Revue 27 déc. : classements, légende des abréviations",
+  "file": "template.html",
+  "old": "' Standings points are calculated at 2 points per win.'):''}</p>",
+  "new": "' Standings points are calculated at 2 points per win.'):''}</p>\n <p class=\"muted small\" style=\"margin:4px 2px 0\">${L2('MJ : matchs joués · V : victoires · D : défaites · N : nuls · PP : points pour · PC : points contre · Diff. : différentiel · Pts : points au classement','GP: games played · W: wins · L: losses · T: ties · PF: points for · PA: points against · Diff.: point differential · Pts: standings points')}</p>"
+ },
+ {
+  "note": "Revue 27 déc. : pages statiques, date de mise à jour et légende",
+  "file": "deploy.py",
+  "old": "    FR = LANG == 'fr'\n",
+  "new": "    FR = LANG == 'fr'\n    _y, _m, _d = (int(x) for x in BUILT.split('-'))\n    UPD = (f'Mis à jour le {_d}{\"er\" if _d == 1 else \"\"} {X[\"MOIS\"][_m - 1]} {_y}' if FR else f'Updated {X[\"MOIS\"][_m - 1]} {_d}, {_y}')\n    LEG = ('<p class=\"muted small\">MJ : matchs joués · V : victoires · D : défaites · PP : points pour · PC : points contre · Diff. : différentiel · Pts : points au classement</p>' if FR else\n           '<p class=\"muted small\">GP: games played · W: wins · L: losses · PF: points for · PA: points against · Diff.: point differential · Pts: standings points</p>')\n"
+ },
+ {
+  "note": "Revue 27 déc. : classements statiques, date et légende",
+  "file": "deploy.py",
+  "old": "<div class=\"sub\">{\"Saison régulière\" if FR else \"Regular season\"}</div></div></div>' + cards + navl",
+  "new": "<div class=\"sub\">{\"Saison régulière\" if FR else \"Regular season\"} · {UPD}</div></div></div>' + cards + LEG + navl"
+ },
+ {
+  "note": "Revue 27 déc. : résultats statiques, date",
+  "file": "deploy.py",
+  "old": "<div class=\"sub\">{len(played)} {\"matchs\" if FR else \"games\"}</div>",
+  "new": "<div class=\"sub\">{len(played)} {\"matchs\" if FR else \"games\"} · {UPD}</div>"
+ },
+ {
+  "note": "Revue 27 déc. : élision « d'Ottawa » dans le résumé du joueur",
+  "file": "deploy.py",
+  "old": "    def psum(p, t, pos):\n",
+  "new": "    def _de(x):\n        x = str(x)\n        return (\"d'\" if x[:1].upper() in 'AEIOUYÀÂÉÈÊÎÏÔÛ' else 'de ') + x\n    def psum(p, t, pos):\n"
+ },
+ {
+  "note": "Revue 27 déc. : élision (originaire et ancienne équipe)",
+  "file": "deploy.py",
+  "old": "out.append(f\"Originaire de {p['home']}, il",
+  "new": "out.append(f\"Originaire {_de(p['home'])}, il"
+ },
+ {
+  "note": "Revue 27 déc. : élision (originaire)",
+  "file": "deploy.py",
+  "old": "out.append(f\"Il est originaire de {p['home']}.\")",
+  "new": "out.append(f\"Il est originaire {_de(p['home'])}.\")"
+ },
+ {
+  "note": "Revue 27 déc. : virgule décimale en français (pages statiques)",
+  "file": "deploy.py",
+  "old": "f'{int(v):,}').replace(',', ' '),",
+  "new": "f'{int(v):,}').replace(',', ' ').replace('.', ','),"
+ },
+ {
+  "note": "Revue 27 déc. : menu des pages statiques avec l'année",
+  "file": "deploy.py",
+  "old": "<a href=\"{SP[\"stand\"]}\">{\"Classements\" if FR else \"Standings\"}</a> · '\n            f'<a href=\"{SP[\"lead\"]}\">{\"Meneurs\" if FR else \"Leaders\"}</a> · <a href=\"{SP[\"res\"]}\">{\"Résultats\" if FR else \"Scores\"}</a> · '",
+  "new": "<a href=\"{SP[\"stand\"]}\">{f\"Classements {SEASON}\" if FR else f\"{SEASON} standings\"}</a> · '\n            f'<a href=\"{SP[\"lead\"]}\">{f\"Meneurs {SEASON}\" if FR else f\"{SEASON} leaders\"}</a> · <a href=\"{SP[\"res\"]}\">{f\"Résultats {SEASON}\" if FR else f\"{SEASON} scores\"}</a> · '"
+ }
+]
